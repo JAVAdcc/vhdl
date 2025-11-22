@@ -1,0 +1,14 @@
+v 3
+file "E:\code\vhdl\HW_adder20230918\" "tb.vhd" "20251001022600.000" "20251001110213.784":
+  entity tb at 1( 0) + 0 on 17;
+  architecture sim of tb at 14( 220) + 0 on 18;
+  configuration tb_conf at 39( 912) + 0 on 19;
+file "E:\code\vhdl\HW_adder20230918\" "fa.vhd" "20251001022600.000" "20251001110213.696":
+  entity fa at 1( 0) + 0 on 12;
+  architecture rtl of fa at 12( 229) + 0 on 13;
+file "E:\code\vhdl\HW_adder20230918\" "my_package.vhd" "20251001030154.000" "20251001110213.655":
+  package my_package at 1( 0) + 0 on 11;
+file "E:\code\vhdl\HW_adder20230918\" "adder.vhd" "20251001030200.000" "20251001110213.734":
+  entity adder at 1( 0) + 0 on 14;
+  architecture rtl of adder at 20( 360) + 0 on 15;
+  configuration adder_conf at 49( 884) + 0 on 16;

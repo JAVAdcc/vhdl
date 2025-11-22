@@ -1,0 +1,1279 @@
+
+Loading design for application trce from file lab1_impl1.ncd.
+Design name: top
+NCD version: 3.3
+Vendor:      LATTICE
+Device:      LCMXO2-4000HC
+Package:     CSBGA132
+Performance: 4
+Loading device for application trce from file 'xo2c4000.nph' in environment: E:/lattice/ispfpga.
+Package Status:                     Final          Version 1.44.
+Performance Hardware Data Status:   Final          Version 36.4.
+Setup and Hold Report
+
+--------------------------------------------------------------------------------
+Lattice TRACE Report - Setup, Version Diamond (64-bit) 3.14.0.75.2
+Sat Nov 22 19:41:02 2025
+
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+Copyright (c) 1995 AT&T Corp.   All rights reserved.
+Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+Copyright (c) 2001 Agere Systems   All rights reserved.
+Copyright (c) 2002-2024 Lattice Semiconductor Corporation,  All rights reserved.
+
+Report Information
+------------------
+Command line:    trce -v 10 -gt -sethld -sp 4 -sphld m -o lab1_impl1.twr -gui -msgset E:/code/vhdl/project/lab1/promote.xml lab1_impl1.ncd lab1_impl1.prf 
+Design file:     lab1_impl1.ncd
+Preference file: lab1_impl1.prf
+Device,speed:    LCMXO2-4000HC,4
+Report level:    verbose report, limited to 10 items per preference
+--------------------------------------------------------------------------------
+
+Report Type:     based on TRACE automatically generated preferences
+BLOCK ASYNCPATHS
+BLOCK RESETPATHS
+--------------------------------------------------------------------------------
+
+
+
+================================================================================
+Preference: FREQUENCY NET "clk_c" 103.061000 MHz ;
+            4096 items scored, 3534 timing errors detected.
+--------------------------------------------------------------------------------
+
+
+Error: The following path exceeds requirements by 5.841ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              U1/cnt1_645__i26  (from clk_c +)
+   Destination:    SP8KC      Port           U2/btn_num_4__I_0(ASIC)  (to clk_c +)
+
+   Delay:              15.743ns  (35.7% logic, 64.3% route), 11 logic levels.
+
+ Constraint Details:
+
+     15.743ns physical path delay U1/SLICE_8 to U2/btn_num_4__I_0 exceeds
+      9.703ns delay constraint less
+     -0.173ns skew and
+     -0.026ns ADDR_SET requirement (totaling 9.902ns) by 5.841ns
+
+ Physical Path Details:
+
+      Data path U1/SLICE_8 to U2/btn_num_4__I_0:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.452    R19C21B.CLK to     R19C21B.Q1 U1/SLICE_8 (from clk_c)
+ROUTE         2     1.476     R19C21B.Q1 to     R20C19D.D1 U1/cnt1_26
+CTOF_DEL    ---     0.495     R20C19D.D1 to     R20C19D.F1 U1/SLICE_57
+ROUTE         1     0.693     R20C19D.F1 to     R20C20B.B0 U1/n40
+CTOF_DEL    ---     0.495     R20C20B.B0 to     R20C20B.F0 U1/SLICE_41
+ROUTE         1     0.436     R20C20B.F0 to     R20C20A.C0 U1/n44
+CTOF_DEL    ---     0.495     R20C20A.C0 to     R20C20A.F0 U1/SLICE_40
+ROUTE         1     0.744     R20C20A.F0 to     R20C19A.C0 U1/n46
+CTOF_DEL    ---     0.495     R20C19A.C0 to     R20C19A.F0 U1/SLICE_39
+ROUTE         1     0.744     R20C19A.F0 to     R20C20C.C1 U1/n10
+CTOF_DEL    ---     0.495     R20C20C.C1 to     R20C20C.F1 U1/SLICE_21
+ROUTE        24     1.007     R20C20C.F1 to     R20C18A.D1 n1064
+CTOF_DEL    ---     0.495     R20C18A.D1 to     R20C18A.F1 SLICE_44
+ROUTE         2     0.635     R20C18A.F1 to     R20C18A.D0 n2399
+CTOF_DEL    ---     0.495     R20C18A.D0 to     R20C18A.F0 SLICE_44
+ROUTE         2     0.965     R20C18A.F0 to     R19C16A.D0 n2396
+CTOF_DEL    ---     0.495     R19C16A.D0 to     R19C16A.F0 SLICE_36
+ROUTE         2     0.635     R19C16A.F0 to     R19C16A.D1 n1004
+CTOF_DEL    ---     0.495     R19C16A.D1 to     R19C16A.F1 SLICE_36
+ROUTE         1     0.986     R19C16A.F1 to     R17C16C.A0 n2381
+CTOOFX_DEL  ---     0.721     R17C16C.A0 to   R17C16C.OFX0 SLICE_18
+ROUTE         3     1.794   R17C16C.OFX0 to EBR_R11C18.AD4 n251 (to clk_c)
+                  --------
+                   15.743   (35.7% logic, 64.3% route), 11 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to U1/SLICE_8:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     3.044       C1.PADDI to    R19C21B.CLK clk_c
+                  --------
+                    3.044   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to U2/btn_num_4__I_0:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     3.217       C1.PADDI to EBR_R11C18.CLK clk_c
+                  --------
+                    3.217   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Error: The following path exceeds requirements by 5.717ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              U1/cnt1_645__i26  (from clk_c +)
+   Destination:    SP8KC      Port           U2/btn_num_4__I_0_13(ASIC)  (to clk_c +)
+
+   Delay:              15.619ns  (36.0% logic, 64.0% route), 11 logic levels.
+
+ Constraint Details:
+
+     15.619ns physical path delay U1/SLICE_8 to U2/btn_num_4__I_0_13 exceeds
+      9.703ns delay constraint less
+     -0.173ns skew and
+     -0.026ns ADDR_SET requirement (totaling 9.902ns) by 5.717ns
+
+ Physical Path Details:
+
+      Data path U1/SLICE_8 to U2/btn_num_4__I_0_13:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.452    R19C21B.CLK to     R19C21B.Q1 U1/SLICE_8 (from clk_c)
+ROUTE         2     1.476     R19C21B.Q1 to     R20C19D.D1 U1/cnt1_26
+CTOF_DEL    ---     0.495     R20C19D.D1 to     R20C19D.F1 U1/SLICE_57
+ROUTE         1     0.693     R20C19D.F1 to     R20C20B.B0 U1/n40
+CTOF_DEL    ---     0.495     R20C20B.B0 to     R20C20B.F0 U1/SLICE_41
+ROUTE         1     0.436     R20C20B.F0 to     R20C20A.C0 U1/n44
+CTOF_DEL    ---     0.495     R20C20A.C0 to     R20C20A.F0 U1/SLICE_40
+ROUTE         1     0.744     R20C20A.F0 to     R20C19A.C0 U1/n46
+CTOF_DEL    ---     0.495     R20C19A.C0 to     R20C19A.F0 U1/SLICE_39
+ROUTE         1     0.744     R20C19A.F0 to     R20C20C.C1 U1/n10
+CTOF_DEL    ---     0.495     R20C20C.C1 to     R20C20C.F1 U1/SLICE_21
+ROUTE        24     1.007     R20C20C.F1 to     R20C18A.D1 n1064
+CTOF_DEL    ---     0.495     R20C18A.D1 to     R20C18A.F1 SLICE_44
+ROUTE         2     0.635     R20C18A.F1 to     R20C18A.D0 n2399
+CTOF_DEL    ---     0.495     R20C18A.D0 to     R20C18A.F0 SLICE_44
+ROUTE         2     0.965     R20C18A.F0 to     R19C16A.D0 n2396
+CTOF_DEL    ---     0.495     R19C16A.D0 to     R19C16A.F0 SLICE_36
+ROUTE         2     0.635     R19C16A.F0 to     R19C16A.D1 n1004
+CTOF_DEL    ---     0.495     R19C16A.D1 to     R19C16A.F1 SLICE_36
+ROUTE         1     0.986     R19C16A.F1 to     R17C16C.A0 n2381
+CTOOFX_DEL  ---     0.721     R17C16C.A0 to   R17C16C.OFX0 SLICE_18
+ROUTE         3     1.670   R17C16C.OFX0 to EBR_R11C13.AD4 n251 (to clk_c)
+                  --------
+                   15.619   (36.0% logic, 64.0% route), 11 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to U1/SLICE_8:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     3.044       C1.PADDI to    R19C21B.CLK clk_c
+                  --------
+                    3.044   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to U2/btn_num_4__I_0_13:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     3.217       C1.PADDI to EBR_R11C13.CLK clk_c
+                  --------
+                    3.217   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Error: The following path exceeds requirements by 5.671ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              U1/cnt1_645__i28  (from clk_c +)
+   Destination:    SP8KC      Port           U2/btn_num_4__I_0(ASIC)  (to clk_c +)
+
+   Delay:              15.573ns  (36.1% logic, 63.9% route), 11 logic levels.
+
+ Constraint Details:
+
+     15.573ns physical path delay U1/SLICE_7 to U2/btn_num_4__I_0 exceeds
+      9.703ns delay constraint less
+     -0.173ns skew and
+     -0.026ns ADDR_SET requirement (totaling 9.902ns) by 5.671ns
+
+ Physical Path Details:
+
+      Data path U1/SLICE_7 to U2/btn_num_4__I_0:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.452    R19C21C.CLK to     R19C21C.Q1 U1/SLICE_7 (from clk_c)
+ROUTE         2     1.306     R19C21C.Q1 to     R20C19D.A1 U1/cnt1_28
+CTOF_DEL    ---     0.495     R20C19D.A1 to     R20C19D.F1 U1/SLICE_57
+ROUTE         1     0.693     R20C19D.F1 to     R20C20B.B0 U1/n40
+CTOF_DEL    ---     0.495     R20C20B.B0 to     R20C20B.F0 U1/SLICE_41
+ROUTE         1     0.436     R20C20B.F0 to     R20C20A.C0 U1/n44
+CTOF_DEL    ---     0.495     R20C20A.C0 to     R20C20A.F0 U1/SLICE_40
+ROUTE         1     0.744     R20C20A.F0 to     R20C19A.C0 U1/n46
+CTOF_DEL    ---     0.495     R20C19A.C0 to     R20C19A.F0 U1/SLICE_39
+ROUTE         1     0.744     R20C19A.F0 to     R20C20C.C1 U1/n10
+CTOF_DEL    ---     0.495     R20C20C.C1 to     R20C20C.F1 U1/SLICE_21
+ROUTE        24     1.007     R20C20C.F1 to     R20C18A.D1 n1064
+CTOF_DEL    ---     0.495     R20C18A.D1 to     R20C18A.F1 SLICE_44
+ROUTE         2     0.635     R20C18A.F1 to     R20C18A.D0 n2399
+CTOF_DEL    ---     0.495     R20C18A.D0 to     R20C18A.F0 SLICE_44
+ROUTE         2     0.965     R20C18A.F0 to     R19C16A.D0 n2396
+CTOF_DEL    ---     0.495     R19C16A.D0 to     R19C16A.F0 SLICE_36
+ROUTE         2     0.635     R19C16A.F0 to     R19C16A.D1 n1004
+CTOF_DEL    ---     0.495     R19C16A.D1 to     R19C16A.F1 SLICE_36
+ROUTE         1     0.986     R19C16A.F1 to     R17C16C.A0 n2381
+CTOOFX_DEL  ---     0.721     R17C16C.A0 to   R17C16C.OFX0 SLICE_18
+ROUTE         3     1.794   R17C16C.OFX0 to EBR_R11C18.AD4 n251 (to clk_c)
+                  --------
+                   15.573   (36.1% logic, 63.9% route), 11 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to U1/SLICE_7:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     3.044       C1.PADDI to    R19C21C.CLK clk_c
+                  --------
+                    3.044   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to U2/btn_num_4__I_0:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     3.217       C1.PADDI to EBR_R11C18.CLK clk_c
+                  --------
+                    3.217   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Error: The following path exceeds requirements by 5.670ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              U1/cnt1_645__i26  (from clk_c +)
+   Destination:    SP8KC      Port           U2/btn_num_4__I_0_13(ASIC)  (to clk_c +)
+
+   Delay:              15.572ns  (36.1% logic, 63.9% route), 11 logic levels.
+
+ Constraint Details:
+
+     15.572ns physical path delay U1/SLICE_8 to U2/btn_num_4__I_0_13 exceeds
+      9.703ns delay constraint less
+     -0.173ns skew and
+     -0.026ns ADDR_SET requirement (totaling 9.902ns) by 5.670ns
+
+ Physical Path Details:
+
+      Data path U1/SLICE_8 to U2/btn_num_4__I_0_13:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.452    R19C21B.CLK to     R19C21B.Q1 U1/SLICE_8 (from clk_c)
+ROUTE         2     1.476     R19C21B.Q1 to     R20C19D.D1 U1/cnt1_26
+CTOF_DEL    ---     0.495     R20C19D.D1 to     R20C19D.F1 U1/SLICE_57
+ROUTE         1     0.693     R20C19D.F1 to     R20C20B.B0 U1/n40
+CTOF_DEL    ---     0.495     R20C20B.B0 to     R20C20B.F0 U1/SLICE_41
+ROUTE         1     0.436     R20C20B.F0 to     R20C20A.C0 U1/n44
+CTOF_DEL    ---     0.495     R20C20A.C0 to     R20C20A.F0 U1/SLICE_40
+ROUTE         1     0.744     R20C20A.F0 to     R20C19A.C0 U1/n46
+CTOF_DEL    ---     0.495     R20C19A.C0 to     R20C19A.F0 U1/SLICE_39
+ROUTE         1     0.744     R20C19A.F0 to     R20C20C.C1 U1/n10
+CTOF_DEL    ---     0.495     R20C20C.C1 to     R20C20C.F1 U1/SLICE_21
+ROUTE        24     1.007     R20C20C.F1 to     R20C18A.D1 n1064
+CTOF_DEL    ---     0.495     R20C18A.D1 to     R20C18A.F1 SLICE_44
+ROUTE         2     0.635     R20C18A.F1 to     R20C18A.D0 n2399
+CTOF_DEL    ---     0.495     R20C18A.D0 to     R20C18A.F0 SLICE_44
+ROUTE         2     0.965     R20C18A.F0 to     R19C16A.D0 n2396
+CTOF_DEL    ---     0.495     R19C16A.D0 to     R19C16A.F0 SLICE_36
+ROUTE         2     0.635     R19C16A.F0 to     R19C16C.D0 n1004
+CTOF_DEL    ---     0.495     R19C16C.D0 to     R19C16C.F0 SLICE_51
+ROUTE         1     0.626     R19C16C.F0 to     R19C16D.D0 n2361
+CTOOFX_DEL  ---     0.721     R19C16D.D0 to   R19C16D.OFX0 SLICE_17
+ROUTE         3     1.983   R19C16D.OFX0 to EBR_R11C13.AD3 n252 (to clk_c)
+                  --------
+                   15.572   (36.1% logic, 63.9% route), 11 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to U1/SLICE_8:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     3.044       C1.PADDI to    R19C21B.CLK clk_c
+                  --------
+                    3.044   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to U2/btn_num_4__I_0_13:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     3.217       C1.PADDI to EBR_R11C13.CLK clk_c
+                  --------
+                    3.217   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Error: The following path exceeds requirements by 5.547ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              U1/cnt1_645__i28  (from clk_c +)
+   Destination:    SP8KC      Port           U2/btn_num_4__I_0_13(ASIC)  (to clk_c +)
+
+   Delay:              15.449ns  (36.4% logic, 63.6% route), 11 logic levels.
+
+ Constraint Details:
+
+     15.449ns physical path delay U1/SLICE_7 to U2/btn_num_4__I_0_13 exceeds
+      9.703ns delay constraint less
+     -0.173ns skew and
+     -0.026ns ADDR_SET requirement (totaling 9.902ns) by 5.547ns
+
+ Physical Path Details:
+
+      Data path U1/SLICE_7 to U2/btn_num_4__I_0_13:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.452    R19C21C.CLK to     R19C21C.Q1 U1/SLICE_7 (from clk_c)
+ROUTE         2     1.306     R19C21C.Q1 to     R20C19D.A1 U1/cnt1_28
+CTOF_DEL    ---     0.495     R20C19D.A1 to     R20C19D.F1 U1/SLICE_57
+ROUTE         1     0.693     R20C19D.F1 to     R20C20B.B0 U1/n40
+CTOF_DEL    ---     0.495     R20C20B.B0 to     R20C20B.F0 U1/SLICE_41
+ROUTE         1     0.436     R20C20B.F0 to     R20C20A.C0 U1/n44
+CTOF_DEL    ---     0.495     R20C20A.C0 to     R20C20A.F0 U1/SLICE_40
+ROUTE         1     0.744     R20C20A.F0 to     R20C19A.C0 U1/n46
+CTOF_DEL    ---     0.495     R20C19A.C0 to     R20C19A.F0 U1/SLICE_39
+ROUTE         1     0.744     R20C19A.F0 to     R20C20C.C1 U1/n10
+CTOF_DEL    ---     0.495     R20C20C.C1 to     R20C20C.F1 U1/SLICE_21
+ROUTE        24     1.007     R20C20C.F1 to     R20C18A.D1 n1064
+CTOF_DEL    ---     0.495     R20C18A.D1 to     R20C18A.F1 SLICE_44
+ROUTE         2     0.635     R20C18A.F1 to     R20C18A.D0 n2399
+CTOF_DEL    ---     0.495     R20C18A.D0 to     R20C18A.F0 SLICE_44
+ROUTE         2     0.965     R20C18A.F0 to     R19C16A.D0 n2396
+CTOF_DEL    ---     0.495     R19C16A.D0 to     R19C16A.F0 SLICE_36
+ROUTE         2     0.635     R19C16A.F0 to     R19C16A.D1 n1004
+CTOF_DEL    ---     0.495     R19C16A.D1 to     R19C16A.F1 SLICE_36
+ROUTE         1     0.986     R19C16A.F1 to     R17C16C.A0 n2381
+CTOOFX_DEL  ---     0.721     R17C16C.A0 to   R17C16C.OFX0 SLICE_18
+ROUTE         3     1.670   R17C16C.OFX0 to EBR_R11C13.AD4 n251 (to clk_c)
+                  --------
+                   15.449   (36.4% logic, 63.6% route), 11 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to U1/SLICE_7:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     3.044       C1.PADDI to    R19C21C.CLK clk_c
+                  --------
+                    3.044   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to U2/btn_num_4__I_0_13:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     3.217       C1.PADDI to EBR_R11C13.CLK clk_c
+                  --------
+                    3.217   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Error: The following path exceeds requirements by 5.524ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              U1/cnt1_645__i26  (from clk_c +)
+   Destination:    SP8KC      Port           U2/btn_num_4__I_0(ASIC)  (to clk_c +)
+
+   Delay:              15.426ns  (36.5% logic, 63.5% route), 11 logic levels.
+
+ Constraint Details:
+
+     15.426ns physical path delay U1/SLICE_8 to U2/btn_num_4__I_0 exceeds
+      9.703ns delay constraint less
+     -0.173ns skew and
+     -0.026ns ADDR_SET requirement (totaling 9.902ns) by 5.524ns
+
+ Physical Path Details:
+
+      Data path U1/SLICE_8 to U2/btn_num_4__I_0:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.452    R19C21B.CLK to     R19C21B.Q1 U1/SLICE_8 (from clk_c)
+ROUTE         2     1.476     R19C21B.Q1 to     R20C19D.D1 U1/cnt1_26
+CTOF_DEL    ---     0.495     R20C19D.D1 to     R20C19D.F1 U1/SLICE_57
+ROUTE         1     0.693     R20C19D.F1 to     R20C20B.B0 U1/n40
+CTOF_DEL    ---     0.495     R20C20B.B0 to     R20C20B.F0 U1/SLICE_41
+ROUTE         1     0.436     R20C20B.F0 to     R20C20A.C0 U1/n44
+CTOF_DEL    ---     0.495     R20C20A.C0 to     R20C20A.F0 U1/SLICE_40
+ROUTE         1     0.744     R20C20A.F0 to     R20C19A.C0 U1/n46
+CTOF_DEL    ---     0.495     R20C19A.C0 to     R20C19A.F0 U1/SLICE_39
+ROUTE         1     0.744     R20C19A.F0 to     R20C20C.C1 U1/n10
+CTOF_DEL    ---     0.495     R20C20C.C1 to     R20C20C.F1 U1/SLICE_21
+ROUTE        24     1.007     R20C20C.F1 to     R20C18A.D1 n1064
+CTOF_DEL    ---     0.495     R20C18A.D1 to     R20C18A.F1 SLICE_44
+ROUTE         2     0.635     R20C18A.F1 to     R20C18A.D0 n2399
+CTOF_DEL    ---     0.495     R20C18A.D0 to     R20C18A.F0 SLICE_44
+ROUTE         2     0.965     R20C18A.F0 to     R19C16A.D0 n2396
+CTOF_DEL    ---     0.495     R19C16A.D0 to     R19C16A.F0 SLICE_36
+ROUTE         2     0.635     R19C16A.F0 to     R19C16C.D0 n1004
+CTOF_DEL    ---     0.495     R19C16C.D0 to     R19C16C.F0 SLICE_51
+ROUTE         1     0.626     R19C16C.F0 to     R19C16D.D0 n2361
+CTOOFX_DEL  ---     0.721     R19C16D.D0 to   R19C16D.OFX0 SLICE_17
+ROUTE         3     1.837   R19C16D.OFX0 to EBR_R11C18.AD3 n252 (to clk_c)
+                  --------
+                   15.426   (36.5% logic, 63.5% route), 11 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to U1/SLICE_8:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     3.044       C1.PADDI to    R19C21B.CLK clk_c
+                  --------
+                    3.044   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to U2/btn_num_4__I_0:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     3.217       C1.PADDI to EBR_R11C18.CLK clk_c
+                  --------
+                    3.217   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Error: The following path exceeds requirements by 5.500ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              U1/cnt1_645__i28  (from clk_c +)
+   Destination:    SP8KC      Port           U2/btn_num_4__I_0_13(ASIC)  (to clk_c +)
+
+   Delay:              15.402ns  (36.5% logic, 63.5% route), 11 logic levels.
+
+ Constraint Details:
+
+     15.402ns physical path delay U1/SLICE_7 to U2/btn_num_4__I_0_13 exceeds
+      9.703ns delay constraint less
+     -0.173ns skew and
+     -0.026ns ADDR_SET requirement (totaling 9.902ns) by 5.500ns
+
+ Physical Path Details:
+
+      Data path U1/SLICE_7 to U2/btn_num_4__I_0_13:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.452    R19C21C.CLK to     R19C21C.Q1 U1/SLICE_7 (from clk_c)
+ROUTE         2     1.306     R19C21C.Q1 to     R20C19D.A1 U1/cnt1_28
+CTOF_DEL    ---     0.495     R20C19D.A1 to     R20C19D.F1 U1/SLICE_57
+ROUTE         1     0.693     R20C19D.F1 to     R20C20B.B0 U1/n40
+CTOF_DEL    ---     0.495     R20C20B.B0 to     R20C20B.F0 U1/SLICE_41
+ROUTE         1     0.436     R20C20B.F0 to     R20C20A.C0 U1/n44
+CTOF_DEL    ---     0.495     R20C20A.C0 to     R20C20A.F0 U1/SLICE_40
+ROUTE         1     0.744     R20C20A.F0 to     R20C19A.C0 U1/n46
+CTOF_DEL    ---     0.495     R20C19A.C0 to     R20C19A.F0 U1/SLICE_39
+ROUTE         1     0.744     R20C19A.F0 to     R20C20C.C1 U1/n10
+CTOF_DEL    ---     0.495     R20C20C.C1 to     R20C20C.F1 U1/SLICE_21
+ROUTE        24     1.007     R20C20C.F1 to     R20C18A.D1 n1064
+CTOF_DEL    ---     0.495     R20C18A.D1 to     R20C18A.F1 SLICE_44
+ROUTE         2     0.635     R20C18A.F1 to     R20C18A.D0 n2399
+CTOF_DEL    ---     0.495     R20C18A.D0 to     R20C18A.F0 SLICE_44
+ROUTE         2     0.965     R20C18A.F0 to     R19C16A.D0 n2396
+CTOF_DEL    ---     0.495     R19C16A.D0 to     R19C16A.F0 SLICE_36
+ROUTE         2     0.635     R19C16A.F0 to     R19C16C.D0 n1004
+CTOF_DEL    ---     0.495     R19C16C.D0 to     R19C16C.F0 SLICE_51
+ROUTE         1     0.626     R19C16C.F0 to     R19C16D.D0 n2361
+CTOOFX_DEL  ---     0.721     R19C16D.D0 to   R19C16D.OFX0 SLICE_17
+ROUTE         3     1.983   R19C16D.OFX0 to EBR_R11C13.AD3 n252 (to clk_c)
+                  --------
+                   15.402   (36.5% logic, 63.5% route), 11 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to U1/SLICE_7:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     3.044       C1.PADDI to    R19C21C.CLK clk_c
+                  --------
+                    3.044   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to U2/btn_num_4__I_0_13:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     3.217       C1.PADDI to EBR_R11C13.CLK clk_c
+                  --------
+                    3.217   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Error: The following path exceeds requirements by 5.373ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              U1/cnt1_645__i10  (from clk_c +)
+   Destination:    SP8KC      Port           U2/btn_num_4__I_0(ASIC)  (to clk_c +)
+
+   Delay:              15.275ns  (36.8% logic, 63.2% route), 11 logic levels.
+
+ Constraint Details:
+
+     15.275ns physical path delay U1/SLICE_3 to U2/btn_num_4__I_0 exceeds
+      9.703ns delay constraint less
+     -0.173ns skew and
+     -0.026ns ADDR_SET requirement (totaling 9.902ns) by 5.373ns
+
+ Physical Path Details:
+
+      Data path U1/SLICE_3 to U2/btn_num_4__I_0:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.452    R19C19B.CLK to     R19C19B.Q1 U1/SLICE_3 (from clk_c)
+ROUTE         2     1.008     R19C19B.Q1 to     R20C19D.B1 U1/cnt1_10
+CTOF_DEL    ---     0.495     R20C19D.B1 to     R20C19D.F1 U1/SLICE_57
+ROUTE         1     0.693     R20C19D.F1 to     R20C20B.B0 U1/n40
+CTOF_DEL    ---     0.495     R20C20B.B0 to     R20C20B.F0 U1/SLICE_41
+ROUTE         1     0.436     R20C20B.F0 to     R20C20A.C0 U1/n44
+CTOF_DEL    ---     0.495     R20C20A.C0 to     R20C20A.F0 U1/SLICE_40
+ROUTE         1     0.744     R20C20A.F0 to     R20C19A.C0 U1/n46
+CTOF_DEL    ---     0.495     R20C19A.C0 to     R20C19A.F0 U1/SLICE_39
+ROUTE         1     0.744     R20C19A.F0 to     R20C20C.C1 U1/n10
+CTOF_DEL    ---     0.495     R20C20C.C1 to     R20C20C.F1 U1/SLICE_21
+ROUTE        24     1.007     R20C20C.F1 to     R20C18A.D1 n1064
+CTOF_DEL    ---     0.495     R20C18A.D1 to     R20C18A.F1 SLICE_44
+ROUTE         2     0.635     R20C18A.F1 to     R20C18A.D0 n2399
+CTOF_DEL    ---     0.495     R20C18A.D0 to     R20C18A.F0 SLICE_44
+ROUTE         2     0.965     R20C18A.F0 to     R19C16A.D0 n2396
+CTOF_DEL    ---     0.495     R19C16A.D0 to     R19C16A.F0 SLICE_36
+ROUTE         2     0.635     R19C16A.F0 to     R19C16A.D1 n1004
+CTOF_DEL    ---     0.495     R19C16A.D1 to     R19C16A.F1 SLICE_36
+ROUTE         1     0.986     R19C16A.F1 to     R17C16C.A0 n2381
+CTOOFX_DEL  ---     0.721     R17C16C.A0 to   R17C16C.OFX0 SLICE_18
+ROUTE         3     1.794   R17C16C.OFX0 to EBR_R11C18.AD4 n251 (to clk_c)
+                  --------
+                   15.275   (36.8% logic, 63.2% route), 11 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to U1/SLICE_3:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     3.044       C1.PADDI to    R19C19B.CLK clk_c
+                  --------
+                    3.044   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to U2/btn_num_4__I_0:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     3.217       C1.PADDI to EBR_R11C18.CLK clk_c
+                  --------
+                    3.217   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Error: The following path exceeds requirements by 5.354ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              U1/cnt1_645__i28  (from clk_c +)
+   Destination:    SP8KC      Port           U2/btn_num_4__I_0(ASIC)  (to clk_c +)
+
+   Delay:              15.256ns  (36.9% logic, 63.1% route), 11 logic levels.
+
+ Constraint Details:
+
+     15.256ns physical path delay U1/SLICE_7 to U2/btn_num_4__I_0 exceeds
+      9.703ns delay constraint less
+     -0.173ns skew and
+     -0.026ns ADDR_SET requirement (totaling 9.902ns) by 5.354ns
+
+ Physical Path Details:
+
+      Data path U1/SLICE_7 to U2/btn_num_4__I_0:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.452    R19C21C.CLK to     R19C21C.Q1 U1/SLICE_7 (from clk_c)
+ROUTE         2     1.306     R19C21C.Q1 to     R20C19D.A1 U1/cnt1_28
+CTOF_DEL    ---     0.495     R20C19D.A1 to     R20C19D.F1 U1/SLICE_57
+ROUTE         1     0.693     R20C19D.F1 to     R20C20B.B0 U1/n40
+CTOF_DEL    ---     0.495     R20C20B.B0 to     R20C20B.F0 U1/SLICE_41
+ROUTE         1     0.436     R20C20B.F0 to     R20C20A.C0 U1/n44
+CTOF_DEL    ---     0.495     R20C20A.C0 to     R20C20A.F0 U1/SLICE_40
+ROUTE         1     0.744     R20C20A.F0 to     R20C19A.C0 U1/n46
+CTOF_DEL    ---     0.495     R20C19A.C0 to     R20C19A.F0 U1/SLICE_39
+ROUTE         1     0.744     R20C19A.F0 to     R20C20C.C1 U1/n10
+CTOF_DEL    ---     0.495     R20C20C.C1 to     R20C20C.F1 U1/SLICE_21
+ROUTE        24     1.007     R20C20C.F1 to     R20C18A.D1 n1064
+CTOF_DEL    ---     0.495     R20C18A.D1 to     R20C18A.F1 SLICE_44
+ROUTE         2     0.635     R20C18A.F1 to     R20C18A.D0 n2399
+CTOF_DEL    ---     0.495     R20C18A.D0 to     R20C18A.F0 SLICE_44
+ROUTE         2     0.965     R20C18A.F0 to     R19C16A.D0 n2396
+CTOF_DEL    ---     0.495     R19C16A.D0 to     R19C16A.F0 SLICE_36
+ROUTE         2     0.635     R19C16A.F0 to     R19C16C.D0 n1004
+CTOF_DEL    ---     0.495     R19C16C.D0 to     R19C16C.F0 SLICE_51
+ROUTE         1     0.626     R19C16C.F0 to     R19C16D.D0 n2361
+CTOOFX_DEL  ---     0.721     R19C16D.D0 to   R19C16D.OFX0 SLICE_17
+ROUTE         3     1.837   R19C16D.OFX0 to EBR_R11C18.AD3 n252 (to clk_c)
+                  --------
+                   15.256   (36.9% logic, 63.1% route), 11 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to U1/SLICE_7:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     3.044       C1.PADDI to    R19C21C.CLK clk_c
+                  --------
+                    3.044   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to U2/btn_num_4__I_0:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     3.217       C1.PADDI to EBR_R11C18.CLK clk_c
+                  --------
+                    3.217   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Error: The following path exceeds requirements by 5.276ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              U1/cnt1_645__i26  (from clk_c +)
+   Destination:    SP8KC      Port           U2/btn_num_4__I_0_13(ASIC)  (to clk_c +)
+
+   Delay:              15.178ns  (35.3% logic, 64.7% route), 10 logic levels.
+
+ Constraint Details:
+
+     15.178ns physical path delay U1/SLICE_8 to U2/btn_num_4__I_0_13 exceeds
+      9.703ns delay constraint less
+     -0.173ns skew and
+     -0.026ns ADDR_SET requirement (totaling 9.902ns) by 5.276ns
+
+ Physical Path Details:
+
+      Data path U1/SLICE_8 to U2/btn_num_4__I_0_13:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.452    R19C21B.CLK to     R19C21B.Q1 U1/SLICE_8 (from clk_c)
+ROUTE         2     1.476     R19C21B.Q1 to     R20C19D.D1 U1/cnt1_26
+CTOF_DEL    ---     0.495     R20C19D.D1 to     R20C19D.F1 U1/SLICE_57
+ROUTE         1     0.693     R20C19D.F1 to     R20C20B.B0 U1/n40
+CTOF_DEL    ---     0.495     R20C20B.B0 to     R20C20B.F0 U1/SLICE_41
+ROUTE         1     0.436     R20C20B.F0 to     R20C20A.C0 U1/n44
+CTOF_DEL    ---     0.495     R20C20A.C0 to     R20C20A.F0 U1/SLICE_40
+ROUTE         1     0.744     R20C20A.F0 to     R20C19A.C0 U1/n46
+CTOF_DEL    ---     0.495     R20C19A.C0 to     R20C19A.F0 U1/SLICE_39
+ROUTE         1     0.744     R20C19A.F0 to     R20C20C.C1 U1/n10
+CTOF_DEL    ---     0.495     R20C20C.C1 to     R20C20C.F1 U1/SLICE_21
+ROUTE        24     1.007     R20C20C.F1 to     R20C18A.D1 n1064
+CTOF_DEL    ---     0.495     R20C18A.D1 to     R20C18A.F1 SLICE_44
+ROUTE         2     0.654     R20C18A.F1 to     R18C18D.D0 n2399
+CTOF_DEL    ---     0.495     R18C18D.D0 to     R18C18D.F0 SLICE_48
+ROUTE         5     1.338     R18C18D.F0 to     R18C16B.A0 n1596
+CTOOFX_DEL  ---     0.721     R18C16B.A0 to   R18C16B.OFX0 i2015/SLICE_28
+ROUTE         1     0.744   R18C16B.OFX0 to     R19C16D.C0 n2363
+CTOOFX_DEL  ---     0.721     R19C16D.C0 to   R19C16D.OFX0 SLICE_17
+ROUTE         3     1.983   R19C16D.OFX0 to EBR_R11C13.AD3 n252 (to clk_c)
+                  --------
+                   15.178   (35.3% logic, 64.7% route), 10 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to U1/SLICE_8:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     3.044       C1.PADDI to    R19C21B.CLK clk_c
+                  --------
+                    3.044   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to U2/btn_num_4__I_0_13:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     3.217       C1.PADDI to EBR_R11C13.CLK clk_c
+                  --------
+                    3.217   (0.0% logic, 100.0% route), 0 logic levels.
+
+Warning:  64.334MHz is the maximum frequency for this preference.
+
+Report Summary
+--------------
+----------------------------------------------------------------------------
+Preference                              |   Constraint|       Actual|Levels
+----------------------------------------------------------------------------
+                                        |             |             |
+FREQUENCY NET "clk_c" 103.061000 MHz ;  |  103.061 MHz|   64.334 MHz|  11 *
+                                        |             |             |
+----------------------------------------------------------------------------
+
+
+1 preference(marked by "*" above) not met.
+
+----------------------------------------------------------------------------
+Critical Nets                           |   Loads|  Errors| % of total
+----------------------------------------------------------------------------
+n1064                                   |      24|    3036|     85.91%
+                                        |        |        |
+U1/n10                                  |       1|    2736|     77.42%
+                                        |        |        |
+U1/n46                                  |       1|    1983|     56.11%
+                                        |        |        |
+clk_c_enable_6                          |      14|    1106|     31.30%
+                                        |        |        |
+U1/n44                                  |       1|     990|     28.01%
+                                        |        |        |
+n1596                                   |       5|     934|     26.43%
+                                        |        |        |
+n252                                    |       3|     730|     20.66%
+                                        |        |        |
+n251                                    |       3|     729|     20.63%
+                                        |        |        |
+n2399                                   |       2|     716|     20.26%
+                                        |        |        |
+n250                                    |       3|     639|     18.08%
+                                        |        |        |
+n248                                    |       3|     632|     17.88%
+                                        |        |        |
+n249                                    |       3|     547|     15.48%
+                                        |        |        |
+U1/n40                                  |       1|     524|     14.83%
+                                        |        |        |
+U1/n38                                  |       1|     508|     14.37%
+                                        |        |        |
+n479                                    |       1|     500|     14.15%
+                                        |        |        |
+n2397                                   |       2|     492|     13.92%
+                                        |        |        |
+n873                                    |       5|     430|     12.17%
+                                        |        |        |
+n889                                    |       5|     427|     12.08%
+                                        |        |        |
+n2359                                   |       1|     421|     11.91%
+                                        |        |        |
+n2024                                   |       1|     385|     10.89%
+                                        |        |        |
+n29                                     |       1|     383|     10.84%
+                                        |        |        |
+n2363                                   |       1|     363|     10.27%
+                                        |        |        |
+U1/n42                                  |       1|     355|     10.05%
+                                        |        |        |
+----------------------------------------------------------------------------
+
+
+Clock Domains Analysis
+------------------------
+
+Found 1 clocks:
+
+Clock Domain: clk_c   Source: clk.PAD   Loads: 27
+   Covered under: FREQUENCY NET "clk_c" 103.061000 MHz ;
+
+
+Timing summary (Setup):
+---------------
+
+Timing errors: 3534  Score: 6343984
+Cumulative negative slack: 6343984
+
+Constraints cover 5940 paths, 1 nets, and 371 connections (80.65% coverage)
+
+--------------------------------------------------------------------------------
+Lattice TRACE Report - Hold, Version Diamond (64-bit) 3.14.0.75.2
+Sat Nov 22 19:41:02 2025
+
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+Copyright (c) 1995 AT&T Corp.   All rights reserved.
+Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+Copyright (c) 2001 Agere Systems   All rights reserved.
+Copyright (c) 2002-2024 Lattice Semiconductor Corporation,  All rights reserved.
+
+Report Information
+------------------
+Command line:    trce -v 10 -gt -sethld -sp 4 -sphld m -o lab1_impl1.twr -gui -msgset E:/code/vhdl/project/lab1/promote.xml lab1_impl1.ncd lab1_impl1.prf 
+Design file:     lab1_impl1.ncd
+Preference file: lab1_impl1.prf
+Device,speed:    LCMXO2-4000HC,m
+Report level:    verbose report, limited to 10 items per preference
+--------------------------------------------------------------------------------
+
+BLOCK ASYNCPATHS
+BLOCK RESETPATHS
+--------------------------------------------------------------------------------
+
+
+
+================================================================================
+Preference: FREQUENCY NET "clk_c" 103.061000 MHz ;
+            4096 items scored, 0 timing errors detected.
+--------------------------------------------------------------------------------
+
+
+Passed: The following path meets requirements by 0.379ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              row_num__i1  (from clk_c +)
+   Destination:    FF         Data in        row_num__i1  (to clk_c +)
+
+   Delay:               0.366ns  (63.9% logic, 36.1% route), 2 logic levels.
+
+ Constraint Details:
+
+      0.366ns physical path delay SLICE_24 to SLICE_24 meets
+     -0.013ns DIN_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling -0.013ns) by 0.379ns
+
+ Physical Path Details:
+
+      Data path SLICE_24 to SLICE_24:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.133    R17C16A.CLK to     R17C16A.Q0 SLICE_24 (from clk_c)
+ROUTE         6     0.132     R17C16A.Q0 to     R17C16A.A0 row_num_0
+CTOF_DEL    ---     0.101     R17C16A.A0 to     R17C16A.F0 SLICE_24
+ROUTE         1     0.000     R17C16A.F0 to    R17C16A.DI0 row_num_31_N_10_0 (to clk_c)
+                  --------
+                    0.366   (63.9% logic, 36.1% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to SLICE_24:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     1.116       C1.PADDI to    R17C16A.CLK clk_c
+                  --------
+                    1.116   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to SLICE_24:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     1.116       C1.PADDI to    R17C16A.CLK clk_c
+                  --------
+                    1.116   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.379ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              row_num__i2  (from clk_c +)
+   Destination:    FF         Data in        row_num__i2  (to clk_c +)
+
+   Delay:               0.366ns  (63.9% logic, 36.1% route), 2 logic levels.
+
+ Constraint Details:
+
+      0.366ns physical path delay SLICE_24 to SLICE_24 meets
+     -0.013ns DIN_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling -0.013ns) by 0.379ns
+
+ Physical Path Details:
+
+      Data path SLICE_24 to SLICE_24:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.133    R17C16A.CLK to     R17C16A.Q1 SLICE_24 (from clk_c)
+ROUTE         5     0.132     R17C16A.Q1 to     R17C16A.A1 row_num_1
+CTOF_DEL    ---     0.101     R17C16A.A1 to     R17C16A.F1 SLICE_24
+ROUTE         1     0.000     R17C16A.F1 to    R17C16A.DI1 row_num_31_N_10_1 (to clk_c)
+                  --------
+                    0.366   (63.9% logic, 36.1% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to SLICE_24:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     1.116       C1.PADDI to    R17C16A.CLK clk_c
+                  --------
+                    1.116   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to SLICE_24:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     1.116       C1.PADDI to    R17C16A.CLK clk_c
+                  --------
+                    1.116   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.379ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              U1/cnt1_645__i15  (from clk_c +)
+   Destination:    FF         Data in        U1/cnt1_645__i15  (to clk_c +)
+
+   Delay:               0.366ns  (63.9% logic, 36.1% route), 2 logic levels.
+
+ Constraint Details:
+
+      0.366ns physical path delay U1/SLICE_10 to U1/SLICE_10 meets
+     -0.013ns DIN_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling -0.013ns) by 0.379ns
+
+ Physical Path Details:
+
+      Data path U1/SLICE_10 to U1/SLICE_10:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.133    R19C20A.CLK to     R19C20A.Q0 U1/SLICE_10 (from clk_c)
+ROUTE         2     0.132     R19C20A.Q0 to     R19C20A.A0 U1/cnt1_15
+CTOF_DEL    ---     0.101     R19C20A.A0 to     R19C20A.F0 U1/SLICE_10
+ROUTE         1     0.000     R19C20A.F0 to    R19C20A.DI0 U1/n150 (to clk_c)
+                  --------
+                    0.366   (63.9% logic, 36.1% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to U1/SLICE_10:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     1.116       C1.PADDI to    R19C20A.CLK clk_c
+                  --------
+                    1.116   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to U1/SLICE_10:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     1.116       C1.PADDI to    R19C20A.CLK clk_c
+                  --------
+                    1.116   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.379ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              U1/cnt1_645__i13  (from clk_c +)
+   Destination:    FF         Data in        U1/cnt1_645__i13  (to clk_c +)
+
+   Delay:               0.366ns  (63.9% logic, 36.1% route), 2 logic levels.
+
+ Constraint Details:
+
+      0.366ns physical path delay U1/SLICE_11 to U1/SLICE_11 meets
+     -0.013ns DIN_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling -0.013ns) by 0.379ns
+
+ Physical Path Details:
+
+      Data path U1/SLICE_11 to U1/SLICE_11:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.133    R19C19D.CLK to     R19C19D.Q0 U1/SLICE_11 (from clk_c)
+ROUTE         2     0.132     R19C19D.Q0 to     R19C19D.A0 U1/cnt1_13
+CTOF_DEL    ---     0.101     R19C19D.A0 to     R19C19D.F0 U1/SLICE_11
+ROUTE         1     0.000     R19C19D.F0 to    R19C19D.DI0 U1/n152 (to clk_c)
+                  --------
+                    0.366   (63.9% logic, 36.1% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to U1/SLICE_11:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     1.116       C1.PADDI to    R19C19D.CLK clk_c
+                  --------
+                    1.116   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to U1/SLICE_11:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     1.116       C1.PADDI to    R19C19D.CLK clk_c
+                  --------
+                    1.116   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.379ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              U1/cnt1_645__i20  (from clk_c +)
+   Destination:    FF         Data in        U1/cnt1_645__i20  (to clk_c +)
+
+   Delay:               0.366ns  (63.9% logic, 36.1% route), 2 logic levels.
+
+ Constraint Details:
+
+      0.366ns physical path delay U1/SLICE_1 to U1/SLICE_1 meets
+     -0.013ns DIN_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling -0.013ns) by 0.379ns
+
+ Physical Path Details:
+
+      Data path U1/SLICE_1 to U1/SLICE_1:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.133    R19C20C.CLK to     R19C20C.Q1 U1/SLICE_1 (from clk_c)
+ROUTE         2     0.132     R19C20C.Q1 to     R19C20C.A1 U1/cnt1_20
+CTOF_DEL    ---     0.101     R19C20C.A1 to     R19C20C.F1 U1/SLICE_1
+ROUTE         1     0.000     R19C20C.F1 to    R19C20C.DI1 U1/n145 (to clk_c)
+                  --------
+                    0.366   (63.9% logic, 36.1% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to U1/SLICE_1:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     1.116       C1.PADDI to    R19C20C.CLK clk_c
+                  --------
+                    1.116   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to U1/SLICE_1:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     1.116       C1.PADDI to    R19C20C.CLK clk_c
+                  --------
+                    1.116   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.379ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              U1/cnt1_645__i8  (from clk_c +)
+   Destination:    FF         Data in        U1/cnt1_645__i8  (to clk_c +)
+
+   Delay:               0.366ns  (63.9% logic, 36.1% route), 2 logic levels.
+
+ Constraint Details:
+
+      0.366ns physical path delay U1/SLICE_4 to U1/SLICE_4 meets
+     -0.013ns DIN_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling -0.013ns) by 0.379ns
+
+ Physical Path Details:
+
+      Data path U1/SLICE_4 to U1/SLICE_4:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.133    R19C19A.CLK to     R19C19A.Q1 U1/SLICE_4 (from clk_c)
+ROUTE         2     0.132     R19C19A.Q1 to     R19C19A.A1 U1/cnt1_8
+CTOF_DEL    ---     0.101     R19C19A.A1 to     R19C19A.F1 U1/SLICE_4
+ROUTE         1     0.000     R19C19A.F1 to    R19C19A.DI1 U1/n157 (to clk_c)
+                  --------
+                    0.366   (63.9% logic, 36.1% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to U1/SLICE_4:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     1.116       C1.PADDI to    R19C19A.CLK clk_c
+                  --------
+                    1.116   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to U1/SLICE_4:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     1.116       C1.PADDI to    R19C19A.CLK clk_c
+                  --------
+                    1.116   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.379ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              U1/cnt1_645__i29  (from clk_c +)
+   Destination:    FF         Data in        U1/cnt1_645__i29  (to clk_c +)
+
+   Delay:               0.366ns  (63.9% logic, 36.1% route), 2 logic levels.
+
+ Constraint Details:
+
+      0.366ns physical path delay U1/SLICE_5 to U1/SLICE_5 meets
+     -0.013ns DIN_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling -0.013ns) by 0.379ns
+
+ Physical Path Details:
+
+      Data path U1/SLICE_5 to U1/SLICE_5:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.133    R19C21D.CLK to     R19C21D.Q0 U1/SLICE_5 (from clk_c)
+ROUTE         2     0.132     R19C21D.Q0 to     R19C21D.A0 U1/cnt1_29
+CTOF_DEL    ---     0.101     R19C21D.A0 to     R19C21D.F0 U1/SLICE_5
+ROUTE         1     0.000     R19C21D.F0 to    R19C21D.DI0 U1/n136 (to clk_c)
+                  --------
+                    0.366   (63.9% logic, 36.1% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to U1/SLICE_5:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     1.116       C1.PADDI to    R19C21D.CLK clk_c
+                  --------
+                    1.116   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to U1/SLICE_5:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     1.116       C1.PADDI to    R19C21D.CLK clk_c
+                  --------
+                    1.116   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.379ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              U1/cnt1_645__i12  (from clk_c +)
+   Destination:    FF         Data in        U1/cnt1_645__i12  (to clk_c +)
+
+   Delay:               0.366ns  (63.9% logic, 36.1% route), 2 logic levels.
+
+ Constraint Details:
+
+      0.366ns physical path delay U1/SLICE_13 to U1/SLICE_13 meets
+     -0.013ns DIN_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling -0.013ns) by 0.379ns
+
+ Physical Path Details:
+
+      Data path U1/SLICE_13 to U1/SLICE_13:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.133    R19C19C.CLK to     R19C19C.Q1 U1/SLICE_13 (from clk_c)
+ROUTE         2     0.132     R19C19C.Q1 to     R19C19C.A1 U1/cnt1_12
+CTOF_DEL    ---     0.101     R19C19C.A1 to     R19C19C.F1 U1/SLICE_13
+ROUTE         1     0.000     R19C19C.F1 to    R19C19C.DI1 U1/n153 (to clk_c)
+                  --------
+                    0.366   (63.9% logic, 36.1% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to U1/SLICE_13:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     1.116       C1.PADDI to    R19C19C.CLK clk_c
+                  --------
+                    1.116   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to U1/SLICE_13:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     1.116       C1.PADDI to    R19C19C.CLK clk_c
+                  --------
+                    1.116   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.379ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              U1/cnt1_645__i3  (from clk_c +)
+   Destination:    FF         Data in        U1/cnt1_645__i3  (to clk_c +)
+
+   Delay:               0.366ns  (63.9% logic, 36.1% route), 2 logic levels.
+
+ Constraint Details:
+
+      0.366ns physical path delay U1/SLICE_14 to U1/SLICE_14 meets
+     -0.013ns DIN_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling -0.013ns) by 0.379ns
+
+ Physical Path Details:
+
+      Data path U1/SLICE_14 to U1/SLICE_14:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.133    R19C18C.CLK to     R19C18C.Q0 U1/SLICE_14 (from clk_c)
+ROUTE         2     0.132     R19C18C.Q0 to     R19C18C.A0 U1/cnt1_3
+CTOF_DEL    ---     0.101     R19C18C.A0 to     R19C18C.F0 U1/SLICE_14
+ROUTE         1     0.000     R19C18C.F0 to    R19C18C.DI0 U1/n162 (to clk_c)
+                  --------
+                    0.366   (63.9% logic, 36.1% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to U1/SLICE_14:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     1.116       C1.PADDI to    R19C18C.CLK clk_c
+                  --------
+                    1.116   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to U1/SLICE_14:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     1.116       C1.PADDI to    R19C18C.CLK clk_c
+                  --------
+                    1.116   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.379ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              U1/cnt1_645__i2  (from clk_c +)
+   Destination:    FF         Data in        U1/cnt1_645__i2  (to clk_c +)
+
+   Delay:               0.366ns  (63.9% logic, 36.1% route), 2 logic levels.
+
+ Constraint Details:
+
+      0.366ns physical path delay U1/SLICE_16 to U1/SLICE_16 meets
+     -0.013ns DIN_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling -0.013ns) by 0.379ns
+
+ Physical Path Details:
+
+      Data path U1/SLICE_16 to U1/SLICE_16:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.133    R19C18B.CLK to     R19C18B.Q1 U1/SLICE_16 (from clk_c)
+ROUTE         2     0.132     R19C18B.Q1 to     R19C18B.A1 U1/cnt1_2
+CTOF_DEL    ---     0.101     R19C18B.A1 to     R19C18B.F1 U1/SLICE_16
+ROUTE         1     0.000     R19C18B.F1 to    R19C18B.DI1 U1/n163 (to clk_c)
+                  --------
+                    0.366   (63.9% logic, 36.1% route), 2 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path clk to U1/SLICE_16:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     1.116       C1.PADDI to    R19C18B.CLK clk_c
+                  --------
+                    1.116   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path clk to U1/SLICE_16:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE        27     1.116       C1.PADDI to    R19C18B.CLK clk_c
+                  --------
+                    1.116   (0.0% logic, 100.0% route), 0 logic levels.
+
+Report Summary
+--------------
+----------------------------------------------------------------------------
+Preference(MIN Delays)                  |   Constraint|       Actual|Levels
+----------------------------------------------------------------------------
+                                        |             |             |
+FREQUENCY NET "clk_c" 103.061000 MHz ;  |     0.000 ns|     0.379 ns|   2  
+                                        |             |             |
+----------------------------------------------------------------------------
+
+
+All preferences were met.
+
+
+Clock Domains Analysis
+------------------------
+
+Found 1 clocks:
+
+Clock Domain: clk_c   Source: clk.PAD   Loads: 27
+   Covered under: FREQUENCY NET "clk_c" 103.061000 MHz ;
+
+
+Timing summary (Hold):
+---------------
+
+Timing errors: 0  Score: 0
+Cumulative negative slack: 0
+
+Constraints cover 5940 paths, 1 nets, and 371 connections (80.65% coverage)
+
+
+
+Timing summary (Setup and Hold):
+---------------
+
+Timing errors: 3534 (setup), 0 (hold)
+Score: 6343984 (setup), 0 (hold)
+Cumulative negative slack: 6343984 (6343984+0)
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+

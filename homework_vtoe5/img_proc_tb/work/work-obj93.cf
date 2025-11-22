@@ -1,0 +1,9 @@
+v 3
+file "E:\code\vhdl\homework_vtoe5_20230925\img_proc_tb\" "img_proc_tb.vhd" "20250923055218.000" "20250928123441.172":
+  entity img_proc_tb at 1( 0) + 0 on 14;
+  architecture sim of img_proc_tb at 13( 148) + 0 on 15;
+  configuration tb_conf at 81( 2319) + 0 on 16;
+file "E:\code\vhdl\homework_vtoe5_20230925\img_proc_tb\" "vote5.vhd" "20250926133024.000" "20250928123441.132":
+  entity vote5 at 1( 0) + 0 on 11;
+  architecture concurrent_arch of vote5 at 13( 304) + 0 on 12;
+  architecture sequential_arch of vote5 at 35( 968) + 0 on 13;

@@ -1,0 +1,7 @@
+v 3
+file "E:\code\vhdl\homework_counter_ieee_numeric_std\problem\" "tb.vhd" "20251001030754.000" "20251001141354.169":
+  entity tb at 2( 4) + 0 on 13;
+  architecture arch of tb at 11( 106) + 0 on 14;
+file "E:\code\vhdl\homework_counter_ieee_numeric_std\problem\" "counter.vhd" "20251001061352.000" "20251001141354.126":
+  entity counter at 7( 181) + 0 on 11;
+  architecture a of counter at 20( 441) + 0 on 12;

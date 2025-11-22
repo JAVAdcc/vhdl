@@ -1,0 +1,30 @@
+---------------------------------------------------
+Report for cell top
+   Instance path: top
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      59.00        100.0
+                                  LUT4	      83.00        100.0
+                                 IOBUF	         29        100.0
+                                PFUREG	         44        100.0
+                                RIPPLE	         17        100.0
+                                   EBR	          2        100.0
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                                   seq	          1         0.0
+                           freqdivider	          1        40.7
+---------------------------------------------------
+Report for cell seq
+   Instance path: top/U2
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                   EBR	          2        100.0
+---------------------------------------------------
+Report for cell freqdivider
+   Instance path: top/U1
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      24.00        40.7
+                                  LUT4	      14.00        16.9
+                                PFUREG	         33        75.0
+                                RIPPLE	         17        100.0

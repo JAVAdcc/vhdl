@@ -1,0 +1,268 @@
+PAR: Place And Route Diamond (64-bit) 3.14.0.75.2.
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+Copyright (c) 1995 AT&T Corp.   All rights reserved.
+Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+Copyright (c) 2001 Agere Systems   All rights reserved.
+Copyright (c) 2002-2024 Lattice Semiconductor Corporation,  All rights reserved.
+Sat Nov 22 19:41:00 2025
+
+E:/lattice/ispfpga\bin\nt64\par -f lab1_impl1.p2t lab1_impl1_map.ncd
+lab1_impl1.dir lab1_impl1.prf -gui -msgset
+E:/code/vhdl/project/lab1/promote.xml
+
+
+Preference file: lab1_impl1.prf.
+
+Level/       Number       Worst        Timing       Worst        Timing       Run          NCD
+Cost [ncd]   Unrouted     Slack        Score        Slack(hold)  Score(hold)  Time         Status
+----------   --------     -----        ------       -----------  -----------  ----         ------
+5_1   *      0            -5.841       6343984      0.379        0            02           Completed
+
+* : Design saved.
+
+Total (real) run time for 1-seed: 2 secs 
+
+par done!
+
+Note: user must run 'Trace' for timing closure signoff.
+
+Lattice Place and Route Report for Design "lab1_impl1_map.ncd"
+Sat Nov 22 19:41:00 2025
+
+PAR: Place And Route Diamond (64-bit) 3.14.0.75.2.
+Command Line: par -w -l 5 -i 6 -t 1 -c 0 -e 0 -gui -msgset E:/code/vhdl/project/lab1/promote.xml -exp parUseNBR=1:parCDP=0:parCDR=0:parPathBased=OFF:parASE=1 lab1_impl1_map.ncd lab1_impl1.dir/5_1.ncd lab1_impl1.prf
+Preference file: lab1_impl1.prf.
+Placement level-cost: 5-1.
+Routing Iterations: 6
+
+Loading design for application par from file lab1_impl1_map.ncd.
+Design name: top
+NCD version: 3.3
+Vendor:      LATTICE
+Device:      LCMXO2-4000HC
+Package:     CSBGA132
+Performance: 4
+Loading device for application par from file 'xo2c4000.nph' in environment: E:/lattice/ispfpga.
+Package Status:                     Final          Version 1.44.
+Performance Hardware Data Status:   Final          Version 36.4.
+License checked out.
+
+
+Ignore Preference Error(s):  True
+Device utilization summary:
+
+   PIO (prelim)   29+4(JTAG)/280     12% used
+                  29+4(JTAG)/105     31% bonded
+
+   SLICE             59/2160          2% used
+
+   EBR                2/10           20% used
+
+
+INFO: Design contains EBR with ASYNC Reset Mode that has a limitation: The use of the EBR block asynchronous reset requires that certain timing be met between the clock and the reset within the memory block. See the device specific data sheet for additional details.
+INFO: Design contains pre-loadable EBR during configuration that has a requirement: Since the GSR is disabled for the EBR, make sure write enable and chip enable are inactive during wake-up, so that the pre-loaded initialization values will not be corrupted during wake-up state.
+Number of Signals: 188
+Number of Connections: 460
+
+Pin Constraint Summary:
+   29 out of 29 pins locked (100% locked).
+
+The following 1 signal is selected to use the primary clock routing resources:
+    clk_c (driver: clk, clk load #: 27)
+
+WARNING - par: Signal "clk_c" is selected to use Primary clock resources. However, its driver comp "clk" is located at "C1", which is not a dedicated pin for connecting to Primary clock resources. General routing has to be used to route this signal, and it might suffer from excessive delay or skew.
+
+The following 1 signal is selected to use the secondary clock routing resources:
+    n1064 (driver: U1/SLICE_21, clk load #: 0, sr load #: 17, ce load #: 0)
+
+No signal is selected as Global Set/Reset.
+Starting Placer Phase 0.
+............
+Finished Placer Phase 0.  REAL time: 0 secs 
+
+Starting Placer Phase 1.
+.................
+Placer score = 90322.
+Finished Placer Phase 1.  REAL time: 0 secs 
+
+Starting Placer Phase 2.
+.
+Placer score =  90322
+Finished Placer Phase 2.  REAL time: 0 secs 
+
+
+------------------ Clock Report ------------------
+
+Global Clock Resources:
+  CLK_PIN    : 0 out of 8 (0%)
+  General PIO: 1 out of 280 (0%)
+  PLL        : 0 out of 2 (0%)
+  DCM        : 0 out of 2 (0%)
+  DCC        : 0 out of 8 (0%)
+
+Global Clocks:
+  PRIMARY "clk_c" from comp "clk" on PIO site "C1 (PL4A)", clk load = 27
+  SECONDARY "n1064" from F1 on comp "U1/SLICE_21" on site "R20C20C", clk load = 0, ce load = 0, sr load = 17
+
+  PRIMARY  : 1 out of 8 (12%)
+  SECONDARY: 1 out of 8 (12%)
+
+Edge Clocks:
+  No edge clock selected.
+
+--------------- End of Clock Report ---------------
+
+
+I/O Usage Summary (final):
+   29 + 4(JTAG) out of 280 (11.8%) PIO sites used.
+   29 + 4(JTAG) out of 105 (31.4%) bonded PIO sites used.
+   Number of PIO comps: 29; differential: 0.
+   Number of Vref pins used: 0.
+
+I/O Bank Usage Summary:
++----------+---------------+------------+-----------+
+| I/O Bank | Usage         | Bank Vccio | Bank Vref |
++----------+---------------+------------+-----------+
+| 0        | 9 / 26 ( 34%) | 3.3V       | -         |
+| 1        | 5 / 26 ( 19%) | 3.3V       | -         |
+| 2        | 7 / 28 ( 25%) | 3.3V       | -         |
+| 3        | 1 / 7 ( 14%)  | 3.3V       | -         |
+| 4        | 3 / 8 ( 37%)  | 3.3V       | -         |
+| 5        | 4 / 10 ( 40%) | 3.3V       | -         |
++----------+---------------+------------+-----------+
+
+Total placer CPU time: 1 secs 
+
+Dumping design to file lab1_impl1.dir/5_1.ncd.
+
+0 connections routed; 460 unrouted.
+Starting router resource preassignment
+
+Completed router resource preassignment. Real time: 0 secs 
+
+Start NBR router at 19:41:01 11/22/25
+
+*****************************************************************
+Info: NBR allows conflicts(one node used by more than one signal)
+      in the earlier iterations. In each iteration, it tries to  
+      solve the conflicts while keeping the critical connections 
+      routed as short as possible. The routing process is said to
+      be completed when no conflicts exist and all connections   
+      are routed.                                                
+Note: NBR uses a different method to calculate timing slacks. The
+      worst slack and total negative slack may not be the same as
+      that in TRCE report. You should always run TRCE to verify  
+      your design.                                               
+*****************************************************************
+
+Start NBR special constraint process at 19:41:01 11/22/25
+
+Start NBR section for initial routing at 19:41:01 11/22/25
+Level 1, iteration 1
+4(0.00%) conflicts; 337(73.26%) untouched conns; 617065 (nbr) score; 
+Estimated worst slack/total negative slack<setup>: -5.580ns/-617.066ns; real time: 0 secs 
+Level 2, iteration 1
+29(0.01%) conflicts; 278(60.43%) untouched conns; 536215 (nbr) score; 
+Estimated worst slack/total negative slack<setup>: -5.330ns/-536.216ns; real time: 0 secs 
+Level 3, iteration 1
+24(0.01%) conflicts; 126(27.39%) untouched conns; 569420 (nbr) score; 
+Estimated worst slack/total negative slack<setup>: -5.594ns/-569.420ns; real time: 0 secs 
+Level 4, iteration 1
+13(0.01%) conflicts; 0(0.00%) untouched conn; 583927 (nbr) score; 
+Estimated worst slack/total negative slack<setup>: -5.671ns/-583.927ns; real time: 0 secs 
+
+Info: Initial congestion level at 75% usage is 0
+Info: Initial congestion area  at 75% usage is 0 (0.00%)
+
+Start NBR section for normal routing at 19:41:01 11/22/25
+Level 4, iteration 1
+18(0.01%) conflicts; 0(0.00%) untouched conn; 553745 (nbr) score; 
+Estimated worst slack/total negative slack<setup>: -5.353ns/-553.745ns; real time: 2 secs 
+Level 4, iteration 2
+16(0.01%) conflicts; 0(0.00%) untouched conn; 554265 (nbr) score; 
+Estimated worst slack/total negative slack<setup>: -5.381ns/-554.265ns; real time: 2 secs 
+Level 4, iteration 3
+11(0.00%) conflicts; 0(0.00%) untouched conn; 558905 (nbr) score; 
+Estimated worst slack/total negative slack<setup>: -5.414ns/-558.906ns; real time: 2 secs 
+Level 4, iteration 4
+9(0.00%) conflicts; 0(0.00%) untouched conn; 558905 (nbr) score; 
+Estimated worst slack/total negative slack<setup>: -5.414ns/-558.906ns; real time: 2 secs 
+Level 4, iteration 5
+5(0.00%) conflicts; 0(0.00%) untouched conn; 598370 (nbr) score; 
+Estimated worst slack/total negative slack<setup>: -5.671ns/-598.370ns; real time: 2 secs 
+Level 4, iteration 6
+4(0.00%) conflicts; 0(0.00%) untouched conn; 598370 (nbr) score; 
+Estimated worst slack/total negative slack<setup>: -5.671ns/-598.370ns; real time: 2 secs 
+Level 4, iteration 7
+2(0.00%) conflicts; 0(0.00%) untouched conn; 600577 (nbr) score; 
+Estimated worst slack/total negative slack<setup>: -5.671ns/-600.577ns; real time: 2 secs 
+Level 4, iteration 8
+1(0.00%) conflict; 0(0.00%) untouched conn; 600577 (nbr) score; 
+Estimated worst slack/total negative slack<setup>: -5.671ns/-600.577ns; real time: 2 secs 
+Level 4, iteration 9
+1(0.00%) conflict; 0(0.00%) untouched conn; 602067 (nbr) score; 
+Estimated worst slack/total negative slack<setup>: -5.671ns/-602.067ns; real time: 2 secs 
+Level 4, iteration 10
+0(0.00%) conflict; 0(0.00%) untouched conn; 602067 (nbr) score; 
+Estimated worst slack/total negative slack<setup>: -5.671ns/-602.067ns; real time: 2 secs 
+
+Start NBR section for performance tuning (iteration 1) at 19:41:02 11/22/25
+Level 4, iteration 1
+0(0.00%) conflict; 0(0.00%) untouched conn; 619286 (nbr) score; 
+Estimated worst slack/total negative slack<setup>: -5.841ns/-619.287ns; real time: 2 secs 
+
+Start NBR section for re-routing at 19:41:02 11/22/25
+Level 4, iteration 1
+0(0.00%) conflict; 0(0.00%) untouched conn; 619286 (nbr) score; 
+Estimated worst slack/total negative slack<setup>: -5.841ns/-619.287ns; real time: 2 secs 
+
+Start NBR section for post-routing at 19:41:02 11/22/25
+
+End NBR router with 0 unrouted connection
+
+NBR Summary
+-----------
+  Number of unrouted connections : 0 (0.00%)
+  Number of connections with timing violations : 189 (41.09%)
+  Estimated worst slack<setup> : -5.841ns
+  Timing score<setup> : 6343984
+-----------
+Notes: The timing info is calculated for SETUP only and all PAR_ADJs are ignored.
+
+
+
+Total CPU time 2 secs 
+Total REAL time: 2 secs 
+Completely routed.
+End of route.  460 routed (100.00%); 0 unrouted.
+
+Hold time timing score: 0, hold timing errors: 0
+
+Timing score: 6343984 
+
+Dumping design to file lab1_impl1.dir/5_1.ncd.
+
+
+All signals are completely routed.
+
+
+PAR_SUMMARY::Run status = Completed
+PAR_SUMMARY::Number of unrouted conns = 0
+PAR_SUMMARY::Worst  slack<setup/<ns>> = -5.841
+PAR_SUMMARY::Timing score<setup/<ns>> = 6343.984
+PAR_SUMMARY::Worst  slack<hold /<ns>> = 0.379
+PAR_SUMMARY::Timing score<hold /<ns>> = 0.000
+PAR_SUMMARY::Number of errors = 0
+
+Total CPU  time to completion: 2 secs 
+Total REAL time to completion: 2 secs 
+
+par done!
+
+Note: user must run 'Trace' for timing closure signoff.
+
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+Copyright (c) 1995 AT&T Corp.   All rights reserved.
+Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+Copyright (c) 2001 Agere Systems   All rights reserved.
+Copyright (c) 2002-2024 Lattice Semiconductor Corporation,  All rights reserved.

@@ -1,0 +1,9 @@
+v 3
+file "E:\code\vhdl\homework_vtoe5_20230925\problem\" "tb.vhd" "20250923055218.000" "20250928123405.625":
+  entity tb at 1( 0) + 0 on 14;
+  architecture sim of tb at 12( 141) + 0 on 15;
+  configuration tb_conf at 69( 1634) + 0 on 16;
+file "E:\code\vhdl\homework_vtoe5_20230925\problem\" "vote5.vhd" "20250923073908.000" "20250928123405.583":
+  entity vote5 at 1( 0) + 0 on 11;
+  architecture concurrent_arch of vote5 at 13( 304) + 0 on 12;
+  architecture sequential_arch of vote5 at 35( 968) + 0 on 13;

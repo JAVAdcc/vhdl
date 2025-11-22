@@ -1,0 +1,277 @@
+
+Loading design for application trce from file lab1_impl1_map.ncd.
+Design name: top
+NCD version: 3.3
+Vendor:      LATTICE
+Device:      LCMXO2-4000HC
+Package:     CSBGA132
+Performance: 4
+Loading device for application trce from file 'xo2c4000.nph' in environment: E:/lattice/ispfpga.
+Package Status:                     Final          Version 1.44.
+Performance Hardware Data Status:   Final          Version 36.4.
+Setup and Hold Report
+
+--------------------------------------------------------------------------------
+Lattice TRACE Report - Setup, Version Diamond (64-bit) 3.14.0.75.2
+Sat Nov 22 19:40:58 2025
+
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+Copyright (c) 1995 AT&T Corp.   All rights reserved.
+Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+Copyright (c) 2001 Agere Systems   All rights reserved.
+Copyright (c) 2002-2024 Lattice Semiconductor Corporation,  All rights reserved.
+
+Report Information
+------------------
+Command line:    trce -v 1 -gt -mapchkpnt 0 -sethld -o lab1_impl1.tw1 -gui -msgset E:/code/vhdl/project/lab1/promote.xml lab1_impl1_map.ncd lab1_impl1.prf 
+Design file:     lab1_impl1_map.ncd
+Preference file: lab1_impl1.prf
+Device,speed:    LCMXO2-4000HC,4
+Report level:    verbose report, limited to 1 item per preference
+--------------------------------------------------------------------------------
+
+Report Type:     based on TRACE automatically generated preferences
+BLOCK ASYNCPATHS
+BLOCK RESETPATHS
+--------------------------------------------------------------------------------
+
+
+
+================================================================================
+Preference: FREQUENCY NET "clk_c" 103.061000 MHz ;
+            4096 items scored, 3789 timing errors detected.
+--------------------------------------------------------------------------------
+
+
+Error: The following path exceeds requirements by 8.719ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              U1/cnt1_645__i12  (from clk_c +)
+   Destination:    SP8KC      Port           U2/btn_num_4__I_0(ASIC)  (to clk_c +)
+
+   Delay:              18.448ns  (30.5% logic, 69.5% route), 11 logic levels.
+
+ Constraint Details:
+
+     18.448ns physical path delay U1/SLICE_13 to U2/btn_num_4__I_0 exceeds
+      9.703ns delay constraint less
+     -0.026ns ADDR_SET requirement (totaling 9.729ns) by 8.719ns
+
+ Physical Path Details:
+
+      Data path U1/SLICE_13 to U2/btn_num_4__I_0:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.452 */SLICE_13.CLK to U1/SLICE_13.Q1 U1/SLICE_13 (from clk_c)
+ROUTE         2   e 1.234 U1/SLICE_13.Q1 to U1/SLICE_57.D1 U1/cnt1_12
+CTOF_DEL    ---     0.495 U1/SLICE_57.D1 to U1/SLICE_57.F1 U1/SLICE_57
+ROUTE         1   e 1.234 U1/SLICE_57.F1 to U1/SLICE_41.B0 U1/n40
+CTOF_DEL    ---     0.495 U1/SLICE_41.B0 to U1/SLICE_41.F0 U1/SLICE_41
+ROUTE         1   e 1.234 U1/SLICE_41.F0 to U1/SLICE_40.B0 U1/n44
+CTOF_DEL    ---     0.495 U1/SLICE_40.B0 to U1/SLICE_40.F0 U1/SLICE_40
+ROUTE         1   e 1.234 U1/SLICE_40.F0 to U1/SLICE_39.C0 U1/n46
+CTOF_DEL    ---     0.495 U1/SLICE_39.C0 to U1/SLICE_39.F0 U1/SLICE_39
+ROUTE         1   e 1.234 U1/SLICE_39.F0 to U1/SLICE_21.D1 U1/n10
+CTOF_DEL    ---     0.495 U1/SLICE_21.D1 to U1/SLICE_21.F1 U1/SLICE_21
+ROUTE        24   e 1.234 U1/SLICE_21.F1 to    SLICE_44.C1 n1064
+CTOF_DEL    ---     0.495    SLICE_44.C1 to    SLICE_44.F1 SLICE_44
+ROUTE         2   e 1.234    SLICE_44.F1 to    SLICE_48.C0 n2399
+CTOF_DEL    ---     0.495    SLICE_48.C0 to    SLICE_48.F0 SLICE_48
+ROUTE         5   e 0.480    SLICE_48.F0 to    SLICE_48.B1 n1596
+CTOF_DEL    ---     0.495    SLICE_48.B1 to    SLICE_48.F1 SLICE_48
+ROUTE         1   e 1.234    SLICE_48.F1 to *4/SLICE_29.D0 n330
+CTOOFX_DEL  ---     0.721 *4/SLICE_29.D0 to *SLICE_29.OFX0 mux_214_i4/SLICE_29
+ROUTE         1   e 1.234 *SLICE_29.OFX0 to    SLICE_20.D0 n479
+CTOF_DEL    ---     0.495    SLICE_20.D0 to    SLICE_20.F0 SLICE_20
+ROUTE         3   e 1.234    SLICE_20.F0 to *um_4__I_0.AD6 n249 (to clk_c)
+                  --------
+                   18.448   (30.5% logic, 69.5% route), 11 logic levels.
+
+Warning:  54.283MHz is the maximum frequency for this preference.
+
+Report Summary
+--------------
+----------------------------------------------------------------------------
+Preference                              |   Constraint|       Actual|Levels
+----------------------------------------------------------------------------
+                                        |             |             |
+FREQUENCY NET "clk_c" 103.061000 MHz ;  |  103.061 MHz|   54.283 MHz|  11 *
+                                        |             |             |
+----------------------------------------------------------------------------
+
+
+1 preference(marked by "*" above) not met.
+
+----------------------------------------------------------------------------
+Critical Nets                           |   Loads|  Errors| % of total
+----------------------------------------------------------------------------
+n1064                                   |      24|    3179|     83.90%
+                                        |        |        |
+U1/n10                                  |       1|    2756|     72.74%
+                                        |        |        |
+U1/n46                                  |       1|    1930|     50.94%
+                                        |        |        |
+clk_c_enable_6                          |      14|    1223|     32.28%
+                                        |        |        |
+n1596                                   |       5|    1072|     28.29%
+                                        |        |        |
+U1/n44                                  |       1|    1018|     26.87%
+                                        |        |        |
+n252                                    |       3|     793|     20.93%
+                                        |        |        |
+n251                                    |       3|     791|     20.88%
+                                        |        |        |
+n2399                                   |       2|     758|     20.01%
+                                        |        |        |
+n250                                    |       3|     723|     19.08%
+                                        |        |        |
+n248                                    |       3|     677|     17.87%
+                                        |        |        |
+n249                                    |       3|     651|     17.18%
+                                        |        |        |
+n479                                    |       1|     595|     15.70%
+                                        |        |        |
+n2397                                   |       2|     550|     14.52%
+                                        |        |        |
+U1/n40                                  |       1|     528|     13.94%
+                                        |        |        |
+n873                                    |       5|     464|     12.25%
+                                        |        |        |
+n2359                                   |       1|     458|     12.09%
+                                        |        |        |
+U1/n38                                  |       1|     456|     12.03%
+                                        |        |        |
+n889                                    |       5|     455|     12.01%
+                                        |        |        |
+n2024                                   |       1|     421|     11.11%
+                                        |        |        |
+n29                                     |       1|     417|     11.01%
+                                        |        |        |
+U1/n41                                  |       1|     408|     10.77%
+                                        |        |        |
+n2383                                   |       1|     399|     10.53%
+                                        |        |        |
+n2363                                   |       1|     399|     10.53%
+                                        |        |        |
+----------------------------------------------------------------------------
+
+
+Clock Domains Analysis
+------------------------
+
+Found 1 clocks:
+
+Clock Domain: clk_c   Source: clk.PAD   Loads: 27
+   Covered under: FREQUENCY NET "clk_c" 103.061000 MHz ;
+
+
+Timing summary (Setup):
+---------------
+
+Timing errors: 3789  Score: 11695629
+Cumulative negative slack: 11695629
+
+Constraints cover 5940 paths, 1 nets, and 371 connections (80.65% coverage)
+
+--------------------------------------------------------------------------------
+Lattice TRACE Report - Hold, Version Diamond (64-bit) 3.14.0.75.2
+Sat Nov 22 19:40:58 2025
+
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+Copyright (c) 1995 AT&T Corp.   All rights reserved.
+Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+Copyright (c) 2001 Agere Systems   All rights reserved.
+Copyright (c) 2002-2024 Lattice Semiconductor Corporation,  All rights reserved.
+
+Report Information
+------------------
+Command line:    trce -v 1 -gt -mapchkpnt 0 -sethld -o lab1_impl1.tw1 -gui -msgset E:/code/vhdl/project/lab1/promote.xml lab1_impl1_map.ncd lab1_impl1.prf 
+Design file:     lab1_impl1_map.ncd
+Preference file: lab1_impl1.prf
+Device,speed:    LCMXO2-4000HC,M
+Report level:    verbose report, limited to 1 item per preference
+--------------------------------------------------------------------------------
+
+BLOCK ASYNCPATHS
+BLOCK RESETPATHS
+--------------------------------------------------------------------------------
+
+
+
+================================================================================
+Preference: FREQUENCY NET "clk_c" 103.061000 MHz ;
+            4096 items scored, 0 timing errors detected.
+--------------------------------------------------------------------------------
+
+
+Passed: The following path meets requirements by 0.447ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              row_num__i1  (from clk_c +)
+   Destination:    FF         Data in        row_num__i2  (to clk_c +)
+
+   Delay:               0.434ns  (53.9% logic, 46.1% route), 2 logic levels.
+
+ Constraint Details:
+
+      0.434ns physical path delay SLICE_24 to SLICE_24 meets
+     -0.013ns DIN_HLD and
+      0.000ns delay constraint requirement (totaling -0.013ns) by 0.447ns
+
+ Physical Path Details:
+
+      Data path SLICE_24 to SLICE_24:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.133   SLICE_24.CLK to    SLICE_24.Q0 SLICE_24 (from clk_c)
+ROUTE         6   e 0.199    SLICE_24.Q0 to    SLICE_24.B1 row_num_0
+CTOF_DEL    ---     0.101    SLICE_24.B1 to    SLICE_24.F1 SLICE_24
+ROUTE         1   e 0.001    SLICE_24.F1 to   SLICE_24.DI1 row_num_31_N_10_1 (to clk_c)
+                  --------
+                    0.434   (53.9% logic, 46.1% route), 2 logic levels.
+
+Report Summary
+--------------
+----------------------------------------------------------------------------
+Preference(MIN Delays)                  |   Constraint|       Actual|Levels
+----------------------------------------------------------------------------
+                                        |             |             |
+FREQUENCY NET "clk_c" 103.061000 MHz ;  |     0.000 ns|     0.447 ns|   2  
+                                        |             |             |
+----------------------------------------------------------------------------
+
+
+All preferences were met.
+
+
+Clock Domains Analysis
+------------------------
+
+Found 1 clocks:
+
+Clock Domain: clk_c   Source: clk.PAD   Loads: 27
+   Covered under: FREQUENCY NET "clk_c" 103.061000 MHz ;
+
+
+Timing summary (Hold):
+---------------
+
+Timing errors: 0  Score: 0
+Cumulative negative slack: 0
+
+Constraints cover 5940 paths, 1 nets, and 371 connections (80.65% coverage)
+
+
+
+Timing summary (Setup and Hold):
+---------------
+
+Timing errors: 3789 (setup), 0 (hold)
+Score: 11695629 (setup), 0 (hold)
+Cumulative negative slack: 11695629 (11695629+0)
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+

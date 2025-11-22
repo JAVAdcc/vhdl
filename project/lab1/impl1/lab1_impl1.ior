@@ -1,0 +1,76 @@
+Loading design for application iotiming from file lab1_impl1.ncd.
+Design name: top
+NCD version: 3.3
+Vendor:      LATTICE
+Device:      LCMXO2-4000HC
+Package:     CSBGA132
+Performance: 5
+Package Status:                     Final          Version 1.44.
+Performance Hardware Data Status:   Final          Version 36.4.
+Loading design for application iotiming from file lab1_impl1.ncd.
+Design name: top
+NCD version: 3.3
+Vendor:      LATTICE
+Device:      LCMXO2-4000HC
+Package:     CSBGA132
+Performance: 6
+Package Status:                     Final          Version 1.44.
+Performance Hardware Data Status:   Final          Version 36.4.
+Loading design for application iotiming from file lab1_impl1.ncd.
+Design name: top
+NCD version: 3.3
+Vendor:      LATTICE
+Device:      LCMXO2-4000HC
+Package:     CSBGA132
+Performance: M
+Package Status:                     Final          Version 1.44.
+Performance Hardware Data Status:   Final          Version 36.4.
+// Design: top
+// Package: CSBGA132
+// ncd File: lab1_impl1.ncd
+// Version: Diamond (64-bit) 3.14.0.75.2
+// Written on Sat Nov 22 19:41:03 2025
+// M: Minimum Performance Grade
+// iotiming lab1_impl1.ncd lab1_impl1.prf -gui -msgset E:/code/vhdl/project/lab1/promote.xml
+
+I/O Timing Report (All units are in ns)
+
+Worst Case Results across Performance Grades (M, 6, 5, 4):
+
+// Input Setup and Hold Times
+
+Port   Clock Edge  Setup Performance_Grade  Hold Performance_Grade
+----------------------------------------------------------------------
+col[0] clk   R    12.577      4      -0.211     M
+col[1] clk   R    10.459      4      -0.382     M
+col[2] clk   R    10.770      4       0.473     4
+col[3] clk   R    10.859      4      -0.525     M
+key[0] clk   R    12.205      4      -0.098     M
+key[1] clk   R    10.736      4       0.018     M
+key[2] clk   R    11.023      4       0.045     M
+key[3] clk   R    10.395      4       0.015     M
+
+
+// Clock to Output Delay
+
+Port         Clock Edge  Max_Delay Performance_Grade  Min_Delay Performance_Grade
+------------------------------------------------------------------------
+row[0]       clk   R    10.390         4        3.258          M
+row[1]       clk   R    10.163         4        3.213          M
+row[2]       clk   R     9.214         4        2.961          M
+row[3]       clk   R     9.647         4        3.070          M
+seg_left[0]  clk   R    11.719         4        3.659          M
+seg_left[1]  clk   R    11.967         4        3.761          M
+seg_left[2]  clk   R    11.110         4        3.471          M
+seg_left[3]  clk   R    11.058         4        3.482          M
+seg_left[4]  clk   R    11.152         4        3.512          M
+seg_left[5]  clk   R    11.468         4        3.621          M
+seg_left[6]  clk   R    11.715         4        3.667          M
+seg_right[0] clk   R    11.468         4        3.621          M
+seg_right[1] clk   R    11.620         4        3.617          M
+seg_right[2] clk   R    11.241         4        3.557          M
+seg_right[3] clk   R    11.117         4        3.533          M
+seg_right[4] clk   R    10.984         4        3.491          M
+seg_right[5] clk   R    11.468         4        3.621          M
+seg_right[6] clk   R    11.715         4        3.667          M
+WARNING: you must also run trce with hold speed: 4

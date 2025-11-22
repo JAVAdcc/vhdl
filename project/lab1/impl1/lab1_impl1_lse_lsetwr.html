@@ -1,0 +1,316 @@
+<HTML>
+<HEAD><TITLE>Lattice Synthesis Timing Report</TITLE>
+<STYLE TYPE="text/css">
+<!--
+ body,pre{    font-family:'Courier New', monospace;    color: #000000;    font-size:88%;    background-color: #ffffff;}h1 {    font-weight: bold;    margin-top: 24px;    margin-bottom: 10px;    border-bottom: 3px solid #000;    font-size: 1em;}h2 {    font-weight: bold;    margin-top: 18px;    margin-bottom: 5px;    font-size: 0.90em;}h3 {    font-weight: bold;    margin-top: 12px;    margin-bottom: 5px;    font-size: 0.80em;}p {    font-size:78%;}P.Table {    margin-top: 4px;    margin-bottom: 4px;    margin-right: 4px;    margin-left: 4px;}table{    border-width: 1px 1px 1px 1px;    border-style: solid solid solid solid;    border-color: black black black black;    border-collapse: collapse;}th {    font-weight:bold;    padding: 4px;    border-width: 1px 1px 1px 1px;    border-style: solid solid solid solid;    border-color: black black black black;    vertical-align:top;    text-align:left;    font-size:78%;}td {    padding: 4px;    border-width: 1px 1px 1px 1px;    border-style: solid solid solid solid;    border-color: black black black black;    vertical-align:top;    font-size:78%;}a {    color:#013C9A;    text-decoration:none;}a:visited {    color:#013C9A;}a:hover, a:active {    text-decoration:underline;    color:#5BAFD4;}.pass{background-color: #00ff00;}.fail{background-color: #ff0000;}.comment{    font-size: 90%;    font-style: italic;}
+-->
+</STYLE>
+</HEAD>
+<PRE><A name="Map_Twr"></A><B><U><big>Lattice Synthesis Timing Report</big></U></B>
+--------------------------------------------------------------------------------
+Lattice Synthesis Timing Report, Version  
+Sat Nov 22 19:31:22 2025
+
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+Copyright (c) 1995 AT&T Corp.   All rights reserved.
+Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+Copyright (c) 2001 Agere Systems   All rights reserved.
+Copyright (c) 2002-2024 Lattice Semiconductor Corporation,  All rights reserved.
+
+<A name="mtw1_ri"></A><B><U><big>Report Information</big></U></B>
+------------------
+Design:     top
+Constraint file:  
+Report level:    verbose report, limited to 3 items per constraint
+--------------------------------------------------------------------------------
+
+
+
+================================================================================
+Constraint: create_clock -period 5.000000 -name clk0 [get_nets clk_c]
+            4096 items scored, 4096 timing errors detected.
+--------------------------------------------------------------------------------
+
+
+Error:  The following path violates requirements by 13.486ns
+
+ Logical Details:  Cell type  Pin type       Cell name  (clock net +/-)
+
+   Source:         FD1S3IX    CK             \U1/cnt1_645__i28  (from clk_c +)
+   Destination:    FD1S3AX    D              btn_num_i3  (to clk_c +)
+
+   Delay:                  18.326ns  (30.6% logic, 69.4% route), 12 logic levels.
+
+ Constraint Details:
+
+     18.326ns data_path \U1/cnt1_645__i28 to btn_num_i3 violates
+      5.000ns delay constraint less
+      0.160ns L_S requirement (totaling 4.840ns) by 13.486ns
+
+ Path Details: \U1/cnt1_645__i28 to btn_num_i3
+
+   Name    Fanout   Delay (ns)          Pins               Resource(Cell.Net)
+L_CO        ---     0.444             CK to Q              \U1/cnt1_645__i28 (from clk_c)
+Route         2   e 1.198                                  \U1/cnt1[28]
+LUT4        ---     0.493              C to Z              \U1/i16_4_lut
+Route         1   e 0.941                                  \U1/n40
+LUT4        ---     0.493              B to Z              \U1/i20_4_lut
+Route         1   e 0.941                                  \U1/n44
+LUT4        ---     0.493              B to Z              \U1/i22_4_lut
+Route         1   e 0.941                                  \U1/n46
+LUT4        ---     0.493              C to Z              \U1/i1_4_lut
+Route         1   e 0.941                                  \U1/n10
+LUT4        ---     0.493              D to Z              \U1/i1966_4_lut
+Route        39   e 2.051                                  n1064
+LUT4        ---     0.493              C to Z              i1_2_lut_rep_10_2_lut_3_lut_4_lut
+Route         2   e 1.141                                  n2399
+LUT4        ---     0.493              C to Z              i1962_4_lut
+Route         5   e 1.405                                  n1596
+LUT4        ---     0.493              B to Z              i1343_2_lut
+Route         1   e 0.941                                  n330
+LUT4        ---     0.493              D to Z              i1330_4_lut_4_lut
+Route         1   e 0.020                                  n444
+MUXL5       ---     0.233           BLUT to Z              mux_214_i4
+Route         1   e 0.941                                  n479
+LUT4        ---     0.493              D to Z              i1314_2_lut_4_lut
+Route         3   e 1.258                                  n249
+                  --------
+                   18.326  (30.6% logic, 69.4% route), 12 logic levels.
+
+
+Error:  The following path violates requirements by 13.486ns
+
+ Logical Details:  Cell type  Pin type       Cell name  (clock net +/-)
+
+   Source:         FD1S3IX    CK             \U1/cnt1_645__i26  (from clk_c +)
+   Destination:    FD1S3AX    D              btn_num_i3  (to clk_c +)
+
+   Delay:                  18.326ns  (30.6% logic, 69.4% route), 12 logic levels.
+
+ Constraint Details:
+
+     18.326ns data_path \U1/cnt1_645__i26 to btn_num_i3 violates
+      5.000ns delay constraint less
+      0.160ns L_S requirement (totaling 4.840ns) by 13.486ns
+
+ Path Details: \U1/cnt1_645__i26 to btn_num_i3
+
+   Name    Fanout   Delay (ns)          Pins               Resource(Cell.Net)
+L_CO        ---     0.444             CK to Q              \U1/cnt1_645__i26 (from clk_c)
+Route         2   e 1.198                                  \U1/cnt1[26]
+LUT4        ---     0.493              A to Z              \U1/i16_4_lut
+Route         1   e 0.941                                  \U1/n40
+LUT4        ---     0.493              B to Z              \U1/i20_4_lut
+Route         1   e 0.941                                  \U1/n44
+LUT4        ---     0.493              B to Z              \U1/i22_4_lut
+Route         1   e 0.941                                  \U1/n46
+LUT4        ---     0.493              C to Z              \U1/i1_4_lut
+Route         1   e 0.941                                  \U1/n10
+LUT4        ---     0.493              D to Z              \U1/i1966_4_lut
+Route        39   e 2.051                                  n1064
+LUT4        ---     0.493              C to Z              i1_2_lut_rep_10_2_lut_3_lut_4_lut
+Route         2   e 1.141                                  n2399
+LUT4        ---     0.493              C to Z              i1962_4_lut
+Route         5   e 1.405                                  n1596
+LUT4        ---     0.493              B to Z              i1343_2_lut
+Route         1   e 0.941                                  n330
+LUT4        ---     0.493              D to Z              i1330_4_lut_4_lut
+Route         1   e 0.020                                  n444
+MUXL5       ---     0.233           BLUT to Z              mux_214_i4
+Route         1   e 0.941                                  n479
+LUT4        ---     0.493              D to Z              i1314_2_lut_4_lut
+Route         3   e 1.258                                  n249
+                  --------
+                   18.326  (30.6% logic, 69.4% route), 12 logic levels.
+
+
+Error:  The following path violates requirements by 13.486ns
+
+ Logical Details:  Cell type  Pin type       Cell name  (clock net +/-)
+
+   Source:         FD1S3IX    CK             \U1/cnt1_645__i23  (from clk_c +)
+   Destination:    FD1S3AX    D              btn_num_i3  (to clk_c +)
+
+   Delay:                  18.326ns  (30.6% logic, 69.4% route), 12 logic levels.
+
+ Constraint Details:
+
+     18.326ns data_path \U1/cnt1_645__i23 to btn_num_i3 violates
+      5.000ns delay constraint less
+      0.160ns L_S requirement (totaling 4.840ns) by 13.486ns
+
+ Path Details: \U1/cnt1_645__i23 to btn_num_i3
+
+   Name    Fanout   Delay (ns)          Pins               Resource(Cell.Net)
+L_CO        ---     0.444             CK to Q              \U1/cnt1_645__i23 (from clk_c)
+Route         2   e 1.198                                  \U1/cnt1[23]
+LUT4        ---     0.493              A to Z              \U1/i6_2_lut
+Route         1   e 0.941                                  \U1/n30
+LUT4        ---     0.493              C to Z              \U1/i20_4_lut
+Route         1   e 0.941                                  \U1/n44
+LUT4        ---     0.493              B to Z              \U1/i22_4_lut
+Route         1   e 0.941                                  \U1/n46
+LUT4        ---     0.493              C to Z              \U1/i1_4_lut
+Route         1   e 0.941                                  \U1/n10
+LUT4        ---     0.493              D to Z              \U1/i1966_4_lut
+Route        39   e 2.051                                  n1064
+LUT4        ---     0.493              C to Z              i1_2_lut_rep_10_2_lut_3_lut_4_lut
+Route         2   e 1.141                                  n2399
+LUT4        ---     0.493              C to Z              i1962_4_lut
+Route         5   e 1.405                                  n1596
+LUT4        ---     0.493              B to Z              i1343_2_lut
+Route         1   e 0.941                                  n330
+LUT4        ---     0.493              D to Z              i1330_4_lut_4_lut
+Route         1   e 0.020                                  n444
+MUXL5       ---     0.233           BLUT to Z              mux_214_i4
+Route         1   e 0.941                                  n479
+LUT4        ---     0.493              D to Z              i1314_2_lut_4_lut
+Route         3   e 1.258                                  n249
+                  --------
+                   18.326  (30.6% logic, 69.4% route), 12 logic levels.
+
+Warning: 18.486 ns is the maximum delay for this constraint.
+
+
+<A name="mtw1_rs"></A><B><U><big>Timing Report Summary</big></U></B>
+--------------
+--------------------------------------------------------------------------------
+Constraint                              |   Constraint|       Actual|Levels
+--------------------------------------------------------------------------------
+                                        |             |             |
+create_clock -period 5.000000 -name     |             |             |
+clk0 [get_nets clk_c]                   |     5.000 ns|    18.486 ns|    12 *
+                                        |             |             |
+--------------------------------------------------------------------------------
+
+
+1 constraints not met.
+
+--------------------------------------------------------------------------------
+Critical Nets                           |   Loads|  Errors| % of total
+--------------------------------------------------------------------------------
+n1064                                   |      39|    3451|     84.25%
+                                        |        |        |
+\U1/n10                                 |       1|    2885|     70.43%
+                                        |        |        |
+\U1/n46                                 |       1|    1911|     46.66%
+                                        |        |        |
+clk_c_enable_6                          |      17|    1439|     35.13%
+                                        |        |        |
+n1596                                   |       5|    1087|     26.54%
+                                        |        |        |
+\U1/n44                                 |       1|     975|     23.80%
+                                        |        |        |
+n251                                    |       3|     860|     21.00%
+                                        |        |        |
+n252                                    |       3|     860|     21.00%
+                                        |        |        |
+n250                                    |       3|     809|     19.75%
+                                        |        |        |
+n2399                                   |       2|     772|     18.85%
+                                        |        |        |
+n248                                    |       3|     742|     18.12%
+                                        |        |        |
+n249                                    |       3|     690|     16.85%
+                                        |        |        |
+n479                                    |       1|     618|     15.09%
+                                        |        |        |
+n2364                                   |       1|     615|     15.01%
+                                        |        |        |
+n2384                                   |       1|     615|     15.01%
+                                        |        |        |
+n2397                                   |       2|     571|     13.94%
+                                        |        |        |
+n2359                                   |       1|     481|     11.74%
+                                        |        |        |
+n889                                    |       5|     480|     11.72%
+                                        |        |        |
+n873                                    |       5|     478|     11.67%
+                                        |        |        |
+\U1/n40                                 |       1|     473|     11.55%
+                                        |        |        |
+\U1/n38                                 |       1|     468|     11.43%
+                                        |        |        |
+\U1/n41                                 |       1|     444|     10.84%
+                                        |        |        |
+\U1/n42                                 |       1|     444|     10.84%
+                                        |        |        |
+n444                                    |       1|     429|     10.47%
+                                        |        |        |
+n2024                                   |       1|     426|     10.40%
+                                        |        |        |
+n29                                     |       1|     420|     10.25%
+                                        |        |        |
+n2363                                   |       1|     414|     10.11%
+                                        |        |        |
+n2383                                   |       1|     414|     10.11%
+                                        |        |        |
+--------------------------------------------------------------------------------
+
+
+<A name="mtw1_ts"></A><B><U><big>Timing summary:</big></U></B>
+---------------
+
+Timing errors: 4096  Score: 34347365
+
+Constraints cover  6534 paths, 181 nets, and 428 connections (82.8% coverage)
+
+
+Peak memory: 91934720 bytes, TRCE: 5521408 bytes, DLYMAN: 167936 bytes
+CPU_TIME_REPORT: 0 secs 
+
+
+
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+</PRE></FONT>
+</BODY>
+</HTML>

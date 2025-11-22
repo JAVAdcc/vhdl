@@ -1,0 +1,7 @@
+v 3
+file "E:\Downloads\vote\vote\" "tb.vhd" "20250923041720.000" "20250923122109.947":
+  entity tb at 1( 0) + 0 on 13;
+  architecture arch of tb at 10( 102) + 0 on 14;
+file "E:\Downloads\vote\vote\" "vote.vhd" "20250923041720.000" "20250923122109.903":
+  entity vote at 1( 0) + 0 on 11;
+  architecture vote_arch of vote at 10( 229) + 0 on 12;

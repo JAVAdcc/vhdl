@@ -1,0 +1,2830 @@
+
+// Verilog netlist produced by program ldbanno, Version Diamond (64-bit) 3.14.0.75.2
+
+// ldbanno -n Verilog -o lab1_impl1_vo.vo -w -neg -gui -msgset E:/code/vhdl/project/lab1/promote.xml lab1_impl1.ncd 
+// Netlist created on Sat Nov 22 19:40:57 2025
+// Netlist written on Sat Nov 22 19:41:04 2025
+// Design is for device LCMXO2-4000HC
+// Design is for package CSBGA132
+// Design is for performance grade 4
+
+`timescale 1 ns / 1 ps
+
+module top ( key, clk, col, row, seg_left, seg_right, sel_left, sel_right );
+  input  [0:3] key;
+  input  clk;
+  input  [0:3] col;
+  output [0:3] row;
+  output [0:6] seg_left;
+  output [0:6] seg_right;
+  output sel_left, sel_right;
+  wire   \U1/cnt1_0 , \U1/n165 , n1064, clk_c, \U1/n1997 , \U1/cnt1_20 , 
+         \U1/cnt1_19 , \U1/n145 , \U1/n146 , \U1/n2006 , \U1/n2007 , 
+         \U1/cnt1_31 , \U1/n134 , \U1/n2012 , \U1/cnt1_10 , \U1/cnt1_9 , 
+         \U1/n155 , \U1/n156 , \U1/n2001 , \U1/n2002 , \U1/cnt1_8 , 
+         \U1/cnt1_7 , \U1/n157 , \U1/n158 , \U1/n2000 , \U1/cnt1_30 , 
+         \U1/cnt1_29 , \U1/n135 , \U1/n136 , \U1/n2011 , \U1/cnt1_18 , 
+         \U1/cnt1_17 , \U1/n147 , \U1/n148 , \U1/n2005 , \U1/cnt1_28 , 
+         \U1/cnt1_27 , \U1/n137 , \U1/n138 , \U1/n2010 , \U1/cnt1_26 , 
+         \U1/cnt1_25 , \U1/n139 , \U1/n140 , \U1/n2009 , \U1/cnt1_6 , 
+         \U1/cnt1_5 , \U1/n159 , \U1/n160 , \U1/n1999 , \U1/cnt1_16 , 
+         \U1/cnt1_15 , \U1/n149 , \U1/n150 , \U1/n2004 , \U1/cnt1_14 , 
+         \U1/cnt1_13 , \U1/n151 , \U1/n152 , \U1/n2003 , \U1/cnt1_24 , 
+         \U1/cnt1_23 , \U1/n141 , \U1/n142 , \U1/n2008 , \U1/cnt1_12 , 
+         \U1/cnt1_11 , \U1/n153 , \U1/n154 , \U1/cnt1_4 , \U1/cnt1_3 , 
+         \U1/n161 , \U1/n162 , \U1/n1998 , \U1/cnt1_22 , \U1/cnt1_21 , 
+         \U1/n143 , \U1/n144 , \U1/cnt1_2 , \U1/cnt1_1 , \U1/n163 , \U1/n164 , 
+         n1036, n982, clk_c_enable_6, key_c_0, n2361, n2363, n889, n252, n2400, 
+         btn_num_0, n909, n2383, n2381, n251, btn_num_1, n1038, key_c_2, n2396, 
+         col_c_2, row_c_0, row_c_1, n250, n2249, n480, n445, btn_num_2, n2359, 
+         n2242, n2402, n479, n2035, n248, n249, btn_num_3, btn_num_4, 
+         \U1/n2246 , \U1/n10 , \U1/n2230 , clk40hz, \U1/clk40hz_N_87 , 
+         row_num_1, row_num_0, row_0_N_1_2, row_0_N_1_3, row_0_N_1_0, 
+         row_0_N_1_1, row_c_2, row_c_3, row_num_31_N_10_1, row_num_31_N_10_0, 
+         n2312, n91, n2336, n29, col_c_0, n873, n1596, n2398, n1057, n1054, 
+         n2303, n2397, n2408, n24, n330, key_c_3, key_c_1, n2407, n2320, n2322, 
+         n2395, n1004, col_c_1, col_c_3, n2406, \U1/n41 , \U1/n46 , \U1/n42 , 
+         \U1/n25 , \U1/n44 , \U1/n26 , \U1/n38 , \U1/n30 , \U1/n40 , n2298, 
+         n2299, n2399, n2405, n2324, n2266, n2024, GND_net, seg_left_c_1, 
+         seg_left_c_2, seg_left_c_3, seg_left_c_4, seg_left_c_5, seg_right_c_0, 
+         seg_left_c_6, seg_right_c_1, seg_right_c_2, seg_right_c_3, 
+         seg_right_c_4, seg_right_c_5, seg_right_c_6, seg_left_c_0, VCCI;
+
+  U1_SLICE_0 \U1/SLICE_0 ( .A1(\U1/cnt1_0 ), .DI1(\U1/n165 ), .LSR(n1064), 
+    .CLK(clk_c), .F1(\U1/n165 ), .Q1(\U1/cnt1_0 ), .FCO(\U1/n1997 ));
+  U1_SLICE_1 \U1/SLICE_1 ( .A1(\U1/cnt1_20 ), .A0(\U1/cnt1_19 ), 
+    .DI1(\U1/n145 ), .DI0(\U1/n146 ), .LSR(n1064), .CLK(clk_c), 
+    .FCI(\U1/n2006 ), .F0(\U1/n146 ), .Q0(\U1/cnt1_19 ), .F1(\U1/n145 ), 
+    .Q1(\U1/cnt1_20 ), .FCO(\U1/n2007 ));
+  U1_SLICE_2 \U1/SLICE_2 ( .A0(\U1/cnt1_31 ), .DI0(\U1/n134 ), .LSR(n1064), 
+    .CLK(clk_c), .FCI(\U1/n2012 ), .F0(\U1/n134 ), .Q0(\U1/cnt1_31 ));
+  U1_SLICE_3 \U1/SLICE_3 ( .A1(\U1/cnt1_10 ), .A0(\U1/cnt1_9 ), 
+    .DI1(\U1/n155 ), .DI0(\U1/n156 ), .LSR(n1064), .CLK(clk_c), 
+    .FCI(\U1/n2001 ), .F0(\U1/n156 ), .Q0(\U1/cnt1_9 ), .F1(\U1/n155 ), 
+    .Q1(\U1/cnt1_10 ), .FCO(\U1/n2002 ));
+  U1_SLICE_4 \U1/SLICE_4 ( .A1(\U1/cnt1_8 ), .A0(\U1/cnt1_7 ), .DI1(\U1/n157 ), 
+    .DI0(\U1/n158 ), .LSR(n1064), .CLK(clk_c), .FCI(\U1/n2000 ), 
+    .F0(\U1/n158 ), .Q0(\U1/cnt1_7 ), .F1(\U1/n157 ), .Q1(\U1/cnt1_8 ), 
+    .FCO(\U1/n2001 ));
+  U1_SLICE_5 \U1/SLICE_5 ( .A1(\U1/cnt1_30 ), .A0(\U1/cnt1_29 ), 
+    .DI1(\U1/n135 ), .DI0(\U1/n136 ), .LSR(n1064), .CLK(clk_c), 
+    .FCI(\U1/n2011 ), .F0(\U1/n136 ), .Q0(\U1/cnt1_29 ), .F1(\U1/n135 ), 
+    .Q1(\U1/cnt1_30 ), .FCO(\U1/n2012 ));
+  U1_SLICE_6 \U1/SLICE_6 ( .A1(\U1/cnt1_18 ), .A0(\U1/cnt1_17 ), 
+    .DI1(\U1/n147 ), .DI0(\U1/n148 ), .LSR(n1064), .CLK(clk_c), 
+    .FCI(\U1/n2005 ), .F0(\U1/n148 ), .Q0(\U1/cnt1_17 ), .F1(\U1/n147 ), 
+    .Q1(\U1/cnt1_18 ), .FCO(\U1/n2006 ));
+  U1_SLICE_7 \U1/SLICE_7 ( .A1(\U1/cnt1_28 ), .A0(\U1/cnt1_27 ), 
+    .DI1(\U1/n137 ), .DI0(\U1/n138 ), .LSR(n1064), .CLK(clk_c), 
+    .FCI(\U1/n2010 ), .F0(\U1/n138 ), .Q0(\U1/cnt1_27 ), .F1(\U1/n137 ), 
+    .Q1(\U1/cnt1_28 ), .FCO(\U1/n2011 ));
+  U1_SLICE_8 \U1/SLICE_8 ( .A1(\U1/cnt1_26 ), .A0(\U1/cnt1_25 ), 
+    .DI1(\U1/n139 ), .DI0(\U1/n140 ), .LSR(n1064), .CLK(clk_c), 
+    .FCI(\U1/n2009 ), .F0(\U1/n140 ), .Q0(\U1/cnt1_25 ), .F1(\U1/n139 ), 
+    .Q1(\U1/cnt1_26 ), .FCO(\U1/n2010 ));
+  U1_SLICE_9 \U1/SLICE_9 ( .A1(\U1/cnt1_6 ), .A0(\U1/cnt1_5 ), .DI1(\U1/n159 ), 
+    .DI0(\U1/n160 ), .LSR(n1064), .CLK(clk_c), .FCI(\U1/n1999 ), 
+    .F0(\U1/n160 ), .Q0(\U1/cnt1_5 ), .F1(\U1/n159 ), .Q1(\U1/cnt1_6 ), 
+    .FCO(\U1/n2000 ));
+  U1_SLICE_10 \U1/SLICE_10 ( .A1(\U1/cnt1_16 ), .A0(\U1/cnt1_15 ), 
+    .DI1(\U1/n149 ), .DI0(\U1/n150 ), .LSR(n1064), .CLK(clk_c), 
+    .FCI(\U1/n2004 ), .F0(\U1/n150 ), .Q0(\U1/cnt1_15 ), .F1(\U1/n149 ), 
+    .Q1(\U1/cnt1_16 ), .FCO(\U1/n2005 ));
+  U1_SLICE_11 \U1/SLICE_11 ( .A1(\U1/cnt1_14 ), .A0(\U1/cnt1_13 ), 
+    .DI1(\U1/n151 ), .DI0(\U1/n152 ), .LSR(n1064), .CLK(clk_c), 
+    .FCI(\U1/n2003 ), .F0(\U1/n152 ), .Q0(\U1/cnt1_13 ), .F1(\U1/n151 ), 
+    .Q1(\U1/cnt1_14 ), .FCO(\U1/n2004 ));
+  U1_SLICE_12 \U1/SLICE_12 ( .A1(\U1/cnt1_24 ), .A0(\U1/cnt1_23 ), 
+    .DI1(\U1/n141 ), .DI0(\U1/n142 ), .LSR(n1064), .CLK(clk_c), 
+    .FCI(\U1/n2008 ), .F0(\U1/n142 ), .Q0(\U1/cnt1_23 ), .F1(\U1/n141 ), 
+    .Q1(\U1/cnt1_24 ), .FCO(\U1/n2009 ));
+  U1_SLICE_13 \U1/SLICE_13 ( .A1(\U1/cnt1_12 ), .A0(\U1/cnt1_11 ), 
+    .DI1(\U1/n153 ), .DI0(\U1/n154 ), .LSR(n1064), .CLK(clk_c), 
+    .FCI(\U1/n2002 ), .F0(\U1/n154 ), .Q0(\U1/cnt1_11 ), .F1(\U1/n153 ), 
+    .Q1(\U1/cnt1_12 ), .FCO(\U1/n2003 ));
+  U1_SLICE_14 \U1/SLICE_14 ( .A1(\U1/cnt1_4 ), .A0(\U1/cnt1_3 ), 
+    .DI1(\U1/n161 ), .DI0(\U1/n162 ), .LSR(n1064), .CLK(clk_c), 
+    .FCI(\U1/n1998 ), .F0(\U1/n162 ), .Q0(\U1/cnt1_3 ), .F1(\U1/n161 ), 
+    .Q1(\U1/cnt1_4 ), .FCO(\U1/n1999 ));
+  U1_SLICE_15 \U1/SLICE_15 ( .A1(\U1/cnt1_22 ), .A0(\U1/cnt1_21 ), 
+    .DI1(\U1/n143 ), .DI0(\U1/n144 ), .LSR(n1064), .CLK(clk_c), 
+    .FCI(\U1/n2007 ), .F0(\U1/n144 ), .Q0(\U1/cnt1_21 ), .F1(\U1/n143 ), 
+    .Q1(\U1/cnt1_22 ), .FCO(\U1/n2008 ));
+  U1_SLICE_16 \U1/SLICE_16 ( .A1(\U1/cnt1_2 ), .A0(\U1/cnt1_1 ), 
+    .DI1(\U1/n163 ), .DI0(\U1/n164 ), .LSR(n1064), .CLK(clk_c), 
+    .FCI(\U1/n1997 ), .F0(\U1/n164 ), .Q0(\U1/cnt1_1 ), .F1(\U1/n163 ), 
+    .Q1(\U1/cnt1_2 ), .FCO(\U1/n1998 ));
+  SLICE_17 SLICE_17( .D1(n1036), .C1(n982), .B1(clk_c_enable_6), .A1(key_c_0), 
+    .D0(n2361), .C0(n2363), .B0(n889), .DI0(n252), .M0(n2400), .CLK(clk_c), 
+    .OFX0(n252), .Q0(btn_num_0));
+  SLICE_18 SLICE_18( .D1(n909), .C1(n1036), .B1(clk_c_enable_6), .A1(key_c_0), 
+    .D0(n2383), .B0(n889), .A0(n2381), .DI0(n251), .M0(n2400), .CLK(clk_c), 
+    .OFX0(n251), .Q0(btn_num_1));
+  SLICE_19 SLICE_19( .D1(n1038), .C1(key_c_2), .B1(clk_c_enable_6), .A1(n1036), 
+    .D0(n2396), .C0(col_c_2), .B0(row_c_0), .A0(row_c_1), .DI1(n250), 
+    .M1(n2249), .M0(n2400), .FXB(n480), .FXA(n445), .CLK(clk_c), .OFX0(n480), 
+    .Q1(btn_num_2), .OFX1(n250));
+  SLICE_20 SLICE_20( .D1(n2359), .C1(n2242), .B1(n2402), .A1(clk_c_enable_6), 
+    .D0(n479), .C0(n2402), .B0(n2035), .A0(clk_c_enable_6), .DI1(n248), 
+    .DI0(n249), .CLK(clk_c), .F0(n249), .Q0(btn_num_3), .F1(n248), 
+    .Q1(btn_num_4));
+  U1_SLICE_21 \U1/SLICE_21 ( .D1(\U1/n2246 ), .C1(\U1/n10 ), .B1(\U1/cnt1_7 ), 
+    .A1(\U1/n2230 ), .C0(n1064), .A0(clk40hz), .DI0(\U1/clk40hz_N_87 ), 
+    .CLK(clk_c), .F0(\U1/clk40hz_N_87 ), .Q0(clk40hz), .F1(n1064));
+  SLICE_22 SLICE_22( .D1(row_num_1), .B1(row_num_0), .D0(row_num_1), 
+    .B0(row_num_0), .DI1(row_0_N_1_2), .DI0(row_0_N_1_3), .CE(clk_c_enable_6), 
+    .CLK(clk_c), .F0(row_0_N_1_3), .Q0(row_c_0), .F1(row_0_N_1_2), 
+    .Q1(row_c_1));
+  SLICE_23 SLICE_23( .D1(row_num_0), .B1(row_num_1), .D0(row_num_0), 
+    .B0(row_num_1), .DI1(row_0_N_1_0), .DI0(row_0_N_1_1), .CE(clk_c_enable_6), 
+    .CLK(clk_c), .F0(row_0_N_1_1), .Q0(row_c_2), .F1(row_0_N_1_0), 
+    .Q1(row_c_3));
+  SLICE_24 SLICE_24( .C1(row_num_0), .A1(row_num_1), .A0(row_num_0), 
+    .DI1(row_num_31_N_10_1), .DI0(row_num_31_N_10_0), .CE(clk_c_enable_6), 
+    .CLK(clk_c), .F0(row_num_31_N_10_0), .Q0(row_num_0), 
+    .F1(row_num_31_N_10_1), .Q1(row_num_1));
+  i60_SLICE_25 \i60/SLICE_25 ( .D1(row_c_1), .C1(n2312), .B1(btn_num_4), 
+    .A1(n91), .D0(row_c_1), .C0(btn_num_4), .B0(n2336), .A0(n91), .M0(row_c_2), 
+    .OFX0(n29));
+  i2030_SLICE_26 \i2030/SLICE_26 ( .C1(row_c_2), .B1(col_c_2), .A1(col_c_0), 
+    .D0(n873), .C0(n1596), .B0(btn_num_1), .A0(col_c_2), .M0(n2398), 
+    .OFX0(n2383));
+  i1984_SLICE_27 \i1984/SLICE_27 ( .D1(n1057), .C1(n1054), .B1(row_c_1), 
+    .A1(row_c_0), .D0(n1057), .B0(row_c_1), .A0(row_c_0), .M0(row_c_2), 
+    .OFX0(n2303));
+  i2015_SLICE_28 \i2015/SLICE_28 ( .D1(col_c_2), .C1(col_c_0), .A1(row_c_2), 
+    .D0(n873), .C0(col_c_2), .B0(btn_num_0), .A0(n1596), .M0(n2398), 
+    .OFX0(n2363));
+  mux_214_i4_SLICE_29 \mux_214_i4/SLICE_29 ( .D1(row_c_3), .C1(n2397), 
+    .B1(n2408), .A1(n24), .D0(n873), .C0(n2398), .B0(n330), .A0(col_c_2), 
+    .M0(n889), .OFX0(n479));
+  mux_194_i3_SLICE_30 \mux_194_i3/SLICE_30 ( .D1(row_c_2), .C1(col_c_2), 
+    .D0(col_c_2), .C0(n1596), .B0(btn_num_2), .A0(n873), .M0(n2398), 
+    .OFX0(n445));
+  i2011_SLICE_31 \i2011/SLICE_31 ( .D1(col_c_2), .C1(n2035), .B1(clk40hz), 
+    .A1(n1064), .D0(n1596), .C0(n2035), .B0(btn_num_4), .A0(clk_c_enable_6), 
+    .M0(n873), .OFX0(n2359));
+  i2038_SLICE_32 \i2038/SLICE_32 ( .C1(btn_num_4), .B1(btn_num_3), 
+    .A1(btn_num_2), .D0(btn_num_3), .C0(btn_num_4), .B0(btn_num_1), 
+    .A0(btn_num_2), .M0(btn_num_0), .OFX0(n91));
+  SLICE_33 SLICE_33( .D1(n889), .C1(clk_c_enable_6), .B1(n2402), .A1(n2035), 
+    .D0(n2402), .C0(clk_c_enable_6), .B0(n2303), .A0(row_c_3), .F0(n889), 
+    .F1(n2249));
+  SLICE_34 SLICE_34( .D1(col_c_0), .C1(clk_c_enable_6), .B1(key_c_2), 
+    .A1(n1038), .D0(key_c_3), .C0(key_c_2), .B0(key_c_0), .A0(key_c_1), 
+    .F0(n1038), .F1(n909));
+  SLICE_35 SLICE_35( .D1(n2407), .C1(row_c_3), .B1(btn_num_3), .A1(btn_num_2), 
+    .D0(n2320), .C0(n2322), .B0(row_c_3), .A0(row_c_0), .F0(n2395), .F1(n2322));
+  SLICE_36 SLICE_36( .D1(n1004), .C1(col_c_0), .A1(col_c_2), .D0(n2396), 
+    .B0(row_c_1), .A0(row_c_0), .F0(n1004), .F1(n2381));
+  SLICE_37 SLICE_37( .D1(col_c_2), .C1(col_c_1), .B1(col_c_0), .A1(col_c_3), 
+    .D0(n1054), .C0(n1057), .B0(row_c_0), .A0(row_c_1), .F0(n24), .F1(n1054));
+  SLICE_38 SLICE_38( .D1(n2406), .C1(n2397), .B1(n1054), .A1(row_c_3), 
+    .D0(n1064), .C0(n2402), .B0(row_c_2), .A0(clk40hz), .F0(n2397), .F1(n873));
+  U1_SLICE_39 \U1/SLICE_39 ( .D1(\U1/cnt1_9 ), .C1(\U1/cnt1_16 ), 
+    .B1(\U1/cnt1_25 ), .A1(\U1/cnt1_13 ), .D0(\U1/n41 ), .C0(\U1/n46 ), 
+    .B0(\U1/n42 ), .A0(\U1/cnt1_8 ), .F0(\U1/n10 ), .F1(\U1/n42 ));
+  U1_SLICE_40 \U1/SLICE_40 ( .D1(\U1/cnt1_27 ), .C1(\U1/cnt1_15 ), 
+    .D0(\U1/n25 ), .C0(\U1/n44 ), .B0(\U1/n26 ), .A0(\U1/n38 ), .F0(\U1/n46 ), 
+    .F1(\U1/n26 ));
+  U1_SLICE_41 \U1/SLICE_41 ( .C1(\U1/cnt1_23 ), .B1(\U1/cnt1_22 ), 
+    .D0(\U1/cnt1_1 ), .C0(\U1/n30 ), .B0(\U1/n40 ), .A0(\U1/cnt1_31 ), 
+    .F0(\U1/n44 ), .F1(\U1/n30 ));
+  SLICE_42 SLICE_42( .C1(btn_num_0), .A1(btn_num_1), .D0(btn_num_2), 
+    .C0(n2407), .B0(btn_num_3), .A0(btn_num_4), .F0(n2320), .F1(n2407));
+  SLICE_43 SLICE_43( .C1(n2298), .B1(row_c_0), .A1(row_c_1), .D0(n1064), 
+    .C0(n2299), .B0(n2402), .A0(clk40hz), .F0(n2398), .F1(n2299));
+  SLICE_44 SLICE_44( .D1(n1064), .C1(n1036), .B1(n1038), .A1(clk40hz), 
+    .D0(n2399), .C0(row_c_2), .B0(row_c_3), .A0(n24), .F0(n2396), .F1(n2399));
+  SLICE_45 SLICE_45( .D1(n1038), .A1(n1036), .D0(key_c_1), .C0(key_c_3), 
+    .B0(key_c_2), .A0(key_c_0), .F0(n1036), .F1(n2402));
+  SLICE_46 SLICE_46( .D1(row_c_3), .C1(n2405), .B1(row_c_0), .A1(n1057), 
+    .D0(clk40hz), .C0(n2035), .B0(n2402), .A0(n1064), .F0(n2400), .F1(n2035));
+  SLICE_47 SLICE_47( .D1(col_c_0), .C1(col_c_1), .B1(col_c_2), .A1(col_c_3), 
+    .D0(row_c_2), .C0(n1057), .B0(row_c_3), .A0(n1054), .F0(n2298), .F1(n1057));
+  SLICE_48 SLICE_48( .C1(n1596), .B1(btn_num_3), .D0(n2399), .C0(n2324), 
+    .B0(n2266), .A0(n2024), .F0(n1596), .F1(n330));
+  SLICE_49 SLICE_49( .D1(n1064), .A1(clk40hz), .D0(n2299), .C0(n889), 
+    .B0(n2402), .A0(clk_c_enable_6), .F0(n2242), .F1(clk_c_enable_6));
+  SLICE_50 SLICE_50( .D1(btn_num_2), .C1(btn_num_0), .B1(btn_num_1), 
+    .A1(btn_num_3), .D0(btn_num_2), .C0(btn_num_0), .B0(btn_num_1), 
+    .A0(btn_num_3), .F0(n2312), .F1(n2336));
+  SLICE_51 SLICE_51( .D1(col_c_2), .C1(col_c_3), .B1(col_c_1), .A1(col_c_0), 
+    .D0(n1004), .C0(col_c_2), .A0(col_c_0), .F0(n2361), .F1(n2266));
+  SLICE_52 SLICE_52( .D1(row_c_2), .A1(row_c_1), .D0(row_c_2), .C0(n2395), 
+    .A0(row_c_1), .F0(n2324), .F1(n2405));
+  SLICE_53 SLICE_53( .B1(row_c_0), .A1(row_c_1), .D0(row_c_3), .B0(n29), 
+    .A0(row_c_0), .F0(n2024), .F1(n2406));
+  U1_SLICE_54 \U1/SLICE_54 ( .D1(\U1/cnt1_30 ), .C1(\U1/cnt1_2 ), 
+    .D0(\U1/cnt1_24 ), .C0(\U1/cnt1_29 ), .B0(\U1/cnt1_18 ), .A0(\U1/cnt1_3 ), 
+    .F0(\U1/n38 ), .F1(\U1/n25 ));
+  U1_SLICE_55 \U1/SLICE_55 ( .D1(\U1/cnt1_11 ), .C1(\U1/cnt1_17 ), 
+    .B1(\U1/cnt1_4 ), .A1(\U1/cnt1_5 ), .C0(\U1/cnt1_6 ), .B0(\U1/cnt1_14 ), 
+    .F0(\U1/n2230 ), .F1(\U1/n2246 ));
+  SLICE_56 SLICE_56( .D1(row_c_1), .B1(col_c_2), .D0(clk_c_enable_6), 
+    .C0(col_c_0), .B0(key_c_2), .A0(n1038), .F0(n982), .F1(n2408));
+  U1_SLICE_57 \U1/SLICE_57 ( .D1(\U1/cnt1_26 ), .C1(\U1/cnt1_12 ), 
+    .B1(\U1/cnt1_10 ), .A1(\U1/cnt1_28 ), .D0(\U1/cnt1_21 ), .C0(\U1/cnt1_19 ), 
+    .B0(\U1/cnt1_20 ), .A0(\U1/cnt1_0 ), .F0(\U1/n41 ), .F1(\U1/n40 ));
+  SLICE_58 SLICE_58( .F0(GND_net));
+  row_0_ \row[0]_I ( .PADDO(row_c_0), .row0(row[0]));
+  row_1_ \row[1]_I ( .PADDO(row_c_1), .row1(row[1]));
+  seg_left_5_ \seg_left[5]_I ( .PADDO(seg_left_c_1), .segleft5(seg_left[5]));
+  key_1_ \key[1]_I ( .PADDI(key_c_1), .key1(key[1]));
+  seg_left_4_ \seg_left[4]_I ( .PADDO(seg_left_c_2), .segleft4(seg_left[4]));
+  key_0_ \key[0]_I ( .PADDI(key_c_0), .key0(key[0]));
+  seg_left_3_ \seg_left[3]_I ( .PADDO(seg_left_c_3), .segleft3(seg_left[3]));
+  sel_right sel_right_I( .PADDO(GND_net), .sel_right(sel_right));
+  seg_left_2_ \seg_left[2]_I ( .PADDO(seg_left_c_4), .segleft2(seg_left[2]));
+  sel_left sel_left_I( .PADDO(GND_net), .sel_left(sel_left));
+  seg_left_1_ \seg_left[1]_I ( .PADDO(seg_left_c_5), .segleft1(seg_left[1]));
+  seg_right_6_ \seg_right[6]_I ( .PADDO(seg_right_c_0), 
+    .segright6(seg_right[6]));
+  seg_left_0_ \seg_left[0]_I ( .PADDO(seg_left_c_6), .segleft0(seg_left[0]));
+  row_3_ \row[3]_I ( .PADDO(row_c_3), .row3(row[3]));
+  seg_right_5_ \seg_right[5]_I ( .PADDO(seg_right_c_1), 
+    .segright5(seg_right[5]));
+  seg_right_4_ \seg_right[4]_I ( .PADDO(seg_right_c_2), 
+    .segright4(seg_right[4]));
+  col_3_ \col[3]_I ( .PADDI(col_c_3), .col3(col[3]));
+  seg_right_3_ \seg_right[3]_I ( .PADDO(seg_right_c_3), 
+    .segright3(seg_right[3]));
+  col_2_ \col[2]_I ( .PADDI(col_c_2), .col2(col[2]));
+  col_1_ \col[1]_I ( .PADDI(col_c_1), .col1(col[1]));
+  col_0_ \col[0]_I ( .PADDI(col_c_0), .col0(col[0]));
+  seg_right_2_ \seg_right[2]_I ( .PADDO(seg_right_c_4), 
+    .segright2(seg_right[2]));
+  row_2_ \row[2]_I ( .PADDO(row_c_2), .row2(row[2]));
+  seg_right_1_ \seg_right[1]_I ( .PADDO(seg_right_c_5), 
+    .segright1(seg_right[1]));
+  clk clk_I( .PADDI(clk_c), .clk(clk));
+  key_3_ \key[3]_I ( .PADDI(key_c_3), .key3(key[3]));
+  seg_right_0_ \seg_right[0]_I ( .PADDO(seg_right_c_6), 
+    .segright0(seg_right[0]));
+  seg_left_6_ \seg_left[6]_I ( .PADDO(seg_left_c_0), .segleft6(seg_left[6]));
+  key_2_ \key[2]_I ( .PADDI(key_c_2), .key2(key[2]));
+  U2_btn_num_4__I_0 \U2/btn_num_4__I_0 ( .ADA7(n248), .ADA6(n249), .ADA5(n250), 
+    .ADA4(n251), .ADA3(n252), .DOA6(seg_right_c_6), .DOA5(seg_right_c_5), 
+    .DOA4(seg_right_c_4), .DOA3(seg_right_c_3), .DOA2(seg_right_c_2), 
+    .DOA1(seg_right_c_1), .DOA0(seg_right_c_0), .CLKA(clk_c));
+  U2_btn_num_4__I_0_13 \U2/btn_num_4__I_0_13 ( .ADA7(n248), .ADA6(n249), 
+    .ADA5(n250), .ADA4(n251), .ADA3(n252), .DOA6(seg_left_c_6), 
+    .DOA5(seg_left_c_5), .DOA4(seg_left_c_4), .DOA3(seg_left_c_3), 
+    .DOA2(seg_left_c_2), .DOA1(seg_left_c_1), .DOA0(seg_left_c_0), 
+    .CLKA(clk_c));
+  VHI VHI_INST( .Z(VCCI));
+  PUR PUR_INST( .PUR(VCCI));
+  GSR GSR_INST( .GSR(VCCI));
+endmodule
+
+module U1_SLICE_0 ( input A1, DI1, LSR, CLK, output F1, Q1, FCO );
+  wire   VCCI, GNDI, DI1_dly, CLK_dly, LSR_dly;
+
+  vmuxregsre \U1/cnt1_645__i0 ( .D0(VCCI), .D1(DI1_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
+  vcc DRIVEVCC( .PWR1(VCCI));
+  ccu2 \U1/cnt1_645_add_4_1 ( .A0(GNDI), .B0(GNDI), .C0(GNDI), .D0(GNDI), 
+    .A1(A1), .B1(GNDI), .C1(GNDI), .D1(GNDI), .CI(GNDI), .S0(), .S1(F1), 
+    .CO1(FCO));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (A1 => F1) = (0:0:0,0:0:0);
+    (A1 => FCO) = (0:0:0,0:0:0);
+    (CLK => Q1) = (0:0:0,0:0:0);
+    $setuphold (posedge CLK, DI1, 0:0:0, 0:0:0,,,, CLK_dly, DI1_dly);
+    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
+    $width (posedge LSR, 0:0:0);
+    $width (negedge LSR, 0:0:0);
+    $width (posedge CLK, 0:0:0);
+    $width (negedge CLK, 0:0:0);
+  endspecify
+
+endmodule
+
+module vmuxregsre ( input D0, D1, SD, SP, CK, LSR, output Q );
+
+  FL1P3IY INST01( .D0(D0), .D1(D1), .SP(SP), .CK(CK), .SD(SD), .CD(LSR), .Q(Q));
+  defparam INST01.GSR = "DISABLED";
+endmodule
+
+module vcc ( output PWR1 );
+
+  VHI INST1( .Z(PWR1));
+endmodule
+
+module ccu2 ( input A0, B0, C0, D0, A1, B1, C1, D1, CI, output S0, S1, CO1 );
+
+  CCU2D inst1( .CIN(CI), .A0(A0), .B0(B0), .C0(C0), .D0(D0), .A1(A1), .B1(B1), 
+    .C1(C1), .D1(D1), .S0(S0), .S1(S1), .COUT(CO1));
+  defparam inst1.INIT0 = 16'hF000;
+  defparam inst1.INIT1 = 16'h0555;
+  defparam inst1.INJECT1_0 = "NO";
+  defparam inst1.INJECT1_1 = "NO";
+endmodule
+
+module gnd ( output PWR0 );
+
+  VLO INST1( .Z(PWR0));
+endmodule
+
+module U1_SLICE_1 ( input A1, A0, DI1, DI0, LSR, CLK, FCI, output F0, Q0, F1, 
+    Q1, FCO );
+  wire   VCCI, GNDI, DI1_dly, CLK_dly, DI0_dly, LSR_dly;
+
+  vmuxregsre \U1/cnt1_645__i20 ( .D0(VCCI), .D1(DI1_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
+  vcc DRIVEVCC( .PWR1(VCCI));
+  vmuxregsre \U1/cnt1_645__i19 ( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
+  ccu20001 \U1/cnt1_645_add_4_21 ( .A0(A0), .B0(GNDI), .C0(GNDI), .D0(GNDI), 
+    .A1(A1), .B1(GNDI), .C1(GNDI), .D1(GNDI), .CI(FCI), .S0(F0), .S1(F1), 
+    .CO1(FCO));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (A1 => F1) = (0:0:0,0:0:0);
+    (A1 => FCO) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+    (A0 => F1) = (0:0:0,0:0:0);
+    (A0 => FCO) = (0:0:0,0:0:0);
+    (CLK => Q0) = (0:0:0,0:0:0);
+    (CLK => Q1) = (0:0:0,0:0:0);
+    (FCI => F0) = (0:0:0,0:0:0);
+    (FCI => F1) = (0:0:0,0:0:0);
+    (FCI => FCO) = (0:0:0,0:0:0);
+    $setuphold (posedge CLK, DI1, 0:0:0, 0:0:0,,,, CLK_dly, DI1_dly);
+    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
+    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
+    $width (posedge LSR, 0:0:0);
+    $width (negedge LSR, 0:0:0);
+    $width (posedge CLK, 0:0:0);
+    $width (negedge CLK, 0:0:0);
+  endspecify
+
+endmodule
+
+module ccu20001 ( input A0, B0, C0, D0, A1, B1, C1, D1, CI, output S0, S1, CO1 );
+
+  CCU2D inst1( .CIN(CI), .A0(A0), .B0(B0), .C0(C0), .D0(D0), .A1(A1), .B1(B1), 
+    .C1(C1), .D1(D1), .S0(S0), .S1(S1), .COUT(CO1));
+  defparam inst1.INIT0 = 16'hfaaa;
+  defparam inst1.INIT1 = 16'hfaaa;
+  defparam inst1.INJECT1_0 = "NO";
+  defparam inst1.INJECT1_1 = "NO";
+endmodule
+
+module U1_SLICE_2 ( input A0, DI0, LSR, CLK, FCI, output F0, Q0 );
+  wire   VCCI, GNDI, DI0_dly, CLK_dly, LSR_dly;
+
+  vmuxregsre \U1/cnt1_645__i31 ( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
+  vcc DRIVEVCC( .PWR1(VCCI));
+  ccu20002 \U1/cnt1_645_add_4_33 ( .A0(A0), .B0(GNDI), .C0(GNDI), .D0(GNDI), 
+    .A1(GNDI), .B1(GNDI), .C1(GNDI), .D1(GNDI), .CI(FCI), .S0(F0), .S1(), 
+    .CO1());
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (A0 => F0) = (0:0:0,0:0:0);
+    (CLK => Q0) = (0:0:0,0:0:0);
+    (FCI => F0) = (0:0:0,0:0:0);
+    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
+    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
+    $width (posedge LSR, 0:0:0);
+    $width (negedge LSR, 0:0:0);
+    $width (posedge CLK, 0:0:0);
+    $width (negedge CLK, 0:0:0);
+  endspecify
+
+endmodule
+
+module ccu20002 ( input A0, B0, C0, D0, A1, B1, C1, D1, CI, output S0, S1, CO1 );
+
+  CCU2D inst1( .CIN(CI), .A0(A0), .B0(B0), .C0(C0), .D0(D0), .A1(A1), .B1(B1), 
+    .C1(C1), .D1(D1), .S0(S0), .S1(S1), .COUT(CO1));
+  defparam inst1.INIT0 = 16'hfaaa;
+  defparam inst1.INIT1 = 16'h0000;
+  defparam inst1.INJECT1_0 = "NO";
+  defparam inst1.INJECT1_1 = "NO";
+endmodule
+
+module U1_SLICE_3 ( input A1, A0, DI1, DI0, LSR, CLK, FCI, output F0, Q0, F1, 
+    Q1, FCO );
+  wire   VCCI, GNDI, DI1_dly, CLK_dly, DI0_dly, LSR_dly;
+
+  vmuxregsre \U1/cnt1_645__i10 ( .D0(VCCI), .D1(DI1_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
+  vcc DRIVEVCC( .PWR1(VCCI));
+  vmuxregsre \U1/cnt1_645__i9 ( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
+  ccu20001 \U1/cnt1_645_add_4_11 ( .A0(A0), .B0(GNDI), .C0(GNDI), .D0(GNDI), 
+    .A1(A1), .B1(GNDI), .C1(GNDI), .D1(GNDI), .CI(FCI), .S0(F0), .S1(F1), 
+    .CO1(FCO));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (A1 => F1) = (0:0:0,0:0:0);
+    (A1 => FCO) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+    (A0 => F1) = (0:0:0,0:0:0);
+    (A0 => FCO) = (0:0:0,0:0:0);
+    (CLK => Q0) = (0:0:0,0:0:0);
+    (CLK => Q1) = (0:0:0,0:0:0);
+    (FCI => F0) = (0:0:0,0:0:0);
+    (FCI => F1) = (0:0:0,0:0:0);
+    (FCI => FCO) = (0:0:0,0:0:0);
+    $setuphold (posedge CLK, DI1, 0:0:0, 0:0:0,,,, CLK_dly, DI1_dly);
+    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
+    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
+    $width (posedge LSR, 0:0:0);
+    $width (negedge LSR, 0:0:0);
+    $width (posedge CLK, 0:0:0);
+    $width (negedge CLK, 0:0:0);
+  endspecify
+
+endmodule
+
+module U1_SLICE_4 ( input A1, A0, DI1, DI0, LSR, CLK, FCI, output F0, Q0, F1, 
+    Q1, FCO );
+  wire   VCCI, GNDI, DI1_dly, CLK_dly, DI0_dly, LSR_dly;
+
+  vmuxregsre \U1/cnt1_645__i8 ( .D0(VCCI), .D1(DI1_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
+  vcc DRIVEVCC( .PWR1(VCCI));
+  vmuxregsre \U1/cnt1_645__i7 ( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
+  ccu20001 \U1/cnt1_645_add_4_9 ( .A0(A0), .B0(GNDI), .C0(GNDI), .D0(GNDI), 
+    .A1(A1), .B1(GNDI), .C1(GNDI), .D1(GNDI), .CI(FCI), .S0(F0), .S1(F1), 
+    .CO1(FCO));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (A1 => F1) = (0:0:0,0:0:0);
+    (A1 => FCO) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+    (A0 => F1) = (0:0:0,0:0:0);
+    (A0 => FCO) = (0:0:0,0:0:0);
+    (CLK => Q0) = (0:0:0,0:0:0);
+    (CLK => Q1) = (0:0:0,0:0:0);
+    (FCI => F0) = (0:0:0,0:0:0);
+    (FCI => F1) = (0:0:0,0:0:0);
+    (FCI => FCO) = (0:0:0,0:0:0);
+    $setuphold (posedge CLK, DI1, 0:0:0, 0:0:0,,,, CLK_dly, DI1_dly);
+    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
+    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
+    $width (posedge LSR, 0:0:0);
+    $width (negedge LSR, 0:0:0);
+    $width (posedge CLK, 0:0:0);
+    $width (negedge CLK, 0:0:0);
+  endspecify
+
+endmodule
+
+module U1_SLICE_5 ( input A1, A0, DI1, DI0, LSR, CLK, FCI, output F0, Q0, F1, 
+    Q1, FCO );
+  wire   VCCI, GNDI, DI1_dly, CLK_dly, DI0_dly, LSR_dly;
+
+  vmuxregsre \U1/cnt1_645__i30 ( .D0(VCCI), .D1(DI1_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
+  vcc DRIVEVCC( .PWR1(VCCI));
+  vmuxregsre \U1/cnt1_645__i29 ( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
+  ccu20001 \U1/cnt1_645_add_4_31 ( .A0(A0), .B0(GNDI), .C0(GNDI), .D0(GNDI), 
+    .A1(A1), .B1(GNDI), .C1(GNDI), .D1(GNDI), .CI(FCI), .S0(F0), .S1(F1), 
+    .CO1(FCO));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (A1 => F1) = (0:0:0,0:0:0);
+    (A1 => FCO) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+    (A0 => F1) = (0:0:0,0:0:0);
+    (A0 => FCO) = (0:0:0,0:0:0);
+    (CLK => Q0) = (0:0:0,0:0:0);
+    (CLK => Q1) = (0:0:0,0:0:0);
+    (FCI => F0) = (0:0:0,0:0:0);
+    (FCI => F1) = (0:0:0,0:0:0);
+    (FCI => FCO) = (0:0:0,0:0:0);
+    $setuphold (posedge CLK, DI1, 0:0:0, 0:0:0,,,, CLK_dly, DI1_dly);
+    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
+    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
+    $width (posedge LSR, 0:0:0);
+    $width (negedge LSR, 0:0:0);
+    $width (posedge CLK, 0:0:0);
+    $width (negedge CLK, 0:0:0);
+  endspecify
+
+endmodule
+
+module U1_SLICE_6 ( input A1, A0, DI1, DI0, LSR, CLK, FCI, output F0, Q0, F1, 
+    Q1, FCO );
+  wire   VCCI, GNDI, DI1_dly, CLK_dly, DI0_dly, LSR_dly;
+
+  vmuxregsre \U1/cnt1_645__i18 ( .D0(VCCI), .D1(DI1_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
+  vcc DRIVEVCC( .PWR1(VCCI));
+  vmuxregsre \U1/cnt1_645__i17 ( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
+  ccu20001 \U1/cnt1_645_add_4_19 ( .A0(A0), .B0(GNDI), .C0(GNDI), .D0(GNDI), 
+    .A1(A1), .B1(GNDI), .C1(GNDI), .D1(GNDI), .CI(FCI), .S0(F0), .S1(F1), 
+    .CO1(FCO));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (A1 => F1) = (0:0:0,0:0:0);
+    (A1 => FCO) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+    (A0 => F1) = (0:0:0,0:0:0);
+    (A0 => FCO) = (0:0:0,0:0:0);
+    (CLK => Q0) = (0:0:0,0:0:0);
+    (CLK => Q1) = (0:0:0,0:0:0);
+    (FCI => F0) = (0:0:0,0:0:0);
+    (FCI => F1) = (0:0:0,0:0:0);
+    (FCI => FCO) = (0:0:0,0:0:0);
+    $setuphold (posedge CLK, DI1, 0:0:0, 0:0:0,,,, CLK_dly, DI1_dly);
+    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
+    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
+    $width (posedge LSR, 0:0:0);
+    $width (negedge LSR, 0:0:0);
+    $width (posedge CLK, 0:0:0);
+    $width (negedge CLK, 0:0:0);
+  endspecify
+
+endmodule
+
+module U1_SLICE_7 ( input A1, A0, DI1, DI0, LSR, CLK, FCI, output F0, Q0, F1, 
+    Q1, FCO );
+  wire   VCCI, GNDI, DI1_dly, CLK_dly, DI0_dly, LSR_dly;
+
+  vmuxregsre \U1/cnt1_645__i28 ( .D0(VCCI), .D1(DI1_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
+  vcc DRIVEVCC( .PWR1(VCCI));
+  vmuxregsre \U1/cnt1_645__i27 ( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
+  ccu20001 \U1/cnt1_645_add_4_29 ( .A0(A0), .B0(GNDI), .C0(GNDI), .D0(GNDI), 
+    .A1(A1), .B1(GNDI), .C1(GNDI), .D1(GNDI), .CI(FCI), .S0(F0), .S1(F1), 
+    .CO1(FCO));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (A1 => F1) = (0:0:0,0:0:0);
+    (A1 => FCO) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+    (A0 => F1) = (0:0:0,0:0:0);
+    (A0 => FCO) = (0:0:0,0:0:0);
+    (CLK => Q0) = (0:0:0,0:0:0);
+    (CLK => Q1) = (0:0:0,0:0:0);
+    (FCI => F0) = (0:0:0,0:0:0);
+    (FCI => F1) = (0:0:0,0:0:0);
+    (FCI => FCO) = (0:0:0,0:0:0);
+    $setuphold (posedge CLK, DI1, 0:0:0, 0:0:0,,,, CLK_dly, DI1_dly);
+    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
+    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
+    $width (posedge LSR, 0:0:0);
+    $width (negedge LSR, 0:0:0);
+    $width (posedge CLK, 0:0:0);
+    $width (negedge CLK, 0:0:0);
+  endspecify
+
+endmodule
+
+module U1_SLICE_8 ( input A1, A0, DI1, DI0, LSR, CLK, FCI, output F0, Q0, F1, 
+    Q1, FCO );
+  wire   VCCI, GNDI, DI1_dly, CLK_dly, DI0_dly, LSR_dly;
+
+  vmuxregsre \U1/cnt1_645__i26 ( .D0(VCCI), .D1(DI1_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
+  vcc DRIVEVCC( .PWR1(VCCI));
+  vmuxregsre \U1/cnt1_645__i25 ( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
+  ccu20001 \U1/cnt1_645_add_4_27 ( .A0(A0), .B0(GNDI), .C0(GNDI), .D0(GNDI), 
+    .A1(A1), .B1(GNDI), .C1(GNDI), .D1(GNDI), .CI(FCI), .S0(F0), .S1(F1), 
+    .CO1(FCO));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (A1 => F1) = (0:0:0,0:0:0);
+    (A1 => FCO) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+    (A0 => F1) = (0:0:0,0:0:0);
+    (A0 => FCO) = (0:0:0,0:0:0);
+    (CLK => Q0) = (0:0:0,0:0:0);
+    (CLK => Q1) = (0:0:0,0:0:0);
+    (FCI => F0) = (0:0:0,0:0:0);
+    (FCI => F1) = (0:0:0,0:0:0);
+    (FCI => FCO) = (0:0:0,0:0:0);
+    $setuphold (posedge CLK, DI1, 0:0:0, 0:0:0,,,, CLK_dly, DI1_dly);
+    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
+    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
+    $width (posedge LSR, 0:0:0);
+    $width (negedge LSR, 0:0:0);
+    $width (posedge CLK, 0:0:0);
+    $width (negedge CLK, 0:0:0);
+  endspecify
+
+endmodule
+
+module U1_SLICE_9 ( input A1, A0, DI1, DI0, LSR, CLK, FCI, output F0, Q0, F1, 
+    Q1, FCO );
+  wire   VCCI, GNDI, DI1_dly, CLK_dly, DI0_dly, LSR_dly;
+
+  vmuxregsre \U1/cnt1_645__i6 ( .D0(VCCI), .D1(DI1_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
+  vcc DRIVEVCC( .PWR1(VCCI));
+  vmuxregsre \U1/cnt1_645__i5 ( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
+  ccu20001 \U1/cnt1_645_add_4_7 ( .A0(A0), .B0(GNDI), .C0(GNDI), .D0(GNDI), 
+    .A1(A1), .B1(GNDI), .C1(GNDI), .D1(GNDI), .CI(FCI), .S0(F0), .S1(F1), 
+    .CO1(FCO));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (A1 => F1) = (0:0:0,0:0:0);
+    (A1 => FCO) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+    (A0 => F1) = (0:0:0,0:0:0);
+    (A0 => FCO) = (0:0:0,0:0:0);
+    (CLK => Q0) = (0:0:0,0:0:0);
+    (CLK => Q1) = (0:0:0,0:0:0);
+    (FCI => F0) = (0:0:0,0:0:0);
+    (FCI => F1) = (0:0:0,0:0:0);
+    (FCI => FCO) = (0:0:0,0:0:0);
+    $setuphold (posedge CLK, DI1, 0:0:0, 0:0:0,,,, CLK_dly, DI1_dly);
+    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
+    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
+    $width (posedge LSR, 0:0:0);
+    $width (negedge LSR, 0:0:0);
+    $width (posedge CLK, 0:0:0);
+    $width (negedge CLK, 0:0:0);
+  endspecify
+
+endmodule
+
+module U1_SLICE_10 ( input A1, A0, DI1, DI0, LSR, CLK, FCI, output F0, Q0, F1, 
+    Q1, FCO );
+  wire   VCCI, GNDI, DI1_dly, CLK_dly, DI0_dly, LSR_dly;
+
+  vmuxregsre \U1/cnt1_645__i16 ( .D0(VCCI), .D1(DI1_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
+  vcc DRIVEVCC( .PWR1(VCCI));
+  vmuxregsre \U1/cnt1_645__i15 ( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
+  ccu20001 \U1/cnt1_645_add_4_17 ( .A0(A0), .B0(GNDI), .C0(GNDI), .D0(GNDI), 
+    .A1(A1), .B1(GNDI), .C1(GNDI), .D1(GNDI), .CI(FCI), .S0(F0), .S1(F1), 
+    .CO1(FCO));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (A1 => F1) = (0:0:0,0:0:0);
+    (A1 => FCO) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+    (A0 => F1) = (0:0:0,0:0:0);
+    (A0 => FCO) = (0:0:0,0:0:0);
+    (CLK => Q0) = (0:0:0,0:0:0);
+    (CLK => Q1) = (0:0:0,0:0:0);
+    (FCI => F0) = (0:0:0,0:0:0);
+    (FCI => F1) = (0:0:0,0:0:0);
+    (FCI => FCO) = (0:0:0,0:0:0);
+    $setuphold (posedge CLK, DI1, 0:0:0, 0:0:0,,,, CLK_dly, DI1_dly);
+    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
+    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
+    $width (posedge LSR, 0:0:0);
+    $width (negedge LSR, 0:0:0);
+    $width (posedge CLK, 0:0:0);
+    $width (negedge CLK, 0:0:0);
+  endspecify
+
+endmodule
+
+module U1_SLICE_11 ( input A1, A0, DI1, DI0, LSR, CLK, FCI, output F0, Q0, F1, 
+    Q1, FCO );
+  wire   VCCI, GNDI, DI1_dly, CLK_dly, DI0_dly, LSR_dly;
+
+  vmuxregsre \U1/cnt1_645__i14 ( .D0(VCCI), .D1(DI1_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
+  vcc DRIVEVCC( .PWR1(VCCI));
+  vmuxregsre \U1/cnt1_645__i13 ( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
+  ccu20001 \U1/cnt1_645_add_4_15 ( .A0(A0), .B0(GNDI), .C0(GNDI), .D0(GNDI), 
+    .A1(A1), .B1(GNDI), .C1(GNDI), .D1(GNDI), .CI(FCI), .S0(F0), .S1(F1), 
+    .CO1(FCO));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (A1 => F1) = (0:0:0,0:0:0);
+    (A1 => FCO) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+    (A0 => F1) = (0:0:0,0:0:0);
+    (A0 => FCO) = (0:0:0,0:0:0);
+    (CLK => Q0) = (0:0:0,0:0:0);
+    (CLK => Q1) = (0:0:0,0:0:0);
+    (FCI => F0) = (0:0:0,0:0:0);
+    (FCI => F1) = (0:0:0,0:0:0);
+    (FCI => FCO) = (0:0:0,0:0:0);
+    $setuphold (posedge CLK, DI1, 0:0:0, 0:0:0,,,, CLK_dly, DI1_dly);
+    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
+    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
+    $width (posedge LSR, 0:0:0);
+    $width (negedge LSR, 0:0:0);
+    $width (posedge CLK, 0:0:0);
+    $width (negedge CLK, 0:0:0);
+  endspecify
+
+endmodule
+
+module U1_SLICE_12 ( input A1, A0, DI1, DI0, LSR, CLK, FCI, output F0, Q0, F1, 
+    Q1, FCO );
+  wire   VCCI, GNDI, DI1_dly, CLK_dly, DI0_dly, LSR_dly;
+
+  vmuxregsre \U1/cnt1_645__i24 ( .D0(VCCI), .D1(DI1_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
+  vcc DRIVEVCC( .PWR1(VCCI));
+  vmuxregsre \U1/cnt1_645__i23 ( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
+  ccu20001 \U1/cnt1_645_add_4_25 ( .A0(A0), .B0(GNDI), .C0(GNDI), .D0(GNDI), 
+    .A1(A1), .B1(GNDI), .C1(GNDI), .D1(GNDI), .CI(FCI), .S0(F0), .S1(F1), 
+    .CO1(FCO));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (A1 => F1) = (0:0:0,0:0:0);
+    (A1 => FCO) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+    (A0 => F1) = (0:0:0,0:0:0);
+    (A0 => FCO) = (0:0:0,0:0:0);
+    (CLK => Q0) = (0:0:0,0:0:0);
+    (CLK => Q1) = (0:0:0,0:0:0);
+    (FCI => F0) = (0:0:0,0:0:0);
+    (FCI => F1) = (0:0:0,0:0:0);
+    (FCI => FCO) = (0:0:0,0:0:0);
+    $setuphold (posedge CLK, DI1, 0:0:0, 0:0:0,,,, CLK_dly, DI1_dly);
+    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
+    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
+    $width (posedge LSR, 0:0:0);
+    $width (negedge LSR, 0:0:0);
+    $width (posedge CLK, 0:0:0);
+    $width (negedge CLK, 0:0:0);
+  endspecify
+
+endmodule
+
+module U1_SLICE_13 ( input A1, A0, DI1, DI0, LSR, CLK, FCI, output F0, Q0, F1, 
+    Q1, FCO );
+  wire   VCCI, GNDI, DI1_dly, CLK_dly, DI0_dly, LSR_dly;
+
+  vmuxregsre \U1/cnt1_645__i12 ( .D0(VCCI), .D1(DI1_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
+  vcc DRIVEVCC( .PWR1(VCCI));
+  vmuxregsre \U1/cnt1_645__i11 ( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
+  ccu20001 \U1/cnt1_645_add_4_13 ( .A0(A0), .B0(GNDI), .C0(GNDI), .D0(GNDI), 
+    .A1(A1), .B1(GNDI), .C1(GNDI), .D1(GNDI), .CI(FCI), .S0(F0), .S1(F1), 
+    .CO1(FCO));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (A1 => F1) = (0:0:0,0:0:0);
+    (A1 => FCO) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+    (A0 => F1) = (0:0:0,0:0:0);
+    (A0 => FCO) = (0:0:0,0:0:0);
+    (CLK => Q0) = (0:0:0,0:0:0);
+    (CLK => Q1) = (0:0:0,0:0:0);
+    (FCI => F0) = (0:0:0,0:0:0);
+    (FCI => F1) = (0:0:0,0:0:0);
+    (FCI => FCO) = (0:0:0,0:0:0);
+    $setuphold (posedge CLK, DI1, 0:0:0, 0:0:0,,,, CLK_dly, DI1_dly);
+    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
+    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
+    $width (posedge LSR, 0:0:0);
+    $width (negedge LSR, 0:0:0);
+    $width (posedge CLK, 0:0:0);
+    $width (negedge CLK, 0:0:0);
+  endspecify
+
+endmodule
+
+module U1_SLICE_14 ( input A1, A0, DI1, DI0, LSR, CLK, FCI, output F0, Q0, F1, 
+    Q1, FCO );
+  wire   VCCI, GNDI, DI1_dly, CLK_dly, DI0_dly, LSR_dly;
+
+  vmuxregsre \U1/cnt1_645__i4 ( .D0(VCCI), .D1(DI1_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
+  vcc DRIVEVCC( .PWR1(VCCI));
+  vmuxregsre \U1/cnt1_645__i3 ( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
+  ccu20001 \U1/cnt1_645_add_4_5 ( .A0(A0), .B0(GNDI), .C0(GNDI), .D0(GNDI), 
+    .A1(A1), .B1(GNDI), .C1(GNDI), .D1(GNDI), .CI(FCI), .S0(F0), .S1(F1), 
+    .CO1(FCO));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (A1 => F1) = (0:0:0,0:0:0);
+    (A1 => FCO) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+    (A0 => F1) = (0:0:0,0:0:0);
+    (A0 => FCO) = (0:0:0,0:0:0);
+    (CLK => Q0) = (0:0:0,0:0:0);
+    (CLK => Q1) = (0:0:0,0:0:0);
+    (FCI => F0) = (0:0:0,0:0:0);
+    (FCI => F1) = (0:0:0,0:0:0);
+    (FCI => FCO) = (0:0:0,0:0:0);
+    $setuphold (posedge CLK, DI1, 0:0:0, 0:0:0,,,, CLK_dly, DI1_dly);
+    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
+    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
+    $width (posedge LSR, 0:0:0);
+    $width (negedge LSR, 0:0:0);
+    $width (posedge CLK, 0:0:0);
+    $width (negedge CLK, 0:0:0);
+  endspecify
+
+endmodule
+
+module U1_SLICE_15 ( input A1, A0, DI1, DI0, LSR, CLK, FCI, output F0, Q0, F1, 
+    Q1, FCO );
+  wire   VCCI, GNDI, DI1_dly, CLK_dly, DI0_dly, LSR_dly;
+
+  vmuxregsre \U1/cnt1_645__i22 ( .D0(VCCI), .D1(DI1_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
+  vcc DRIVEVCC( .PWR1(VCCI));
+  vmuxregsre \U1/cnt1_645__i21 ( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
+  ccu20001 \U1/cnt1_645_add_4_23 ( .A0(A0), .B0(GNDI), .C0(GNDI), .D0(GNDI), 
+    .A1(A1), .B1(GNDI), .C1(GNDI), .D1(GNDI), .CI(FCI), .S0(F0), .S1(F1), 
+    .CO1(FCO));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (A1 => F1) = (0:0:0,0:0:0);
+    (A1 => FCO) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+    (A0 => F1) = (0:0:0,0:0:0);
+    (A0 => FCO) = (0:0:0,0:0:0);
+    (CLK => Q0) = (0:0:0,0:0:0);
+    (CLK => Q1) = (0:0:0,0:0:0);
+    (FCI => F0) = (0:0:0,0:0:0);
+    (FCI => F1) = (0:0:0,0:0:0);
+    (FCI => FCO) = (0:0:0,0:0:0);
+    $setuphold (posedge CLK, DI1, 0:0:0, 0:0:0,,,, CLK_dly, DI1_dly);
+    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
+    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
+    $width (posedge LSR, 0:0:0);
+    $width (negedge LSR, 0:0:0);
+    $width (posedge CLK, 0:0:0);
+    $width (negedge CLK, 0:0:0);
+  endspecify
+
+endmodule
+
+module U1_SLICE_16 ( input A1, A0, DI1, DI0, LSR, CLK, FCI, output F0, Q0, F1, 
+    Q1, FCO );
+  wire   VCCI, GNDI, DI1_dly, CLK_dly, DI0_dly, LSR_dly;
+
+  vmuxregsre \U1/cnt1_645__i2 ( .D0(VCCI), .D1(DI1_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q1));
+  vcc DRIVEVCC( .PWR1(VCCI));
+  vmuxregsre \U1/cnt1_645__i1 ( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(LSR_dly), .Q(Q0));
+  ccu20001 \U1/cnt1_645_add_4_3 ( .A0(A0), .B0(GNDI), .C0(GNDI), .D0(GNDI), 
+    .A1(A1), .B1(GNDI), .C1(GNDI), .D1(GNDI), .CI(FCI), .S0(F0), .S1(F1), 
+    .CO1(FCO));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (A1 => F1) = (0:0:0,0:0:0);
+    (A1 => FCO) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+    (A0 => F1) = (0:0:0,0:0:0);
+    (A0 => FCO) = (0:0:0,0:0:0);
+    (CLK => Q0) = (0:0:0,0:0:0);
+    (CLK => Q1) = (0:0:0,0:0:0);
+    (FCI => F0) = (0:0:0,0:0:0);
+    (FCI => F1) = (0:0:0,0:0:0);
+    (FCI => FCO) = (0:0:0,0:0:0);
+    $setuphold (posedge CLK, DI1, 0:0:0, 0:0:0,,,, CLK_dly, DI1_dly);
+    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
+    $setuphold (posedge CLK, LSR, 0:0:0, 0:0:0,,,, CLK_dly, LSR_dly);
+    $width (posedge LSR, 0:0:0);
+    $width (negedge LSR, 0:0:0);
+    $width (posedge CLK, 0:0:0);
+    $width (negedge CLK, 0:0:0);
+  endspecify
+
+endmodule
+
+module SLICE_17 ( input D1, C1, B1, A1, D0, C0, B0, DI0, M0, CLK, output OFX0, 
+    Q0 );
+  wire   \SLICE_17/SLICE_17_K1_H1 , GNDI, \SLICE_17/i2017/GATE_H0 , VCCI, 
+         DI0_dly, CLK_dly;
+
+  lut4 SLICE_17_K1( .A(A1), .B(B1), .C(C1), .D(D1), 
+    .Z(\SLICE_17/SLICE_17_K1_H1 ));
+  lut40003 \i2017/GATE ( .A(GNDI), .B(B0), .C(C0), .D(D0), 
+    .Z(\SLICE_17/i2017/GATE_H0 ));
+  gnd DRIVEGND( .PWR0(GNDI));
+  vmuxregsre0004 btn_num_i0( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(GNDI), .Q(Q0));
+  vcc DRIVEVCC( .PWR1(VCCI));
+  selmux2 SLICE_17_K0K1MUX( .D0(\SLICE_17/i2017/GATE_H0 ), 
+    .D1(\SLICE_17/SLICE_17_K1_H1 ), .SD(M0), .Z(OFX0));
+
+  specify
+    (D1 => OFX0) = (0:0:0,0:0:0);
+    (C1 => OFX0) = (0:0:0,0:0:0);
+    (B1 => OFX0) = (0:0:0,0:0:0);
+    (A1 => OFX0) = (0:0:0,0:0:0);
+    (D0 => OFX0) = (0:0:0,0:0:0);
+    (C0 => OFX0) = (0:0:0,0:0:0);
+    (B0 => OFX0) = (0:0:0,0:0:0);
+    (M0 => OFX0) = (0:0:0,0:0:0);
+    (CLK => Q0) = (0:0:0,0:0:0);
+    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
+    $width (posedge CLK, 0:0:0);
+    $width (negedge CLK, 0:0:0);
+  endspecify
+
+endmodule
+
+module lut4 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h470F) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40003 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hFC30) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module vmuxregsre0004 ( input D0, D1, SD, SP, CK, LSR, output Q );
+
+  FL1P3DX INST01( .D0(D0), .D1(D1), .SP(SP), .CK(CK), .SD(SD), .CD(LSR), .Q(Q));
+  defparam INST01.GSR = "DISABLED";
+endmodule
+
+module selmux2 ( input D0, D1, SD, output Z );
+
+  MUX21 INST1( .D0(D0), .D1(D1), .SD(SD), .Z(Z));
+endmodule
+
+module SLICE_18 ( input D1, C1, B1, A1, D0, B0, A0, DI0, M0, CLK, output OFX0, 
+    Q0 );
+  wire   \SLICE_18/SLICE_18_K1_H1 , GNDI, \SLICE_18/i2032/GATE_H0 , VCCI, 
+         DI0_dly, CLK_dly;
+
+  lut40005 SLICE_18_K1( .A(A1), .B(B1), .C(C1), .D(D1), 
+    .Z(\SLICE_18/SLICE_18_K1_H1 ));
+  lut40006 \i2032/GATE ( .A(A0), .B(B0), .C(GNDI), .D(D0), 
+    .Z(\SLICE_18/i2032/GATE_H0 ));
+  gnd DRIVEGND( .PWR0(GNDI));
+  vmuxregsre0004 btn_num_i1( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(GNDI), .Q(Q0));
+  vcc DRIVEVCC( .PWR1(VCCI));
+  selmux2 SLICE_18_K0K1MUX( .D0(\SLICE_18/i2032/GATE_H0 ), 
+    .D1(\SLICE_18/SLICE_18_K1_H1 ), .SD(M0), .Z(OFX0));
+
+  specify
+    (D1 => OFX0) = (0:0:0,0:0:0);
+    (C1 => OFX0) = (0:0:0,0:0:0);
+    (B1 => OFX0) = (0:0:0,0:0:0);
+    (A1 => OFX0) = (0:0:0,0:0:0);
+    (D0 => OFX0) = (0:0:0,0:0:0);
+    (B0 => OFX0) = (0:0:0,0:0:0);
+    (A0 => OFX0) = (0:0:0,0:0:0);
+    (M0 => OFX0) = (0:0:0,0:0:0);
+    (CLK => Q0) = (0:0:0,0:0:0);
+    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
+    $width (posedge CLK, 0:0:0);
+    $width (negedge CLK, 0:0:0);
+  endspecify
+
+endmodule
+
+module lut40005 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hBF80) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40006 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hBB88) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module SLICE_19 ( input D1, C1, B1, A1, D0, C0, B0, A0, DI1, M1, M0, FXB, FXA, 
+    CLK, output OFX0, Q1, OFX1 );
+  wire   \SLICE_19/mux_214_i3/GATE_H1 , \SLICE_19/SLICE_19_K0_H0 , VCCI, GNDI, 
+         DI1_dly, CLK_dly;
+
+  lut40007 \mux_214_i3/GATE ( .A(A1), .B(B1), .C(C1), .D(D1), 
+    .Z(\SLICE_19/mux_214_i3/GATE_H1 ));
+  lut40008 SLICE_19_K0( .A(A0), .B(B0), .C(C0), .D(D0), 
+    .Z(\SLICE_19/SLICE_19_K0_H0 ));
+  vmuxregsre0004 btn_num_i2( .D0(VCCI), .D1(DI1_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(GNDI), .Q(Q1));
+  vcc DRIVEVCC( .PWR1(VCCI));
+  gnd DRIVEGND( .PWR0(GNDI));
+  selmux2 SLICE_19_K0K1MUX( .D0(\SLICE_19/SLICE_19_K0_H0 ), 
+    .D1(\SLICE_19/mux_214_i3/GATE_H1 ), .SD(M0), .Z(OFX0));
+  selmux2 SLICE_19_FXMUX( .D0(FXA), .D1(FXB), .SD(M1), .Z(OFX1));
+
+  specify
+    (D1 => OFX0) = (0:0:0,0:0:0);
+    (C1 => OFX0) = (0:0:0,0:0:0);
+    (B1 => OFX0) = (0:0:0,0:0:0);
+    (A1 => OFX0) = (0:0:0,0:0:0);
+    (D0 => OFX0) = (0:0:0,0:0:0);
+    (C0 => OFX0) = (0:0:0,0:0:0);
+    (B0 => OFX0) = (0:0:0,0:0:0);
+    (A0 => OFX0) = (0:0:0,0:0:0);
+    (M1 => OFX1) = (0:0:0,0:0:0);
+    (M0 => OFX0) = (0:0:0,0:0:0);
+    (FXB => OFX1) = (0:0:0,0:0:0);
+    (FXA => OFX1) = (0:0:0,0:0:0);
+    (CLK => Q1) = (0:0:0,0:0:0);
+    $setuphold (posedge CLK, DI1, 0:0:0, 0:0:0,,,, CLK_dly, DI1_dly);
+    $width (posedge CLK, 0:0:0);
+    $width (negedge CLK, 0:0:0);
+  endspecify
+
+endmodule
+
+module lut40007 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h4000) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40008 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hFC05) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module SLICE_20 ( input D1, C1, B1, A1, D0, C0, B0, A0, DI1, DI0, CLK, output 
+    F0, Q0, F1, Q1 );
+  wire   VCCI, GNDI, DI1_dly, CLK_dly, DI0_dly;
+
+  lut40009 i1_4_lut( .A(A1), .B(B1), .C(C1), .D(D1), .Z(F1));
+  lut40010 i1314_2_lut_4_lut( .A(A0), .B(B0), .C(C0), .D(D0), .Z(F0));
+  vmuxregsre0004 btn_num_i4( .D0(VCCI), .D1(DI1_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(GNDI), .Q(Q1));
+  vcc DRIVEVCC( .PWR1(VCCI));
+  gnd DRIVEGND( .PWR0(GNDI));
+  vmuxregsre0004 btn_num_i3( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), .SP(VCCI), 
+    .CK(CLK_dly), .LSR(GNDI), .Q(Q0));
+
+  specify
+    (D1 => F1) = (0:0:0,0:0:0);
+    (C1 => F1) = (0:0:0,0:0:0);
+    (B1 => F1) = (0:0:0,0:0:0);
+    (A1 => F1) = (0:0:0,0:0:0);
+    (D0 => F0) = (0:0:0,0:0:0);
+    (C0 => F0) = (0:0:0,0:0:0);
+    (B0 => F0) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+    (CLK => Q0) = (0:0:0,0:0:0);
+    (CLK => Q1) = (0:0:0,0:0:0);
+    $setuphold (posedge CLK, DI1, 0:0:0, 0:0:0,,,, CLK_dly, DI1_dly);
+    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
+    $width (posedge CLK, 0:0:0);
+    $width (negedge CLK, 0:0:0);
+  endspecify
+
+endmodule
+
+module lut40009 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h8F88) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40010 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h5700) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module U1_SLICE_21 ( input D1, C1, B1, A1, C0, A0, DI0, CLK, output F0, Q0, F1 );
+  wire   GNDI, VCCI, DI0_dly, CLK_dly;
+
+  lut40011 \U1/i1966_4_lut ( .A(A1), .B(B1), .C(C1), .D(D1), .Z(F1));
+  lut40012 \U1/i1_2_lut ( .A(A0), .B(GNDI), .C(C0), .D(GNDI), .Z(F0));
+  gnd DRIVEGND( .PWR0(GNDI));
+  vmuxregsre0004 \U1/clk40hz_15 ( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), 
+    .SP(VCCI), .CK(CLK_dly), .LSR(GNDI), .Q(Q0));
+  vcc DRIVEVCC( .PWR1(VCCI));
+
+  specify
+    (D1 => F1) = (0:0:0,0:0:0);
+    (C1 => F1) = (0:0:0,0:0:0);
+    (B1 => F1) = (0:0:0,0:0:0);
+    (A1 => F1) = (0:0:0,0:0:0);
+    (C0 => F0) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+    (CLK => Q0) = (0:0:0,0:0:0);
+    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
+    $width (posedge CLK, 0:0:0);
+    $width (negedge CLK, 0:0:0);
+  endspecify
+
+endmodule
+
+module lut40011 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h0800) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40012 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h5A5A) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module SLICE_22 ( input D1, B1, D0, B0, DI1, DI0, CE, CLK, output F0, Q0, F1, 
+    Q1 );
+  wire   GNDI, VCCI, DI1_dly, CLK_dly, DI0_dly, CE_dly;
+
+  lut40013 i1979_2_lut( .A(GNDI), .B(B1), .C(GNDI), .D(D1), .Z(F1));
+  gnd DRIVEGND( .PWR0(GNDI));
+  lut40014 i1927_2_lut( .A(GNDI), .B(B0), .C(GNDI), .D(D0), .Z(F0));
+  vmuxregsre0004 row_tmp_i3_i3( .D0(VCCI), .D1(DI1_dly), .SD(VCCI), 
+    .SP(CE_dly), .CK(CLK_dly), .LSR(GNDI), .Q(Q1));
+  vcc DRIVEVCC( .PWR1(VCCI));
+  vmuxregsre0004 row_tmp_i3_i4( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), 
+    .SP(CE_dly), .CK(CLK_dly), .LSR(GNDI), .Q(Q0));
+
+  specify
+    (D1 => F1) = (0:0:0,0:0:0);
+    (B1 => F1) = (0:0:0,0:0:0);
+    (D0 => F0) = (0:0:0,0:0:0);
+    (B0 => F0) = (0:0:0,0:0:0);
+    (CLK => Q0) = (0:0:0,0:0:0);
+    (CLK => Q1) = (0:0:0,0:0:0);
+    $setuphold (posedge CLK, DI1, 0:0:0, 0:0:0,,,, CLK_dly, DI1_dly);
+    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
+    $setuphold (posedge CLK, CE, 0:0:0, 0:0:0,,,, CLK_dly, CE_dly);
+    $width (posedge CLK, 0:0:0);
+    $width (negedge CLK, 0:0:0);
+  endspecify
+
+endmodule
+
+module lut40013 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hFF33) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40014 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hFFCC) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module SLICE_23 ( input D1, B1, D0, B0, DI1, DI0, CE, CLK, output F0, Q0, F1, 
+    Q1 );
+  wire   GNDI, VCCI, DI1_dly, CLK_dly, DI0_dly, CE_dly;
+
+  lut40015 i1975_2_lut( .A(GNDI), .B(B1), .C(GNDI), .D(D1), .Z(F1));
+  gnd DRIVEGND( .PWR0(GNDI));
+  lut40013 i1972_2_lut( .A(GNDI), .B(B0), .C(GNDI), .D(D0), .Z(F0));
+  vmuxregsre0004 row_tmp_i3_i1( .D0(VCCI), .D1(DI1_dly), .SD(VCCI), 
+    .SP(CE_dly), .CK(CLK_dly), .LSR(GNDI), .Q(Q1));
+  vcc DRIVEVCC( .PWR1(VCCI));
+  vmuxregsre0004 row_tmp_i3_i2( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), 
+    .SP(CE_dly), .CK(CLK_dly), .LSR(GNDI), .Q(Q0));
+
+  specify
+    (D1 => F1) = (0:0:0,0:0:0);
+    (B1 => F1) = (0:0:0,0:0:0);
+    (D0 => F0) = (0:0:0,0:0:0);
+    (B0 => F0) = (0:0:0,0:0:0);
+    (CLK => Q0) = (0:0:0,0:0:0);
+    (CLK => Q1) = (0:0:0,0:0:0);
+    $setuphold (posedge CLK, DI1, 0:0:0, 0:0:0,,,, CLK_dly, DI1_dly);
+    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
+    $setuphold (posedge CLK, CE, 0:0:0, 0:0:0,,,, CLK_dly, CE_dly);
+    $width (posedge CLK, 0:0:0);
+    $width (negedge CLK, 0:0:0);
+  endspecify
+
+endmodule
+
+module lut40015 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h33FF) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module SLICE_24 ( input C1, A1, A0, DI1, DI0, CE, CLK, output F0, Q0, F1, Q1 );
+  wire   GNDI, VCCI, DI1_dly, CLK_dly, DI0_dly, CE_dly;
+
+  lut40012 i1953_2_lut( .A(A1), .B(GNDI), .C(C1), .D(GNDI), .Z(F1));
+  gnd DRIVEGND( .PWR0(GNDI));
+  lut40016 i664_1_lut( .A(A0), .B(GNDI), .C(GNDI), .D(GNDI), .Z(F0));
+  vmuxregsre0004 row_num__i2( .D0(VCCI), .D1(DI1_dly), .SD(VCCI), .SP(CE_dly), 
+    .CK(CLK_dly), .LSR(GNDI), .Q(Q1));
+  vcc DRIVEVCC( .PWR1(VCCI));
+  vmuxregsre0004 row_num__i1( .D0(VCCI), .D1(DI0_dly), .SD(VCCI), .SP(CE_dly), 
+    .CK(CLK_dly), .LSR(GNDI), .Q(Q0));
+
+  specify
+    (C1 => F1) = (0:0:0,0:0:0);
+    (A1 => F1) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+    (CLK => Q0) = (0:0:0,0:0:0);
+    (CLK => Q1) = (0:0:0,0:0:0);
+    $setuphold (posedge CLK, DI1, 0:0:0, 0:0:0,,,, CLK_dly, DI1_dly);
+    $setuphold (posedge CLK, DI0, 0:0:0, 0:0:0,,,, CLK_dly, DI0_dly);
+    $setuphold (posedge CLK, CE, 0:0:0, 0:0:0,,,, CLK_dly, CE_dly);
+    $width (posedge CLK, 0:0:0);
+    $width (negedge CLK, 0:0:0);
+  endspecify
+
+endmodule
+
+module lut40016 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h5555) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module i60_SLICE_25 ( input D1, C1, B1, A1, D0, C0, B0, A0, M0, output OFX0 );
+  wire   \i60/SLICE_25/i60/SLICE_25_K1_H1 , \i60/SLICE_25/i60/GATE_H0 ;
+
+  lut40017 \i60/SLICE_25_K1 ( .A(A1), .B(B1), .C(C1), .D(D1), 
+    .Z(\i60/SLICE_25/i60/SLICE_25_K1_H1 ));
+  lut40018 \i60/GATE ( .A(A0), .B(B0), .C(C0), .D(D0), 
+    .Z(\i60/SLICE_25/i60/GATE_H0 ));
+  selmux2 \i60/SLICE_25_K0K1MUX ( .D0(\i60/SLICE_25/i60/GATE_H0 ), 
+    .D1(\i60/SLICE_25/i60/SLICE_25_K1_H1 ), .SD(M0), .Z(OFX0));
+
+  specify
+    (D1 => OFX0) = (0:0:0,0:0:0);
+    (C1 => OFX0) = (0:0:0,0:0:0);
+    (B1 => OFX0) = (0:0:0,0:0:0);
+    (A1 => OFX0) = (0:0:0,0:0:0);
+    (D0 => OFX0) = (0:0:0,0:0:0);
+    (C0 => OFX0) = (0:0:0,0:0:0);
+    (B0 => OFX0) = (0:0:0,0:0:0);
+    (A0 => OFX0) = (0:0:0,0:0:0);
+    (M0 => OFX0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40017 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h00BA) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40018 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hAE00) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module i2030_SLICE_26 ( input C1, B1, A1, D0, C0, B0, A0, M0, output OFX0 );
+  wire   GNDI, \i2030/SLICE_26/i2030/SLICE_26_K1_H1 , 
+         \i2030/SLICE_26/i2030/GATE_H0 ;
+
+  lut40019 \i2030/SLICE_26_K1 ( .A(A1), .B(B1), .C(C1), .D(GNDI), 
+    .Z(\i2030/SLICE_26/i2030/SLICE_26_K1_H1 ));
+  gnd DRIVEGND( .PWR0(GNDI));
+  lut40020 \i2030/GATE ( .A(A0), .B(B0), .C(C0), .D(D0), 
+    .Z(\i2030/SLICE_26/i2030/GATE_H0 ));
+  selmux2 \i2030/SLICE_26_K0K1MUX ( .D0(\i2030/SLICE_26/i2030/GATE_H0 ), 
+    .D1(\i2030/SLICE_26/i2030/SLICE_26_K1_H1 ), .SD(M0), .Z(OFX0));
+
+  specify
+    (C1 => OFX0) = (0:0:0,0:0:0);
+    (B1 => OFX0) = (0:0:0,0:0:0);
+    (A1 => OFX0) = (0:0:0,0:0:0);
+    (D0 => OFX0) = (0:0:0,0:0:0);
+    (C0 => OFX0) = (0:0:0,0:0:0);
+    (B0 => OFX0) = (0:0:0,0:0:0);
+    (A0 => OFX0) = (0:0:0,0:0:0);
+    (M0 => OFX0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40019 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hA3A3) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40020 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h55C0) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module i1984_SLICE_27 ( input D1, C1, B1, A1, D0, B0, A0, M0, output OFX0 );
+  wire   \i1984/SLICE_27/i1984/SLICE_27_K1_H1 , GNDI, 
+         \i1984/SLICE_27/i1984/GATE_H0 ;
+
+  lut40021 \i1984/SLICE_27_K1 ( .A(A1), .B(B1), .C(C1), .D(D1), 
+    .Z(\i1984/SLICE_27/i1984/SLICE_27_K1_H1 ));
+  lut40022 \i1984/GATE ( .A(A0), .B(B0), .C(GNDI), .D(D0), 
+    .Z(\i1984/SLICE_27/i1984/GATE_H0 ));
+  gnd DRIVEGND( .PWR0(GNDI));
+  selmux2 \i1984/SLICE_27_K0K1MUX ( .D0(\i1984/SLICE_27/i1984/GATE_H0 ), 
+    .D1(\i1984/SLICE_27/i1984/SLICE_27_K1_H1 ), .SD(M0), .Z(OFX0));
+
+  specify
+    (D1 => OFX0) = (0:0:0,0:0:0);
+    (C1 => OFX0) = (0:0:0,0:0:0);
+    (B1 => OFX0) = (0:0:0,0:0:0);
+    (A1 => OFX0) = (0:0:0,0:0:0);
+    (D0 => OFX0) = (0:0:0,0:0:0);
+    (B0 => OFX0) = (0:0:0,0:0:0);
+    (A0 => OFX0) = (0:0:0,0:0:0);
+    (M0 => OFX0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40021 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h6260) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40022 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h8800) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module i2015_SLICE_28 ( input D1, C1, A1, D0, C0, B0, A0, M0, output OFX0 );
+  wire   GNDI, \i2015/SLICE_28/i2015/SLICE_28_K1_H1 , 
+         \i2015/SLICE_28/i2015/GATE_H0 ;
+
+  lut40023 \i2015/SLICE_28_K1 ( .A(A1), .B(GNDI), .C(C1), .D(D1), 
+    .Z(\i2015/SLICE_28/i2015/SLICE_28_K1_H1 ));
+  gnd DRIVEGND( .PWR0(GNDI));
+  lut40024 \i2015/GATE ( .A(A0), .B(B0), .C(C0), .D(D0), 
+    .Z(\i2015/SLICE_28/i2015/GATE_H0 ));
+  selmux2 \i2015/SLICE_28_K0K1MUX ( .D0(\i2015/SLICE_28/i2015/GATE_H0 ), 
+    .D1(\i2015/SLICE_28/i2015/SLICE_28_K1_H1 ), .SD(M0), .Z(OFX0));
+
+  specify
+    (D1 => OFX0) = (0:0:0,0:0:0);
+    (C1 => OFX0) = (0:0:0,0:0:0);
+    (A1 => OFX0) = (0:0:0,0:0:0);
+    (D0 => OFX0) = (0:0:0,0:0:0);
+    (C0 => OFX0) = (0:0:0,0:0:0);
+    (B0 => OFX0) = (0:0:0,0:0:0);
+    (A0 => OFX0) = (0:0:0,0:0:0);
+    (M0 => OFX0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40023 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h0A5F) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40024 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h0F88) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module mux_214_i4_SLICE_29 ( input D1, C1, B1, A1, D0, C0, B0, A0, M0, output 
+    OFX0 );
+  wire   \mux_214_i4/SLICE_29/mux_214_i4/SLICE_29_K1_H1 , 
+         \mux_214_i4/SLICE_29/mux_214_i4/GATE_H0 ;
+
+  lut40025 \mux_214_i4/SLICE_29_K1 ( .A(A1), .B(B1), .C(C1), .D(D1), 
+    .Z(\mux_214_i4/SLICE_29/mux_214_i4/SLICE_29_K1_H1 ));
+  lut40026 \mux_214_i4/GATE ( .A(A0), .B(B0), .C(C0), .D(D0), 
+    .Z(\mux_214_i4/SLICE_29/mux_214_i4/GATE_H0 ));
+  selmux2 \mux_214_i4/SLICE_29_K0K1MUX ( 
+    .D0(\mux_214_i4/SLICE_29/mux_214_i4/GATE_H0 ), 
+    .D1(\mux_214_i4/SLICE_29/mux_214_i4/SLICE_29_K1_H1 ), .SD(M0), .Z(OFX0));
+
+  specify
+    (D1 => OFX0) = (0:0:0,0:0:0);
+    (C1 => OFX0) = (0:0:0,0:0:0);
+    (B1 => OFX0) = (0:0:0,0:0:0);
+    (A1 => OFX0) = (0:0:0,0:0:0);
+    (D0 => OFX0) = (0:0:0,0:0:0);
+    (C0 => OFX0) = (0:0:0,0:0:0);
+    (B0 => OFX0) = (0:0:0,0:0:0);
+    (A0 => OFX0) = (0:0:0,0:0:0);
+    (M0 => OFX0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40025 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h4CCC) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40026 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hF5FC) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module mux_194_i3_SLICE_30 ( input D1, C1, D0, C0, B0, A0, M0, output OFX0 );
+  wire   GNDI, \mux_194_i3/SLICE_30/mux_194_i3/SLICE_30_K1_H1 , 
+         \mux_194_i3/SLICE_30/mux_194_i3/GATE_H0 ;
+
+  lut40027 \mux_194_i3/SLICE_30_K1 ( .A(GNDI), .B(GNDI), .C(C1), .D(D1), 
+    .Z(\mux_194_i3/SLICE_30/mux_194_i3/SLICE_30_K1_H1 ));
+  gnd DRIVEGND( .PWR0(GNDI));
+  lut40028 \mux_194_i3/GATE ( .A(A0), .B(B0), .C(C0), .D(D0), 
+    .Z(\mux_194_i3/SLICE_30/mux_194_i3/GATE_H0 ));
+  selmux2 \mux_194_i3/SLICE_30_K0K1MUX ( 
+    .D0(\mux_194_i3/SLICE_30/mux_194_i3/GATE_H0 ), 
+    .D1(\mux_194_i3/SLICE_30/mux_194_i3/SLICE_30_K1_H1 ), .SD(M0), .Z(OFX0));
+
+  specify
+    (D1 => OFX0) = (0:0:0,0:0:0);
+    (C1 => OFX0) = (0:0:0,0:0:0);
+    (D0 => OFX0) = (0:0:0,0:0:0);
+    (C0 => OFX0) = (0:0:0,0:0:0);
+    (B0 => OFX0) = (0:0:0,0:0:0);
+    (A0 => OFX0) = (0:0:0,0:0:0);
+    (M0 => OFX0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40027 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hFFF0) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40028 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h40EA) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module i2011_SLICE_31 ( input D1, C1, B1, A1, D0, C0, B0, A0, M0, output OFX0 );
+  wire   \i2011/SLICE_31/i2011/SLICE_31_K1_H1 , \i2011/SLICE_31/i2011/GATE_H0 ;
+
+  lut40029 \i2011/SLICE_31_K1 ( .A(A1), .B(B1), .C(C1), .D(D1), 
+    .Z(\i2011/SLICE_31/i2011/SLICE_31_K1_H1 ));
+  lut40030 \i2011/GATE ( .A(A0), .B(B0), .C(C0), .D(D0), 
+    .Z(\i2011/SLICE_31/i2011/GATE_H0 ));
+  selmux2 \i2011/SLICE_31_K0K1MUX ( .D0(\i2011/SLICE_31/i2011/GATE_H0 ), 
+    .D1(\i2011/SLICE_31/i2011/SLICE_31_K1_H1 ), .SD(M0), .Z(OFX0));
+
+  specify
+    (D1 => OFX0) = (0:0:0,0:0:0);
+    (C1 => OFX0) = (0:0:0,0:0:0);
+    (B1 => OFX0) = (0:0:0,0:0:0);
+    (A1 => OFX0) = (0:0:0,0:0:0);
+    (D0 => OFX0) = (0:0:0,0:0:0);
+    (C0 => OFX0) = (0:0:0,0:0:0);
+    (B0 => OFX0) = (0:0:0,0:0:0);
+    (A0 => OFX0) = (0:0:0,0:0:0);
+    (M0 => OFX0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40029 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hDF00) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40030 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h4C00) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module i2038_SLICE_32 ( input C1, B1, A1, D0, C0, B0, A0, M0, output OFX0 );
+  wire   GNDI, \i2038/SLICE_32/i2038/SLICE_32_K1_H1 , 
+         \i2038/SLICE_32/i2038/GATE_H0 ;
+
+  lut40031 \i2038/SLICE_32_K1 ( .A(A1), .B(B1), .C(C1), .D(GNDI), 
+    .Z(\i2038/SLICE_32/i2038/SLICE_32_K1_H1 ));
+  gnd DRIVEGND( .PWR0(GNDI));
+  lut40032 \i2038/GATE ( .A(A0), .B(B0), .C(C0), .D(D0), 
+    .Z(\i2038/SLICE_32/i2038/GATE_H0 ));
+  selmux2 \i2038/SLICE_32_K0K1MUX ( .D0(\i2038/SLICE_32/i2038/GATE_H0 ), 
+    .D1(\i2038/SLICE_32/i2038/SLICE_32_K1_H1 ), .SD(M0), .Z(OFX0));
+
+  specify
+    (C1 => OFX0) = (0:0:0,0:0:0);
+    (B1 => OFX0) = (0:0:0,0:0:0);
+    (A1 => OFX0) = (0:0:0,0:0:0);
+    (D0 => OFX0) = (0:0:0,0:0:0);
+    (C0 => OFX0) = (0:0:0,0:0:0);
+    (B0 => OFX0) = (0:0:0,0:0:0);
+    (A0 => OFX0) = (0:0:0,0:0:0);
+    (M0 => OFX0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40031 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h1010) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40032 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h0060) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module SLICE_33 ( input D1, C1, B1, A1, D0, C0, B0, A0, output F0, F1 );
+
+  lut40033 i1981_2_lut_4_lut( .A(A1), .B(B1), .C(C1), .D(D1), .Z(F1));
+  lut40034 i2_3_lut_4_lut_4_lut( .A(A0), .B(B0), .C(C0), .D(D0), .Z(F0));
+
+  specify
+    (D1 => F1) = (0:0:0,0:0:0);
+    (C1 => F1) = (0:0:0,0:0:0);
+    (B1 => F1) = (0:0:0,0:0:0);
+    (A1 => F1) = (0:0:0,0:0:0);
+    (D0 => F0) = (0:0:0,0:0:0);
+    (C0 => F0) = (0:0:0,0:0:0);
+    (B0 => F0) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40033 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hFFE0) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40034 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h0080) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module SLICE_34 ( input D1, C1, B1, A1, D0, C0, B0, A0, output F0, F1 );
+
+  lut40035 mux_623_i2_3_lut_4_lut( .A(A1), .B(B1), .C(C1), .D(D1), .Z(F1));
+  lut40036 i2_4_lut( .A(A0), .B(B0), .C(C0), .D(D0), .Z(F0));
+
+  specify
+    (D1 => F1) = (0:0:0,0:0:0);
+    (C1 => F1) = (0:0:0,0:0:0);
+    (B1 => F1) = (0:0:0,0:0:0);
+    (A1 => F1) = (0:0:0,0:0:0);
+    (D0 => F0) = (0:0:0,0:0:0);
+    (C0 => F0) = (0:0:0,0:0:0);
+    (B0 => F0) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40035 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h7F20) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40036 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h0880) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module SLICE_35 ( input D1, C1, B1, A1, D0, C0, B0, A0, output F0, F1 );
+
+  lut40037 n4_bdd_4_lut_1999( .A(A1), .B(B1), .C(C1), .D(D1), .Z(F1));
+  lut40038 n2320_bdd_4_lut( .A(A0), .B(B0), .C(C0), .D(D0), .Z(F0));
+
+  specify
+    (D1 => F1) = (0:0:0,0:0:0);
+    (C1 => F1) = (0:0:0,0:0:0);
+    (B1 => F1) = (0:0:0,0:0:0);
+    (A1 => F1) = (0:0:0,0:0:0);
+    (D0 => F0) = (0:0:0,0:0:0);
+    (C0 => F0) = (0:0:0,0:0:0);
+    (B0 => F0) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40037 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h1020) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40038 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h7250) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module SLICE_36 ( input D1, C1, A1, D0, B0, A0, output F0, F1 );
+  wire   GNDI;
+
+  lut40039 n405_bdd_3_lut_2029_3_lut( .A(A1), .B(GNDI), .C(C1), .D(D1), .Z(F1));
+  gnd DRIVEGND( .PWR0(GNDI));
+  lut40040 i703_3_lut( .A(A0), .B(B0), .C(GNDI), .D(D0), .Z(F0));
+
+  specify
+    (D1 => F1) = (0:0:0,0:0:0);
+    (C1 => F1) = (0:0:0,0:0:0);
+    (A1 => F1) = (0:0:0,0:0:0);
+    (D0 => F0) = (0:0:0,0:0:0);
+    (B0 => F0) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40039 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hF055) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40040 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hAACC) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module SLICE_37 ( input D1, C1, B1, A1, D0, C0, B0, A0, output F0, F1 );
+
+  lut40041 i1_3_lut_4_lut( .A(A1), .B(B1), .C(C1), .D(D1), .Z(F1));
+  lut40042 i39_4_lut( .A(A0), .B(B0), .C(C0), .D(D0), .Z(F0));
+
+  specify
+    (D1 => F1) = (0:0:0,0:0:0);
+    (C1 => F1) = (0:0:0,0:0:0);
+    (B1 => F1) = (0:0:0,0:0:0);
+    (A1 => F1) = (0:0:0,0:0:0);
+    (D0 => F0) = (0:0:0,0:0:0);
+    (C0 => F0) = (0:0:0,0:0:0);
+    (B0 => F0) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40041 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h4080) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40042 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h6240) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module SLICE_38 ( input D1, C1, B1, A1, D0, C0, B0, A0, output F0, F1 );
+
+  lut40043 i3_4_lut_adj_3( .A(A1), .B(B1), .C(C1), .D(D1), .Z(F1));
+  lut40044 i1_2_lut_rep_8_3_lut_3_lut_4_lut( .A(A0), .B(B0), .C(C0), .D(D0), 
+    .Z(F0));
+
+  specify
+    (D1 => F1) = (0:0:0,0:0:0);
+    (C1 => F1) = (0:0:0,0:0:0);
+    (B1 => F1) = (0:0:0,0:0:0);
+    (A1 => F1) = (0:0:0,0:0:0);
+    (D0 => F0) = (0:0:0,0:0:0);
+    (C0 => F0) = (0:0:0,0:0:0);
+    (B0 => F0) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40043 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h4000) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40044 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h0400) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module U1_SLICE_39 ( input D1, C1, B1, A1, D0, C0, B0, A0, output F0, F1 );
+
+  lut40045 \U1/i18_4_lut ( .A(A1), .B(B1), .C(C1), .D(D1), .Z(F1));
+  lut40046 \U1/i1_4_lut ( .A(A0), .B(B0), .C(C0), .D(D0), .Z(F0));
+
+  specify
+    (D1 => F1) = (0:0:0,0:0:0);
+    (C1 => F1) = (0:0:0,0:0:0);
+    (B1 => F1) = (0:0:0,0:0:0);
+    (A1 => F1) = (0:0:0,0:0:0);
+    (D0 => F0) = (0:0:0,0:0:0);
+    (C0 => F0) = (0:0:0,0:0:0);
+    (B0 => F0) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40045 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hFFFE) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40046 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hFFFD) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module U1_SLICE_40 ( input D1, C1, D0, C0, B0, A0, output F0, F1 );
+  wire   GNDI;
+
+  lut40047 \U1/i2_2_lut ( .A(GNDI), .B(GNDI), .C(C1), .D(D1), .Z(F1));
+  gnd DRIVEGND( .PWR0(GNDI));
+  lut40048 \U1/i22_4_lut ( .A(A0), .B(B0), .C(C0), .D(D0), .Z(F0));
+
+  specify
+    (D1 => F1) = (0:0:0,0:0:0);
+    (C1 => F1) = (0:0:0,0:0:0);
+    (D0 => F0) = (0:0:0,0:0:0);
+    (C0 => F0) = (0:0:0,0:0:0);
+    (B0 => F0) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40047 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hFFF0) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40048 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hFFFE) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module U1_SLICE_41 ( input C1, B1, D0, C0, B0, A0, output F0, F1 );
+  wire   GNDI;
+
+  lut40049 \U1/i6_2_lut ( .A(GNDI), .B(B1), .C(C1), .D(GNDI), .Z(F1));
+  gnd DRIVEGND( .PWR0(GNDI));
+  lut40050 \U1/i20_4_lut ( .A(A0), .B(B0), .C(C0), .D(D0), .Z(F0));
+
+  specify
+    (C1 => F1) = (0:0:0,0:0:0);
+    (B1 => F1) = (0:0:0,0:0:0);
+    (D0 => F0) = (0:0:0,0:0:0);
+    (C0 => F0) = (0:0:0,0:0:0);
+    (B0 => F0) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40049 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hFCFC) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40050 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hFFFE) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module SLICE_42 ( input C1, A1, D0, C0, B0, A0, output F0, F1 );
+  wire   GNDI;
+
+  lut40051 i666_2_lut_rep_18( .A(A1), .B(GNDI), .C(C1), .D(GNDI), .Z(F1));
+  gnd DRIVEGND( .PWR0(GNDI));
+  lut40052 n4_bdd_4_lut_1996( .A(A0), .B(B0), .C(C0), .D(D0), .Z(F0));
+
+  specify
+    (C1 => F1) = (0:0:0,0:0:0);
+    (A1 => F1) = (0:0:0,0:0:0);
+    (D0 => F0) = (0:0:0,0:0:0);
+    (C0 => F0) = (0:0:0,0:0:0);
+    (B0 => F0) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40051 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hFAFA) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40052 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h4222) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module SLICE_43 ( input C1, B1, A1, D0, C0, B0, A0, output F0, F1 );
+  wire   GNDI;
+
+  lut40053 sel_right_c_bdd_2_lut_1994_3_lut( .A(A1), .B(B1), .C(C1), .D(GNDI), 
+    .Z(F1));
+  gnd DRIVEGND( .PWR0(GNDI));
+  lut40054 n2299_bdd_2_lut_rep_9_3_lut_3_lut_4_lut( .A(A0), .B(B0), .C(C0), 
+    .D(D0), .Z(F0));
+
+  specify
+    (C1 => F1) = (0:0:0,0:0:0);
+    (B1 => F1) = (0:0:0,0:0:0);
+    (A1 => F1) = (0:0:0,0:0:0);
+    (D0 => F0) = (0:0:0,0:0:0);
+    (C0 => F0) = (0:0:0,0:0:0);
+    (B0 => F0) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40053 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h8080) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40054 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h1000) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module SLICE_44 ( input D1, C1, B1, A1, D0, C0, B0, A0, output F0, F1 );
+
+  lut40055 i1_2_lut_rep_10_2_lut_3_lut_4_lut( .A(A1), .B(B1), .C(C1), .D(D1), 
+    .Z(F1));
+  lut40056 i2_3_lut_rep_7_4_lut( .A(A0), .B(B0), .C(C0), .D(D0), .Z(F0));
+
+  specify
+    (D1 => F1) = (0:0:0,0:0:0);
+    (C1 => F1) = (0:0:0,0:0:0);
+    (B1 => F1) = (0:0:0,0:0:0);
+    (A1 => F1) = (0:0:0,0:0:0);
+    (D0 => F0) = (0:0:0,0:0:0);
+    (C0 => F0) = (0:0:0,0:0:0);
+    (B0 => F0) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40055 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hFEFF) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40056 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h0080) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module SLICE_45 ( input D1, A1, D0, C0, B0, A0, output F0, F1 );
+  wire   GNDI;
+
+  lut40057 i1_2_lut_rep_13( .A(A1), .B(GNDI), .C(GNDI), .D(D1), .Z(F1));
+  gnd DRIVEGND( .PWR0(GNDI));
+  lut40058 i2_4_lut_adj_2( .A(A0), .B(B0), .C(C0), .D(D0), .Z(F0));
+
+  specify
+    (D1 => F1) = (0:0:0,0:0:0);
+    (A1 => F1) = (0:0:0,0:0:0);
+    (D0 => F0) = (0:0:0,0:0:0);
+    (C0 => F0) = (0:0:0,0:0:0);
+    (B0 => F0) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40057 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hFFAA) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40058 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h4080) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module SLICE_46 ( input D1, C1, B1, A1, D0, C0, B0, A0, output F0, F1 );
+
+  lut40059 i3_4_lut( .A(A1), .B(B1), .C(C1), .D(D1), .Z(F1));
+  lut40060 i1_3_lut_rep_11_4_lut( .A(A0), .B(B0), .C(C0), .D(D0), .Z(F0));
+
+  specify
+    (D1 => F1) = (0:0:0,0:0:0);
+    (C1 => F1) = (0:0:0,0:0:0);
+    (B1 => F1) = (0:0:0,0:0:0);
+    (A1 => F1) = (0:0:0,0:0:0);
+    (D0 => F0) = (0:0:0,0:0:0);
+    (C0 => F0) = (0:0:0,0:0:0);
+    (B0 => F0) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40059 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h2000) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40060 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h00A8) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module SLICE_47 ( input D1, C1, B1, A1, D0, C0, B0, A0, output F0, F1 );
+
+  lut40061 i2_3_lut_4_lut( .A(A1), .B(B1), .C(C1), .D(D1), .Z(F1));
+  lut40062 n1057_bdd_4_lut_2008( .A(A0), .B(B0), .C(C0), .D(D0), .Z(F0));
+
+  specify
+    (D1 => F1) = (0:0:0,0:0:0);
+    (C1 => F1) = (0:0:0,0:0:0);
+    (B1 => F1) = (0:0:0,0:0:0);
+    (A1 => F1) = (0:0:0,0:0:0);
+    (D0 => F0) = (0:0:0,0:0:0);
+    (C0 => F0) = (0:0:0,0:0:0);
+    (B0 => F0) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40061 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h0880) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40062 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h3088) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module SLICE_48 ( input C1, B1, D0, C0, B0, A0, output F0, F1 );
+  wire   GNDI;
+
+  lut40063 i1343_2_lut( .A(GNDI), .B(B1), .C(C1), .D(GNDI), .Z(F1));
+  gnd DRIVEGND( .PWR0(GNDI));
+  lut40064 i1962_4_lut( .A(A0), .B(B0), .C(C0), .D(D0), .Z(F0));
+
+  specify
+    (C1 => F1) = (0:0:0,0:0:0);
+    (B1 => F1) = (0:0:0,0:0:0);
+    (D0 => F0) = (0:0:0,0:0:0);
+    (C0 => F0) = (0:0:0,0:0:0);
+    (B0 => F0) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40063 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hC0C0) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40064 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hFFCD) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module SLICE_49 ( input D1, A1, D0, C0, B0, A0, output F0, F1 );
+  wire   GNDI;
+
+  lut40065 i1959_2_lut_rep_12( .A(A1), .B(GNDI), .C(GNDI), .D(D1), .Z(F1));
+  gnd DRIVEGND( .PWR0(GNDI));
+  lut40066 i1925_2_lut_3_lut_4_lut_4_lut( .A(A0), .B(B0), .C(C0), .D(D0), 
+    .Z(F0));
+
+  specify
+    (D1 => F1) = (0:0:0,0:0:0);
+    (A1 => F1) = (0:0:0,0:0:0);
+    (D0 => F0) = (0:0:0,0:0:0);
+    (C0 => F0) = (0:0:0,0:0:0);
+    (B0 => F0) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40065 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h5500) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40066 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hF2F0) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module SLICE_50 ( input D1, C1, B1, A1, D0, C0, B0, A0, output F0, F1 );
+
+  lut40067 n4_bdd_3_lut_4_lut( .A(A1), .B(B1), .C(C1), .D(D1), .Z(F1));
+  lut40068 n4_bdd_3_lut_2001_4_lut( .A(A0), .B(B0), .C(C0), .D(D0), .Z(F0));
+
+  specify
+    (D1 => F1) = (0:0:0,0:0:0);
+    (C1 => F1) = (0:0:0,0:0:0);
+    (B1 => F1) = (0:0:0,0:0:0);
+    (A1 => F1) = (0:0:0,0:0:0);
+    (D0 => F0) = (0:0:0,0:0:0);
+    (C0 => F0) = (0:0:0,0:0:0);
+    (B0 => F0) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40067 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h02A8) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40068 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h5402) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module SLICE_51 ( input D1, C1, B1, A1, D0, C0, A0, output F0, F1 );
+  wire   GNDI;
+
+  lut40069 i1961_2_lut_3_lut_4_lut( .A(A1), .B(B1), .C(C1), .D(D1), .Z(F1));
+  lut40070 n406_bdd_3_lut_2014( .A(A0), .B(GNDI), .C(C0), .D(D0), .Z(F0));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (D1 => F1) = (0:0:0,0:0:0);
+    (C1 => F1) = (0:0:0,0:0:0);
+    (B1 => F1) = (0:0:0,0:0:0);
+    (A1 => F1) = (0:0:0,0:0:0);
+    (D0 => F0) = (0:0:0,0:0:0);
+    (C0 => F0) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40069 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h7FFF) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40070 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h550F) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module SLICE_52 ( input D1, A1, D0, C0, A0, output F0, F1 );
+  wire   GNDI;
+
+  lut40071 i1_2_lut_rep_16( .A(A1), .B(GNDI), .C(GNDI), .D(D1), .Z(F1));
+  gnd DRIVEGND( .PWR0(GNDI));
+  lut40072 sel_right_c_bdd_2_lut_2019_3_lut( .A(A0), .B(GNDI), .C(C0), .D(D0), 
+    .Z(F0));
+
+  specify
+    (D1 => F1) = (0:0:0,0:0:0);
+    (A1 => F1) = (0:0:0,0:0:0);
+    (D0 => F0) = (0:0:0,0:0:0);
+    (C0 => F0) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40071 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hAA00) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40072 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hA000) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module SLICE_53 ( input B1, A1, D0, B0, A0, output F0, F1 );
+  wire   GNDI;
+
+  lut40073 i2_2_lut_rep_17( .A(A1), .B(B1), .C(GNDI), .D(GNDI), .Z(F1));
+  gnd DRIVEGND( .PWR0(GNDI));
+  lut40074 i2_3_lut( .A(A0), .B(B0), .C(GNDI), .D(D0), .Z(F0));
+
+  specify
+    (B1 => F1) = (0:0:0,0:0:0);
+    (A1 => F1) = (0:0:0,0:0:0);
+    (D0 => F0) = (0:0:0,0:0:0);
+    (B0 => F0) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40073 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h8888) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40074 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h8800) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module U1_SLICE_54 ( input D1, C1, D0, C0, B0, A0, output F0, F1 );
+  wire   GNDI;
+
+  lut40075 \U1/i1_2_lut_adj_1 ( .A(GNDI), .B(GNDI), .C(C1), .D(D1), .Z(F1));
+  gnd DRIVEGND( .PWR0(GNDI));
+  lut40076 \U1/i14_4_lut ( .A(A0), .B(B0), .C(C0), .D(D0), .Z(F0));
+
+  specify
+    (D1 => F1) = (0:0:0,0:0:0);
+    (C1 => F1) = (0:0:0,0:0:0);
+    (D0 => F0) = (0:0:0,0:0:0);
+    (C0 => F0) = (0:0:0,0:0:0);
+    (B0 => F0) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40075 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hFFF0) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40076 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hFFFE) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module U1_SLICE_55 ( input D1, C1, B1, A1, C0, B0, output F0, F1 );
+  wire   GNDI;
+
+  lut40077 \U1/i1929_4_lut ( .A(A1), .B(B1), .C(C1), .D(D1), .Z(F1));
+  lut40063 \U1/i1914_2_lut ( .A(GNDI), .B(B0), .C(C0), .D(GNDI), .Z(F0));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (D1 => F1) = (0:0:0,0:0:0);
+    (C1 => F1) = (0:0:0,0:0:0);
+    (B1 => F1) = (0:0:0,0:0:0);
+    (A1 => F1) = (0:0:0,0:0:0);
+    (C0 => F0) = (0:0:0,0:0:0);
+    (B0 => F0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40077 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h8000) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module SLICE_56 ( input D1, B1, D0, C0, B0, A0, output F0, F1 );
+  wire   GNDI;
+
+  lut40014 i1340_2_lut_rep_19( .A(GNDI), .B(B1), .C(GNDI), .D(D1), .Z(F1));
+  gnd DRIVEGND( .PWR0(GNDI));
+  lut40078 mux_623_i1_3_lut_4_lut( .A(A0), .B(B0), .C(C0), .D(D0), .Z(F0));
+
+  specify
+    (D1 => F1) = (0:0:0,0:0:0);
+    (B1 => F1) = (0:0:0,0:0:0);
+    (D0 => F0) = (0:0:0,0:0:0);
+    (C0 => F0) = (0:0:0,0:0:0);
+    (B0 => F0) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40078 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hD8F0) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module U1_SLICE_57 ( input D1, C1, B1, A1, D0, C0, B0, A0, output F0, F1 );
+
+  lut40079 \U1/i16_4_lut ( .A(A1), .B(B1), .C(C1), .D(D1), .Z(F1));
+  lut40080 \U1/i17_4_lut ( .A(A0), .B(B0), .C(C0), .D(D0), .Z(F0));
+
+  specify
+    (D1 => F1) = (0:0:0,0:0:0);
+    (C1 => F1) = (0:0:0,0:0:0);
+    (B1 => F1) = (0:0:0,0:0:0);
+    (A1 => F1) = (0:0:0,0:0:0);
+    (D0 => F0) = (0:0:0,0:0:0);
+    (C0 => F0) = (0:0:0,0:0:0);
+    (B0 => F0) = (0:0:0,0:0:0);
+    (A0 => F0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module lut40079 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hFFFE) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module lut40080 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'hFFFE) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module SLICE_58 ( output F0 );
+  wire   GNDI;
+
+  lut40081 i1( .A(GNDI), .B(GNDI), .C(GNDI), .D(GNDI), .Z(F0));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+  endspecify
+
+endmodule
+
+module lut40081 ( input A, B, C, D, output Z );
+
+  ROM16X1A #(16'h0000) INST10( .AD0(A), .AD1(B), .AD2(C), .AD3(D), .DO0(Z));
+endmodule
+
+module row_0_ ( input PADDO, output row0 );
+  wire   GNDI;
+
+  xo2iobuf row_pad_0( .I(PADDO), .T(GNDI), .PAD(row0));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (PADDO => row0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module xo2iobuf ( input I, T, output PAD );
+
+  OBZPD INST5( .I(I), .T(T), .O(PAD));
+endmodule
+
+module row_1_ ( input PADDO, output row1 );
+  wire   GNDI;
+
+  xo2iobuf row_pad_1( .I(PADDO), .T(GNDI), .PAD(row1));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (PADDO => row1) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module seg_left_5_ ( input PADDO, output segleft5 );
+  wire   GNDI;
+
+  xo2iobuf seg_left_pad_5( .I(PADDO), .T(GNDI), .PAD(segleft5));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (PADDO => segleft5) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module key_1_ ( output PADDI, input key1 );
+
+  xo2iobuf0082 key_pad_1( .Z(PADDI), .PAD(key1));
+
+  specify
+    (key1 => PADDI) = (0:0:0,0:0:0);
+    $width (posedge key1, 0:0:0);
+    $width (negedge key1, 0:0:0);
+  endspecify
+
+endmodule
+
+module xo2iobuf0082 ( output Z, input PAD );
+
+  IBPD INST1( .I(PAD), .O(Z));
+endmodule
+
+module seg_left_4_ ( input PADDO, output segleft4 );
+  wire   GNDI;
+
+  xo2iobuf seg_left_pad_4( .I(PADDO), .T(GNDI), .PAD(segleft4));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (PADDO => segleft4) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module key_0_ ( output PADDI, input key0 );
+
+  xo2iobuf0082 key_pad_0( .Z(PADDI), .PAD(key0));
+
+  specify
+    (key0 => PADDI) = (0:0:0,0:0:0);
+    $width (posedge key0, 0:0:0);
+    $width (negedge key0, 0:0:0);
+  endspecify
+
+endmodule
+
+module seg_left_3_ ( input PADDO, output segleft3 );
+  wire   GNDI;
+
+  xo2iobuf seg_left_pad_3( .I(PADDO), .T(GNDI), .PAD(segleft3));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (PADDO => segleft3) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module sel_right ( input PADDO, output sel_right );
+  wire   GNDI;
+
+  xo2iobuf sel_right_pad( .I(PADDO), .T(GNDI), .PAD(sel_right));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (PADDO => sel_right) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module seg_left_2_ ( input PADDO, output segleft2 );
+  wire   GNDI;
+
+  xo2iobuf seg_left_pad_2( .I(PADDO), .T(GNDI), .PAD(segleft2));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (PADDO => segleft2) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module sel_left ( input PADDO, output sel_left );
+  wire   GNDI;
+
+  xo2iobuf sel_left_pad( .I(PADDO), .T(GNDI), .PAD(sel_left));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (PADDO => sel_left) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module seg_left_1_ ( input PADDO, output segleft1 );
+  wire   GNDI;
+
+  xo2iobuf seg_left_pad_1( .I(PADDO), .T(GNDI), .PAD(segleft1));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (PADDO => segleft1) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module seg_right_6_ ( input PADDO, output segright6 );
+  wire   GNDI;
+
+  xo2iobuf seg_right_pad_6( .I(PADDO), .T(GNDI), .PAD(segright6));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (PADDO => segright6) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module seg_left_0_ ( input PADDO, output segleft0 );
+  wire   GNDI;
+
+  xo2iobuf seg_left_pad_0( .I(PADDO), .T(GNDI), .PAD(segleft0));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (PADDO => segleft0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module row_3_ ( input PADDO, output row3 );
+  wire   GNDI;
+
+  xo2iobuf row_pad_3( .I(PADDO), .T(GNDI), .PAD(row3));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (PADDO => row3) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module seg_right_5_ ( input PADDO, output segright5 );
+  wire   GNDI;
+
+  xo2iobuf seg_right_pad_5( .I(PADDO), .T(GNDI), .PAD(segright5));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (PADDO => segright5) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module seg_right_4_ ( input PADDO, output segright4 );
+  wire   GNDI;
+
+  xo2iobuf seg_right_pad_4( .I(PADDO), .T(GNDI), .PAD(segright4));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (PADDO => segright4) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module col_3_ ( output PADDI, input col3 );
+
+  xo2iobuf0082 col_pad_3( .Z(PADDI), .PAD(col3));
+
+  specify
+    (col3 => PADDI) = (0:0:0,0:0:0);
+    $width (posedge col3, 0:0:0);
+    $width (negedge col3, 0:0:0);
+  endspecify
+
+endmodule
+
+module seg_right_3_ ( input PADDO, output segright3 );
+  wire   GNDI;
+
+  xo2iobuf seg_right_pad_3( .I(PADDO), .T(GNDI), .PAD(segright3));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (PADDO => segright3) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module col_2_ ( output PADDI, input col2 );
+
+  xo2iobuf0082 col_pad_2( .Z(PADDI), .PAD(col2));
+
+  specify
+    (col2 => PADDI) = (0:0:0,0:0:0);
+    $width (posedge col2, 0:0:0);
+    $width (negedge col2, 0:0:0);
+  endspecify
+
+endmodule
+
+module col_1_ ( output PADDI, input col1 );
+
+  xo2iobuf0082 col_pad_1( .Z(PADDI), .PAD(col1));
+
+  specify
+    (col1 => PADDI) = (0:0:0,0:0:0);
+    $width (posedge col1, 0:0:0);
+    $width (negedge col1, 0:0:0);
+  endspecify
+
+endmodule
+
+module col_0_ ( output PADDI, input col0 );
+
+  xo2iobuf0082 col_pad_0( .Z(PADDI), .PAD(col0));
+
+  specify
+    (col0 => PADDI) = (0:0:0,0:0:0);
+    $width (posedge col0, 0:0:0);
+    $width (negedge col0, 0:0:0);
+  endspecify
+
+endmodule
+
+module seg_right_2_ ( input PADDO, output segright2 );
+  wire   GNDI;
+
+  xo2iobuf seg_right_pad_2( .I(PADDO), .T(GNDI), .PAD(segright2));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (PADDO => segright2) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module row_2_ ( input PADDO, output row2 );
+  wire   GNDI;
+
+  xo2iobuf row_pad_2( .I(PADDO), .T(GNDI), .PAD(row2));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (PADDO => row2) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module seg_right_1_ ( input PADDO, output segright1 );
+  wire   GNDI;
+
+  xo2iobuf seg_right_pad_1( .I(PADDO), .T(GNDI), .PAD(segright1));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (PADDO => segright1) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module clk ( output PADDI, input clk );
+
+  xo2iobuf0082 clk_pad( .Z(PADDI), .PAD(clk));
+
+  specify
+    (clk => PADDI) = (0:0:0,0:0:0);
+    $width (posedge clk, 0:0:0);
+    $width (negedge clk, 0:0:0);
+  endspecify
+
+endmodule
+
+module key_3_ ( output PADDI, input key3 );
+
+  xo2iobuf0082 key_pad_3( .Z(PADDI), .PAD(key3));
+
+  specify
+    (key3 => PADDI) = (0:0:0,0:0:0);
+    $width (posedge key3, 0:0:0);
+    $width (negedge key3, 0:0:0);
+  endspecify
+
+endmodule
+
+module seg_right_0_ ( input PADDO, output segright0 );
+  wire   GNDI;
+
+  xo2iobuf seg_right_pad_0( .I(PADDO), .T(GNDI), .PAD(segright0));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (PADDO => segright0) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module seg_left_6_ ( input PADDO, output segleft6 );
+  wire   GNDI;
+
+  xo2iobuf seg_left_pad_6( .I(PADDO), .T(GNDI), .PAD(segleft6));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (PADDO => segleft6) = (0:0:0,0:0:0);
+  endspecify
+
+endmodule
+
+module key_2_ ( output PADDI, input key2 );
+
+  xo2iobuf0082 key_pad_2( .Z(PADDI), .PAD(key2));
+
+  specify
+    (key2 => PADDI) = (0:0:0,0:0:0);
+    $width (posedge key2, 0:0:0);
+    $width (negedge key2, 0:0:0);
+  endspecify
+
+endmodule
+
+module U2_btn_num_4__I_0 ( input ADA7, ADA6, ADA5, ADA4, ADA3, output DOA6, 
+    DOA5, DOA4, DOA3, DOA2, DOA1, DOA0, input CLKA );
+  wire   VCCI, GNDI, ADA7_dly, CLKA_dly, ADA6_dly, ADA5_dly, ADA4_dly, 
+         ADA3_dly;
+
+  SP8KC_B \U2/btn_num_4__I_0_SP8KC ( .CE(VCCI), .OCE(VCCI), .CLK(CLKA_dly), 
+    .WE(GNDI), .CS0(GNDI), .CS1(GNDI), .CS2(GNDI), .RST(GNDI), .DI0(GNDI), 
+    .DI1(GNDI), .DI2(GNDI), .DI3(GNDI), .DI4(GNDI), .DI5(GNDI), .DI6(GNDI), 
+    .DI7(GNDI), .DI8(GNDI), .AD0(GNDI), .AD1(GNDI), .AD2(GNDI), .AD3(ADA3_dly), 
+    .AD4(ADA4_dly), .AD5(ADA5_dly), .AD6(ADA6_dly), .AD7(ADA7_dly), .AD8(GNDI), 
+    .AD9(GNDI), .AD10(GNDI), .AD11(GNDI), .AD12(GNDI), .DO0(DOA0), .DO1(DOA1), 
+    .DO2(DOA2), .DO3(DOA3), .DO4(DOA4), .DO5(DOA5), .DO6(DOA6), .DO7(), .DO8());
+  vcc DRIVEVCC( .PWR1(VCCI));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (CLKA => DOA6) = (0:0:0,0:0:0);
+    (CLKA => DOA5) = (0:0:0,0:0:0);
+    (CLKA => DOA4) = (0:0:0,0:0:0);
+    (CLKA => DOA3) = (0:0:0,0:0:0);
+    (CLKA => DOA2) = (0:0:0,0:0:0);
+    (CLKA => DOA1) = (0:0:0,0:0:0);
+    (CLKA => DOA0) = (0:0:0,0:0:0);
+    $setuphold (posedge CLKA, ADA7, 0:0:0, 0:0:0,,,, CLKA_dly, ADA7_dly);
+    $setuphold (posedge CLKA, ADA6, 0:0:0, 0:0:0,,,, CLKA_dly, ADA6_dly);
+    $setuphold (posedge CLKA, ADA5, 0:0:0, 0:0:0,,,, CLKA_dly, ADA5_dly);
+    $setuphold (posedge CLKA, ADA4, 0:0:0, 0:0:0,,,, CLKA_dly, ADA4_dly);
+    $setuphold (posedge CLKA, ADA3, 0:0:0, 0:0:0,,,, CLKA_dly, ADA3_dly);
+    $width (posedge CLKA, 0:0:0);
+    $width (negedge CLKA, 0:0:0);
+  endspecify
+
+endmodule
+
+module SP8KC_B ( input CE, OCE, CLK, WE, CS0, CS1, CS2, RST, DI0, DI1, DI2, 
+    DI3, DI4, DI5, DI6, DI7, DI8, AD0, AD1, AD2, AD3, AD4, AD5, AD6, AD7, AD8, 
+    AD9, AD10, AD11, AD12, output DO0, DO1, DO2, DO3, DO4, DO5, DO6, DO7, DO8 );
+
+  SP8KC INST10( .DI0(DI0), .DI1(DI1), .DI2(DI2), .DI3(DI3), .DI4(DI4), 
+    .DI5(DI5), .DI6(DI6), .DI7(DI7), .DI8(DI8), .AD0(AD0), .AD1(AD1), 
+    .AD2(AD2), .AD3(AD3), .AD4(AD4), .AD5(AD5), .AD6(AD6), .AD7(AD7), 
+    .AD8(AD8), .AD9(AD9), .AD10(AD10), .AD11(AD11), .AD12(AD12), .CE(CE), 
+    .OCE(OCE), .CLK(CLK), .WE(WE), .CS0(CS0), .CS1(CS1), .CS2(CS2), .RST(RST), 
+    .DO0(DO0), .DO1(DO1), .DO2(DO2), .DO3(DO3), .DO4(DO4), .DO5(DO5), 
+    .DO6(DO6), .DO7(DO7), .DO8(DO8));
+  defparam INST10.ASYNC_RESET_RELEASE = "SYNC";
+  defparam INST10.CSDECODE = "0b000";
+  defparam INST10.DATA_WIDTH = 9;
+  defparam INST10.GSR = "DISABLED";
+
+    defparam INST10.INITVAL_00 = "0x00000000000000000000000000003D09C1F0EE5F0B6330F26D0607E0F67F0E05F0B6330F26D0607E";
+
+    defparam INST10.INITVAL_01 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_02 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_03 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_04 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_05 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_06 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_07 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_08 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_09 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_0A = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_0B = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_0C = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_0D = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_0E = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_0F = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_10 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_11 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_12 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_13 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_14 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_15 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_16 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_17 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_18 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_19 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_1A = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_1B = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_1C = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_1D = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_1E = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_1F = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+  defparam INST10.INIT_DATA = "STATIC";
+  defparam INST10.REGMODE = "OUTREG";
+  defparam INST10.RESETMODE = "ASYNC";
+  defparam INST10.WRITEMODE = "NORMAL";
+endmodule
+
+module U2_btn_num_4__I_0_13 ( input ADA7, ADA6, ADA5, ADA4, ADA3, output DOA6, 
+    DOA5, DOA4, DOA3, DOA2, DOA1, DOA0, input CLKA );
+  wire   VCCI, GNDI, ADA7_dly, CLKA_dly, ADA6_dly, ADA5_dly, ADA4_dly, 
+         ADA3_dly;
+
+  SP8KC0083 \U2/btn_num_4__I_0_13_SP8KC ( .CE(VCCI), .OCE(VCCI), 
+    .CLK(CLKA_dly), .WE(GNDI), .CS0(GNDI), .CS1(GNDI), .CS2(GNDI), .RST(GNDI), 
+    .DI0(GNDI), .DI1(GNDI), .DI2(GNDI), .DI3(GNDI), .DI4(GNDI), .DI5(GNDI), 
+    .DI6(GNDI), .DI7(GNDI), .DI8(GNDI), .AD0(GNDI), .AD1(GNDI), .AD2(GNDI), 
+    .AD3(ADA3_dly), .AD4(ADA4_dly), .AD5(ADA5_dly), .AD6(ADA6_dly), 
+    .AD7(ADA7_dly), .AD8(GNDI), .AD9(GNDI), .AD10(GNDI), .AD11(GNDI), 
+    .AD12(GNDI), .DO0(DOA0), .DO1(DOA1), .DO2(DOA2), .DO3(DOA3), .DO4(DOA4), 
+    .DO5(DOA5), .DO6(DOA6), .DO7(), .DO8());
+  vcc DRIVEVCC( .PWR1(VCCI));
+  gnd DRIVEGND( .PWR0(GNDI));
+
+  specify
+    (CLKA => DOA6) = (0:0:0,0:0:0);
+    (CLKA => DOA5) = (0:0:0,0:0:0);
+    (CLKA => DOA4) = (0:0:0,0:0:0);
+    (CLKA => DOA3) = (0:0:0,0:0:0);
+    (CLKA => DOA2) = (0:0:0,0:0:0);
+    (CLKA => DOA1) = (0:0:0,0:0:0);
+    (CLKA => DOA0) = (0:0:0,0:0:0);
+    $setuphold (posedge CLKA, ADA7, 0:0:0, 0:0:0,,,, CLKA_dly, ADA7_dly);
+    $setuphold (posedge CLKA, ADA6, 0:0:0, 0:0:0,,,, CLKA_dly, ADA6_dly);
+    $setuphold (posedge CLKA, ADA5, 0:0:0, 0:0:0,,,, CLKA_dly, ADA5_dly);
+    $setuphold (posedge CLKA, ADA4, 0:0:0, 0:0:0,,,, CLKA_dly, ADA4_dly);
+    $setuphold (posedge CLKA, ADA3, 0:0:0, 0:0:0,,,, CLKA_dly, ADA3_dly);
+    $width (posedge CLKA, 0:0:0);
+    $width (negedge CLKA, 0:0:0);
+  endspecify
+
+endmodule
+
+module SP8KC0083 ( input CE, OCE, CLK, WE, CS0, CS1, CS2, RST, DI0, DI1, DI2, 
+    DI3, DI4, DI5, DI6, DI7, DI8, AD0, AD1, AD2, AD3, AD4, AD5, AD6, AD7, AD8, 
+    AD9, AD10, AD11, AD12, output DO0, DO1, DO2, DO3, DO4, DO5, DO6, DO7, DO8 );
+
+  SP8KC INST10( .DI0(DI0), .DI1(DI1), .DI2(DI2), .DI3(DI3), .DI4(DI4), 
+    .DI5(DI5), .DI6(DI6), .DI7(DI7), .DI8(DI8), .AD0(AD0), .AD1(AD1), 
+    .AD2(AD2), .AD3(AD3), .AD4(AD4), .AD5(AD5), .AD6(AD6), .AD7(AD7), 
+    .AD8(AD8), .AD9(AD9), .AD10(AD10), .AD11(AD11), .AD12(AD12), .CE(CE), 
+    .OCE(OCE), .CLK(CLK), .WE(WE), .CS0(CS0), .CS1(CS1), .CS2(CS2), .RST(RST), 
+    .DO0(DO0), .DO1(DO1), .DO2(DO2), .DO3(DO3), .DO4(DO4), .DO5(DO5), 
+    .DO6(DO6), .DO7(DO7), .DO8(DO8));
+  defparam INST10.ASYNC_RESET_RELEASE = "SYNC";
+  defparam INST10.CSDECODE = "0b000";
+  defparam INST10.DATA_WIDTH = 9;
+  defparam INST10.GSR = "DISABLED";
+
+    defparam INST10.INITVAL_00 = "0x00000000000000000000000000007E0FC7E0FC300603006030060300FC7E0FC7E0FC7E0FC7E0FC7E";
+
+    defparam INST10.INITVAL_01 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_02 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_03 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_04 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_05 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_06 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_07 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_08 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_09 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_0A = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_0B = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_0C = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_0D = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_0E = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_0F = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_10 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_11 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_12 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_13 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_14 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_15 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_16 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_17 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_18 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_19 = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_1A = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_1B = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_1C = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_1D = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_1E = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+
+    defparam INST10.INITVAL_1F = "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+  defparam INST10.INIT_DATA = "STATIC";
+  defparam INST10.REGMODE = "OUTREG";
+  defparam INST10.RESETMODE = "ASYNC";
+  defparam INST10.WRITEMODE = "NORMAL";
+endmodule

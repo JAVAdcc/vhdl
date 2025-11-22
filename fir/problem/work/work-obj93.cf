@@ -1,0 +1,10 @@
+v 3
+file "E:\code\vhdl\fir\problem\" "tb.vhd" "20251021133326.000" "20251021213329.409":
+  entity tb at 1( 0) + 0 on 15;
+  architecture sim of tb at 13( 138) + 0 on 16;
+file "E:\code\vhdl\fir\problem\" "fir_sec.vhd" "20251021112104.000" "20251021213329.316":
+  entity fir_sec at 1( 0) + 0 on 11;
+  architecture behav of fir_sec at 13( 208) + 0 on 12;
+file "E:\code\vhdl\fir\problem\" "fir.vhd" "20251021131906.000" "20251021213329.363":
+  entity fir at 1( 0) + 0 on 13;
+  architecture behav of fir at 17( 256) + 0 on 14;

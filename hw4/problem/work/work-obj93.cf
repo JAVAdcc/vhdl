@@ -1,0 +1,7 @@
+v 3
+file "E:\code\vhdl\hw4\problem\" "tb.vhd" "20251014102850.000" "20251014194007.590":
+  entity tb at 1( 0) + 0 on 13;
+  architecture sim of tb at 12( 141) + 0 on 14;
+file "E:\code\vhdl\hw4\problem\" "cell.vhd" "20251014113614.000" "20251014194007.548":
+  entity cell at 1( 0) + 0 on 11;
+  architecture arch of cell at 18( 357) + 0 on 12;
